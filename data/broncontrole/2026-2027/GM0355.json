@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0355",
+    "naam": "Zeist",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0355",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0355",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0355",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De beleidsregel vermeldt dat de burgemeester geen vuurwerkontheffingen verleent.",
+      "uitkomst": "geen_ontheffingen",
+      "bron_ids": [
+        "broncontrole_gm0355_b9704ca4b81f"
+      ]
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0355_b9704ca4b81f": {
+      "titel": "Beleidsregel geen gebruik ontheffingsbevoegdheid vuurwerkverbod Wet veilige jaarwisseling gemeente Zeist",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-443190.html",
+      "publicatiedatum": "2026-09-22",
+      "passages": [
+        "1. De burgemeester maakt geen gebruik van de bevoegdheid om ontheffing te verlenen voor het tot ontbranding brengen van aangewezen vuurwerk tijdens de"
+      ]
+    }
+  }
+}
