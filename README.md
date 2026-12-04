@@ -12,6 +12,7 @@ Hier staat wat in de geraadpleegde openbare informatie kon worden vastgesteld. D
 
 - `gemeenten` bevat de gemeentecode, naam en rol in deze peiling. De codes zijn afkomstig uit [TOOI, Register gemeenten compleet, versie 5](https://identifier.overheid.nl/tooi/set/rwc_gemeenten_compleet/5) en staan als `GM` plus vier cijfers in de dataset.
 - `bevindingen` bevat per gemeente een regel per observatie, met categorie (`meldroute`, `gebruik_meldingen` of `maatregel`), onderwerp, status, toelichting en verwijzingen naar bronnen.
+- Waar van toepassing gebruiken bevindingen `kanalen` voor bevestigde meldroutes en `uitkomst` voor het ontheffingenbesluit. Die velden sturen de kaartlagen.
 - `bronnen` bevat de bronverwijzingen met titel, URL en waar vastgesteld de publicatiedatum. Bij beperkt raadpleegbare bronnen staat welke informatie beschikbaar was. `contextbron_ids` verwijst naar de bronnen voor de afbakening, codes, herindeling en landelijke meldroute.
 - `bevestigd` staat voor een expliciete vermelding in een geraadpleegde bron. De maatregelstatussen `in_onderzoek`, `aangekondigd` en `besloten` geven aan hoever een maatregel volgens de bron was gevorderd. Voeg `uitgevoerd` toe zodra uitvoering uit een bron blijkt.
 - `onbekend` betekent dat een bevinding niet kon worden bevestigd. `onbevestigde_berichtgeving` betekent dat er een concrete aanwijzing in de berichtgeving is, waarvan bevestiging nog ontbreekt. Meerdere regels over hetzelfde onderwerp kunnen verschillende bronnen of besluitstatussen beschrijven.
@@ -40,4 +41,14 @@ Met `node --test --test-isolation=none scripts/harvest.test.mjs` controleer je d
 
 Neem voor iedere peildatum de dan geldige gemeenten uit TOOI. Zoek per gemeente naar de vuurwerk- of jaarwisselingspagina, het meldformulier en besluiten in het Gemeenteblad. Controleer de gevonden bronnen en leg per bevinding vast wat ze ondersteunen. Sla een nieuwe peiling op als `data/JJJJ-MM-DD.json`, zodat eerdere waarnemingen terug te vinden blijven. [TOOI](https://identifier.overheid.nl/tooi/set/rwc_gemeenten_compleet/5) · [Gemeenteblad](https://www.officielebekendmakingen.nl/gemeenteblad)
 
-Koppel voor een kaart de gemeentecode aan een gemeentelaag die bij de peildatum past. Voor deze peiling kan dat met de gemeentelaag van de Wijk- en Buurtkaart 2026. Kies per kaartlaag één onderwerp en geef onbekende waarden herkenbaar weer. Zo blijft de kaart leesbaar en zijn de bron en status per gemeente opvraagbaar. [CBS Wijk- en buurtkaart 2026](https://www.cbs.nl/nl-nl/dossier/nederland-regionaal/geografische-data/wijk-en-buurtkaart-2026)
+Maak met Node.js 24 of hoger de zelfstandige HTML-kaart vanuit de repo.
+
+```powershell
+node --use-system-ca scripts/maak-kaart.mjs
+```
+
+Open `harvest/kaart-2026-12-04.html` in een browser. Het bestand bevat de dataset en de gemeentegrenzen en kan na het aanmaken offline worden geopend. De kaart opent op het Gooi en Amersfoort. De landelijke weergave bevat alle gemeentegrenzen van 2026. De kaarten voor ontheffingen, meldroutes en lokale veiligheidsinzet tonen voor welke gemeenten een bevinding is onderbouwd. Bij het selecteren van een gemeente zijn de toelichtingen en bronnen zichtbaar.
+
+Het script koppelt op gemeentecode aan de CBS-gemeentelaag via PDOK en vereenvoudigt de landgeometrie voor weergave. Wijdemeren blijft als zelfstandige gemeente zichtbaar op deze peildatum. Geef optioneel een ander databestand mee om een volgende peiling te gebruiken. [CBS Wijk- en buurtkaart 2026](https://www.cbs.nl/nl-nl/dossier/nederland-regionaal/geografische-data/wijk-en-buurtkaart-2026) · [PDOK-webservice](https://www.pdok.nl/ogc-webservices/-/article/cbs-wijken-en-buurten)
+
+Voor publicatie kan dezelfde repo de gecontroleerde data, onderzoeksmethode en statische kaart leveren, naar het voorbeeld van de Digitale Ketenkaart. Het kaartbestand kan als startpagina op GitHub Pages dienen en vanuit een blogartikel worden gelinkt. Het onderscheid tussen landelijk bronnen verzamelen en alleen gecontroleerde gemeenten op de kaart inkleuren hoort ook in de publicatiemethode. [Digitale Ketenkaart](https://github.com/rubenwoudsma/digitale-ketenkaart) · [Huizen Woningsplitsing Analyzer](https://github.com/rubenwoudsma/Huizen-Woning-Splitser-Analyzer)

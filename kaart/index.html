@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vuurwerkbeleid per gemeente</title>
+  <style>
+    :root { color-scheme: light; font-family: system-ui, sans-serif; color: #122835; background: #f5f2ea; }
+    * { box-sizing: border-box; }
+    body { margin: 0 auto; max-width: 90rem; padding: clamp(1rem, 4vw, 3rem); }
+    header { margin-bottom: 1.4rem; }
+    h1 { margin: 0 0 .45rem; font-size: clamp(2rem, 5vw, 4rem); line-height: 1; letter-spacing: -.05em; }
+    h2 { margin: 0 0 .6rem; }
+    p { margin: .55rem 0; line-height: 1.55; }
+    main { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(20rem, 1fr); gap: 1rem; align-items: start; }
+    section, aside { background: white; border: 1px solid #d5dad6; border-radius: .75rem; overflow: hidden; }
+    .controls, aside, footer { padding: 1rem; }
+    .controls { display: flex; flex-wrap: wrap; align-items: end; gap: .75rem; }
+    label { display: grid; gap: .3rem; font-size: .9rem; font-weight: 650; }
+    select, button { font: inherit; background: #fff; color: inherit; border: 1px solid #697b82; border-radius: .35rem; padding: .5rem; }
+    button { cursor: pointer; }
+    button[aria-pressed="true"] { color: #fff; background: #122835; }
+    :focus-visible { outline: 3px solid #a74817; outline-offset: 3px; }
+    .views { display: flex; flex-wrap: wrap; gap: .3rem; }
+    canvas { width: 100%; height: clamp(25rem, 62vh, 39rem); display: block; background: #e9f2f5; cursor: pointer; }
+    footer { display: flex; flex-wrap: wrap; gap: .6rem 1rem; font-size: .86rem; }
+    .legend-item { display: inline-flex; gap: .4rem; align-items: center; }
+    .swatch { display: inline-block; width: .9rem; height: .9rem; border: 1px solid #687c83; }
+    #municipality { width: 100%; margin-bottom: 1rem; }
+    article { border-top: 1px solid #d5dad6; padding: .75rem 0; }
+    article h3 { margin: 0; font-size: 1rem; }
+    article p { font-size: .93rem; }
+    article ul { padding-left: 1.25rem; margin: .45rem 0 0; font-size: .86rem; }
+    small { color: #425963; }
+    a { color: #08526d; text-underline-offset: .15em; }
+    .credit { font-size: .8rem; }
+    @media (max-width: 780px) {
+      main { grid-template-columns: 1fr; }
+      canvas { height: 25rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Vuurwerkbeleid per gemeente</h1>
+    <p id="subtitle"></p>
+  </header>
+  <main>
+    <section aria-label="Gemeentekaart">
+      <div class="controls">
+        <label>Onderwerp
+          <select id="theme">
+            <option value="ontheffingen">Ontheffingen</option>
+            <option value="meldroute">Meldroute</option>
+            <option value="toezicht">Lokale veiligheidsinzet</option>
+          </select>
+        </label>
+        <div class="views" aria-label="Kaartgebied">
+          <button type="button" id="regional" aria-pressed="true">Gooi en Amersfoort</button>
+          <button type="button" id="national" aria-pressed="false">Nederland</button>
+        </div>
+      </div>
+      <canvas id="map" aria-label="Gemeentegrenzen. Gemeenten zijn ook te kiezen in de keuzelijst."></canvas>
+      <footer id="legend" aria-label="Legenda"></footer>
+    </section>
+    <aside aria-label="Bevindingen per gemeente">
+      <label>Gemeente <select id="municipality"></select></label>
+      <h2 id="selected"></h2>
+      <div id="findings" aria-live="polite"></div>
+    </aside>
+  </main>
+  <p class="credit">Gemeentegrenzen van <a href="https://www.pdok.nl/ogc-webservices/-/article/cbs-wijken-en-buurten">CBS en Kadaster, via PDOK</a>. <span id="boundary-note"></span></p>
+  <script type="application/json" id="map-data"><!-- KAARTGEGEVENS --></script>
+  <script>
+    const { dataset, boundaries } = JSON.parse(document.querySelector('#map-data').textContent);
+    const byMunicipality = new Map(dataset.gemeenten.map(({ gemeentecode }) => [gemeentecode, []]));
+    const regionCodes = new Set(dataset.gemeenten.filter(({ groep, gemeentecode }) =>
+      groep === 'gooi_en_vechtstreek' || gemeentecode === 'GM0307').map(({ gemeentecode }) => gemeentecode));
+    for (const row of dataset.bevindingen) byMunicipality.get(row.gemeentecode).push(row);
+    const municipalities = new Map(boundaries.map(([code, name]) => [code, name]));
+    const nameOrder = ([, a], [, b]) => a.localeCompare(b, 'nl');
+    const select = document.querySelector('#municipality');
+    const theme = document.querySelector('#theme');
+    const regional = document.querySelector('#regional');
+    const national = document.querySelector('#national');
+    const canvas = document.querySelector('#map');
+    const context = canvas.getContext('2d');
+    const statuses = {
+      bevestigd: 'Bevestigd', besloten: 'Besloten', aangekondigd: 'Aangekondigd', uitgevoerd: 'Uitgevoerd',
+      in_onderzoek: 'In onderzoek', onbevestigde_berichtgeving: 'Berichtgeving', onbekend: 'Onbekend'
+    };
+    const colors = {
+      exemption: ['#126779', 'Geen ontheffingen'], digital: ['#126779', 'Online of via een app'],
+      phone: ['#bd6a35', 'Telefonische route'], active: ['#126779', 'Lokale inzet beschreven'],
+      unknown: ['#f3d9a1', 'Onderzocht, nog onbekend'], unreviewed: ['#e1e6e5', 'Nog niet onderzocht']
+    };
+    const categories = { meldroute: 'Meldroutes', gebruik_meldingen: 'Wat gemeenten met meldingen doen', maatregel: 'Maatregelen' };
+    const localMeasures = new Set(['extra_toezicht', 'veiligheidsinzet', 'verblijfsontzegging', 'cameratoezicht']);
+    let view = 'regional';
+    let paths = [];
+    function element(tag, text) {
+      const item = document.createElement(tag);
+      if (text) item.textContent = text;
+      return item;
+    }
+    for (const [label, entries] of [
+      ['Onderzochte gemeenten', [...municipalities].filter(([code]) => byMunicipality.has(code))],
+      ['Overige gemeenten', [...municipalities].filter(([code]) => !byMunicipality.has(code))]
+    ]) {
+      const group = element('optgroup');
+      group.label = label;
+      for (const [code, name] of entries.sort(nameOrder)) group.append(new Option(name, code));
+      select.append(group);
+    }
+    select.value = 'GM0406';
+    const date = new Intl.DateTimeFormat('nl-NL', { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(dataset.peildatum));
+    document.querySelector('#subtitle').textContent = `Jaarwisseling ${dataset.jaarwisseling} · peildatum ${date} · ${byMunicipality.size} gemeenten onderzocht`;
+    if (municipalities.has('GM1696')) document.querySelector('#boundary-note').textContent = 'Wijdemeren staat op deze peildatum nog apart.';
+
+    function classification(code) {
+      const rows = byMunicipality.get(code);
+      if (!rows) return 'unreviewed';
+      if (theme.value === 'ontheffingen' && rows.some(row => row.uitkomst === 'geen_ontheffingen')) return 'exemption';
+      if (theme.value === 'meldroute') {
+        const channels = rows.filter(row => row.onderwerp === 'vuurwerkoverlast' && row.status === 'bevestigd')
+          .flatMap(row => row.kanalen ?? []);
+        if (channels.some(channel => ['mor_online', 'buitenbeter', 'zo_gemeld'].includes(channel))) return 'digital';
+        if (channels.includes('gemeente_telefoon')) return 'phone';
+      }
+      if (theme.value === 'toezicht' && rows.some(row => localMeasures.has(row.onderwerp) &&
+        ['aangekondigd', 'besloten', 'uitgevoerd', 'bevestigd'].includes(row.status))) return 'active';
+      return 'unknown';
+    }
+
+    function showFindings() {
+      const code = select.value;
+      document.querySelector('#selected').textContent = municipalities.get(code);
+      const panel = document.querySelector('#findings');
+      panel.replaceChildren();
+      const rows = byMunicipality.get(code);
+      if (!rows) {
+        panel.append(element('p', 'Deze gemeente is nog niet onderzocht.'));
+        return;
+      }
+      for (const [category, label] of Object.entries(categories)) {
+        const block = element('article');
+        block.append(element('h3', label));
+        for (const row of rows.filter(row => row.categorie === category)) {
+          block.append(element('p', row.toelichting), element('small', statuses[row.status]));
+          const sources = element('ul');
+          for (const id of row.bron_ids) {
+            const source = dataset.bronnen[id];
+            const li = element('li');
+            const link = element('a', source.titel);
+            link.href = source.url;
+            li.append(link);
+            if (source.publicatiedatum) li.append(` (${source.publicatiedatum})`);
+            sources.append(li);
+          }
+          block.append(sources);
+        }
+        panel.append(block);
+      }
+    }
+
+    const longitudeScale = Math.cos(52 * Math.PI / 180);
+    function bounds(features) {
+      const result = [Infinity, Infinity, -Infinity, -Infinity];
+      for (const [, , polygons] of features) {
+        for (const polygon of polygons) for (const ring of polygon) for (const [x, y] of ring) {
+          result[0] = Math.min(result[0], x * longitudeScale);
+          result[1] = Math.min(result[1], y);
+          result[2] = Math.max(result[2], x * longitudeScale);
+          result[3] = Math.max(result[3], y);
+        }
+      }
+      return result;
+    }
+    const extents = {
+      regional: bounds(boundaries.filter(([code]) => regionCodes.has(code))),
+      national: bounds(boundaries)
+    };
+    function draw() {
+      const { width, height } = canvas.getBoundingClientRect();
+      const pixelRatio = window.devicePixelRatio || 1;
+      canvas.width = width * pixelRatio;
+      canvas.height = height * pixelRatio;
+      context.scale(pixelRatio, pixelRatio);
+      const [x0, y0, x1, y1] = extents[view];
+      const scale = Math.min((width - 36) / (x1 - x0), (height - 36) / (y1 - y0));
+      const xOffset = (width - (x1 - x0) * scale) / 2;
+      const yOffset = (height - (y1 - y0) * scale) / 2;
+      paths = [];
+      for (const [code, name, polygons] of boundaries) {
+        const path = new Path2D();
+        for (const polygon of polygons) for (const ring of polygon) {
+          if (ring.length < 4) continue;
+          ring.forEach(([x, y], i) => {
+            const left = (x * longitudeScale - x0) * scale + xOffset;
+            const top = (y1 - y) * scale + yOffset;
+            if (i === 0) path.moveTo(left, top);
+            else path.lineTo(left, top);
+          });
+          path.closePath();
+        }
+        paths.push({ code, name, path });
+        context.fillStyle = colors[classification(code)][0];
+        context.fill(path, 'evenodd');
+        context.strokeStyle = '#687c83';
+        context.lineWidth = .55;
+        context.stroke(path);
+      }
+      const active = paths.find(({ code }) => code === select.value);
+      if (active) {
+        context.strokeStyle = '#122835';
+        context.lineWidth = 2.4;
+        context.stroke(active.path);
+      }
+    }
+    function showLegend() {
+      const keys = { ontheffingen: ['exemption'], meldroute: ['digital', 'phone'], toezicht: ['active'] };
+      const legend = document.querySelector('#legend');
+      legend.replaceChildren();
+      for (const key of [...keys[theme.value], 'unknown', 'unreviewed']) {
+        const [color, label] = colors[key];
+        const item = element('span', label);
+        item.className = 'legend-item';
+        const swatch = element('span');
+        swatch.className = 'swatch';
+        swatch.style.backgroundColor = color;
+        item.prepend(swatch);
+        legend.append(item);
+      }
+    }
+    function setView(value) {
+      view = value;
+      regional.setAttribute('aria-pressed', value === 'regional');
+      national.setAttribute('aria-pressed', value === 'national');
+      draw();
+    }
+    function hit(event) {
+      const geometry = canvas.getBoundingClientRect();
+      const scale = window.devicePixelRatio || 1;
+      const x = (event.clientX - geometry.left) * scale;
+      const y = (event.clientY - geometry.top) * scale;
+      return paths.find(({ path }) => context.isPointInPath(path, x, y, 'evenodd'));
+    }
+    canvas.addEventListener('pointermove', event => { canvas.title = hit(event)?.name ?? ''; });
+    canvas.addEventListener('click', event => {
+      const match = hit(event);
+      if (!match) return;
+      select.value = match.code;
+      showFindings();
+      draw();
+    });
+    select.addEventListener('change', () => {
+      showFindings();
+      if (!regionCodes.has(select.value) && view === 'regional') setView('national');
+      else draw();
+    });
+    regional.addEventListener('click', () => setView('regional'));
+    national.addEventListener('click', () => setView('national'));
+    theme.addEventListener('change', () => { showLegend(); draw(); });
+    showFindings();
+    showLegend();
+    new ResizeObserver(draw).observe(canvas);
+  </script>
+</body>
+</html>

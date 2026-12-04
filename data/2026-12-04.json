@@ -6,7 +6,8 @@
     "regio",
     "tooi",
     "fusie",
-    "politie"
+    "politie",
+    "huizen_regio"
   ],
   "gemeenten": [
     {
@@ -59,6 +60,11 @@
       "toelichting": "De gemeentelijke overlastpagina noemt vuurwerkoverlast expliciet. Melden kan online, via BuitenBeter of via 14 033.",
       "bron_ids": [
         "amersfoort_meld"
+      ],
+      "kanalen": [
+        "mor_online",
+        "buitenbeter",
+        "gemeente_telefoon"
       ]
     },
     {
@@ -76,10 +82,12 @@
       "categorie": "maatregel",
       "onderwerp": "ontheffingen",
       "status": "besloten",
-      "toelichting": "De gemeente verleent geen ontheffingen aan verenigingen of stichtingen voor deze jaarwisseling.",
+      "toelichting": "Amersfoort heeft besloten voor deze jaarwisseling geen ontheffingen te verlenen aan verenigingen of stichtingen.",
       "bron_ids": [
-        "amersfoort_jaar"
-      ]
+        "amersfoort_jaar",
+        "amersfoort_ont"
+      ],
+      "uitkomst": "geen_ontheffingen"
     },
     {
       "gemeentecode": "GM0307",
@@ -112,6 +120,16 @@
       ]
     },
     {
+      "gemeentecode": "GM0307",
+      "categorie": "maatregel",
+      "onderwerp": "verblijfsontzegging",
+      "status": "besloten",
+      "toelichting": "De burgemeester mandateert de politie om in een deel van het Soesterkwartier van 19 december 2026 tot en met 15 januari 2027 onder voorwaarden verblijfsontzeggingen op te leggen. Het besluit gaat over de openbare orde rond de jaarwisseling.",
+      "bron_ids": [
+        "amersfoort_mandaat"
+      ]
+    },
+    {
       "gemeentecode": "GM0376",
       "categorie": "meldroute",
       "onderwerp": "algemene_mor",
@@ -125,10 +143,14 @@
       "gemeentecode": "GM0376",
       "categorie": "meldroute",
       "onderwerp": "vuurwerkoverlast",
-      "status": "onbekend",
-      "toelichting": "Op de openbare MOR-pagina is een specifieke vuurwerkcategorie niet bevestigd.",
+      "status": "bevestigd",
+      "toelichting": "De gemeentelijke vuurwerkpagina verwijst tijdens kantooruren naar de gemeente via 14 035 en buiten kantooruren naar de politie via 0900 8844.",
       "bron_ids": [
-        "blaricum_meld"
+        "blaricum_vuurwerk"
+      ],
+      "kanalen": [
+        "gemeente_telefoon",
+        "politie_telefoon"
       ]
     },
     {
@@ -156,13 +178,35 @@
       "categorie": "maatregel",
       "onderwerp": "lokale_jaarwisselingsaanpak",
       "status": "onbekend",
-      "toelichting": "De gemeente linkt naar een vuurwerkpagina waarvan de inhoud niet raadpleegbaar was. Lokale maatregelen voor deze jaarwisseling zijn niet bevestigd.",
+      "toelichting": "Aanvullende lokale maatregelen zoals extra toezicht of cameratoezicht zijn op de gemeentelijke vuurwerkpagina niet vermeld.",
       "bron_ids": [
-        "blaricum_home",
         "blaricum_vuurwerk"
       ]
     },
     {
+      "gemeentecode": "GM0376",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkopslag",
+      "status": "bevestigd",
+      "toelichting": "Bij vermoedens van vuurwerkopslag verwijst de gemeente naar Meld Misdaad Anoniem.",
+      "bron_ids": [
+        "blaricum_vuurwerk"
+      ]
+    },
+    {
+      "gemeentecode": "GM0376",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Volgens de gemeentelijke communicatie uit Huizen en Hilversum/Wijdemeren geldt de regionale afspraak om geen ontheffingen te verlenen. Een afzonderlijke gemeentelijke beleidsregel is niet geraadpleegd.",
+      "bron_ids": [
+        "huizen_regio",
+        "hilversum_wijdemeren_jaar",
+        "regio"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
       "gemeentecode": "GM0317",
       "categorie": "meldroute",
       "onderwerp": "algemene_mor",
@@ -176,10 +220,14 @@
       "gemeentecode": "GM0317",
       "categorie": "meldroute",
       "onderwerp": "vuurwerkoverlast",
-      "status": "onbekend",
-      "toelichting": "Op de openbare MOR-pagina is een specifieke vuurwerkcategorie niet bevestigd.",
+      "status": "bevestigd",
+      "toelichting": "De gemeentelijke vuurwerkpagina verwijst tijdens kantooruren naar de gemeente via 14 035 en buiten kantooruren naar de politie via 0900 8844.",
       "bron_ids": [
-        "eemnes_meld"
+        "eemnes_vuurwerk"
+      ],
+      "kanalen": [
+        "gemeente_telefoon",
+        "politie_telefoon"
       ]
     },
     {
@@ -207,11 +255,33 @@
       "categorie": "maatregel",
       "onderwerp": "lokale_jaarwisselingsaanpak",
       "status": "onbekend",
-      "toelichting": "De gemeente linkt naar een vuurwerkpagina waarvan de inhoud niet raadpleegbaar was. Lokale maatregelen voor deze jaarwisseling zijn niet bevestigd.",
+      "toelichting": "Aanvullende lokale maatregelen zoals extra toezicht of cameratoezicht zijn op de gemeentelijke vuurwerkpagina niet vermeld.",
       "bron_ids": [
-        "eemnes_home",
         "eemnes_vuurwerk"
       ]
+    },
+    {
+      "gemeentecode": "GM0317",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkopslag",
+      "status": "bevestigd",
+      "toelichting": "Bij vermoedens van vuurwerkopslag verwijst de gemeente naar Meld Misdaad Anoniem.",
+      "bron_ids": [
+        "eemnes_vuurwerk"
+      ]
+    },
+    {
+      "gemeentecode": "GM0317",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Volgens de gemeentelijke communicatie uit Huizen en Hilversum/Wijdemeren geldt de regionale afspraak om geen ontheffingen te verlenen. Een afzonderlijke gemeentelijke beleidsregel is niet geraadpleegd.",
+      "bron_ids": [
+        "huizen_regio",
+        "hilversum_wijdemeren_jaar",
+        "regio"
+      ],
+      "uitkomst": "geen_ontheffingen"
     },
     {
       "gemeentecode": "GM1942",
@@ -259,10 +329,23 @@
       "categorie": "maatregel",
       "onderwerp": "lokale_jaarwisselingsaanpak",
       "status": "onbekend",
-      "toelichting": "Lokale vuurwerkmaatregelen voor deze jaarwisseling zijn in het geraadpleegde gemeentenieuws niet bevestigd.",
+      "toelichting": "Aanvullende lokale inzet zoals extra toezicht of cameratoezicht is in de geraadpleegde bronnen niet bevestigd. Het ontheffingenbeleid is afzonderlijk vastgelegd.",
       "bron_ids": [
-        "gooise_nieuws"
+        "gooise_nieuws",
+        "gooise_ont"
       ]
+    },
+    {
+      "gemeentecode": "GM1942",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De burgemeester verleent geen F2-ontheffingen aan verenigingen of stichtingen. De beleidsregel beschrijft afstemming binnen het Districtelijk Veiligheidscollege met andere gemeenten, politie en Openbaar Ministerie.",
+      "bron_ids": [
+        "gooise_ont",
+        "huizen_regio"
+      ],
+      "uitkomst": "geen_ontheffingen"
     },
     {
       "gemeentecode": "GM0402",
@@ -278,10 +361,13 @@
       "gemeentecode": "GM0402",
       "categorie": "meldroute",
       "onderwerp": "vuurwerkoverlast",
-      "status": "onbekend",
-      "toelichting": "De MOR-pagina noemt geluidsoverlast in algemene zin. Een specifieke route voor het afsteken van vuurwerk is niet bevestigd.",
+      "status": "bevestigd",
+      "toelichting": "De gezamenlijke jaarwisselingspagina roept inwoners op incidenten te melden, ook achteraf. In de bijbehorende meldwijzer verwijzen de gemeenten voor overlast naar de app Zo Gemeld.",
       "bron_ids": [
-        "hilversum_meld"
+        "hilversum_wijdemeren_jaar"
+      ],
+      "kanalen": [
+        "zo_gemeld"
       ]
     },
     {
@@ -296,22 +382,55 @@
     },
     {
       "gemeentecode": "GM0402",
-      "categorie": "gebruik_meldingen",
-      "onderwerp": "vuurwerkoverlast",
+      "categorie": "maatregel",
+      "onderwerp": "lokale_jaarwisselingsaanpak",
       "status": "onbekend",
-      "toelichting": "Gebruik van vuurwerkoverlastmeldingen voor toezicht kon ik niet bevestigen.",
+      "toelichting": "Tijdelijk cameratoezicht rond de jaarwisseling is op de gezamenlijke jaarwisselingspagina niet vermeld.",
       "bron_ids": [
-        "hilversum_meld"
+        "hilversum_wijdemeren_jaar"
       ]
     },
     {
       "gemeentecode": "GM0402",
       "categorie": "maatregel",
-      "onderwerp": "lokale_jaarwisselingsaanpak",
-      "status": "onbekend",
-      "toelichting": "Lokale vuurwerkmaatregelen voor deze jaarwisseling zijn in de geraadpleegde gemeentelijke informatie niet bevestigd.",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De burgemeester verleent geen F2-ontheffingen aan verenigingen of stichtingen. Het besluit verwijst naar afstemming in het Districtelijk Veiligheidscollege Gooi en Vechtstreek.",
       "bron_ids": [
-        "hilversum_onderwerpen"
+        "hilversum_ont",
+        "huizen_regio"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM0402",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "preventieve_inzet",
+      "status": "bevestigd",
+      "toelichting": "De gemeenten zeggen dat meldingen helpen om zicht te krijgen op waar het misgaat en voor een volgende keer locaties voor extra controle aan te wijzen.",
+      "bron_ids": [
+        "hilversum_wijdemeren_jaar"
+      ]
+    },
+    {
+      "gemeentecode": "GM0402",
+      "categorie": "maatregel",
+      "onderwerp": "veiligheidsinzet",
+      "status": "aangekondigd",
+      "toelichting": "De gezamenlijke jaarwisselingspagina noemt inzet van politie, handhaving, brandweer, jongerenwerk en beveiligers op 31 december.",
+      "bron_ids": [
+        "hilversum_wijdemeren_jaar"
+      ]
+    },
+    {
+      "gemeentecode": "GM0402",
+      "categorie": "maatregel",
+      "onderwerp": "publieksviering",
+      "status": "aangekondigd",
+      "toelichting": "Publieksviering op het Marktplein in Hilversum met licht- en vuurwerkshows.",
+      "bron_ids": [
+        "hilversum_wijdemeren_jaar",
+        "wijdemeren_samen"
       ]
     },
     {
@@ -322,6 +441,10 @@
       "toelichting": "Bij overlast zonder onveilige situatie verwijst Huizen naar MOR of BuitenBeter. In de app staat Vuurwerk onder Handhaving boa’s.",
       "bron_ids": [
         "huizen_meld"
+      ],
+      "kanalen": [
+        "mor_online",
+        "buitenbeter"
       ]
     },
     {
@@ -389,9 +512,10 @@
       "categorie": "maatregel",
       "onderwerp": "cameratoezicht",
       "status": "onbevestigde_berichtgeving",
-      "toelichting": "De aangeleverde kop noemt zes camera’s. Het artikel en een bijbehorend gemeentelijk besluit konden niet worden geraadpleegd.",
+      "toelichting": "HuizerNieuws noemt op 1 december zes camera’s in de kop en beschrijft in de toegankelijke inleiding dat de burgemeester cameratoezicht op drie plekken wil inzetten. Het gemeentelijke besluit en het aantal zijn niet zelfstandig bevestigd.",
       "bron_ids": [
-        "huizen_kop"
+        "huizen_kop",
+        "huizen_jaar"
       ]
     },
     {
@@ -399,9 +523,10 @@
       "categorie": "maatregel",
       "onderwerp": "extra_verlichting",
       "status": "onbevestigde_berichtgeving",
-      "toelichting": "De aangeleverde kop noemt acht lichtmasten. Het aantal is niet onafhankelijk geverifieerd.",
+      "toelichting": "De kop van HuizerNieuws noemt acht lichtmasten. De gemeente kondigde eerder extra verlichting aan. Het genoemde aantal is niet zelfstandig bevestigd.",
       "bron_ids": [
-        "huizen_kop"
+        "huizen_kop",
+        "huizen_jaar"
       ]
     },
     {
@@ -409,10 +534,13 @@
       "categorie": "maatregel",
       "onderwerp": "ontheffingen",
       "status": "besloten",
-      "toelichting": "Huizen verleent voor de jaarwisseling 2026/2027 geen ontheffingen.",
+      "toelichting": "Huizen verleent voor de jaarwisseling 2026/2027 geen F2-ontheffingen voor verenigingen of stichtingen. De gemeente meldt dat de regio gezamenlijk dezelfde lijn volgt.",
       "bron_ids": [
-        "huizen_ont"
-      ]
+        "huizen_ont",
+        "huizen_ont_gmb",
+        "huizen_regio"
+      ],
+      "uitkomst": "geen_ontheffingen"
     },
     {
       "gemeentecode": "GM0417",
@@ -428,10 +556,14 @@
       "gemeentecode": "GM0417",
       "categorie": "meldroute",
       "onderwerp": "vuurwerkoverlast",
-      "status": "onbekend",
-      "toelichting": "Op de openbare MOR-pagina is een specifieke vuurwerkcategorie niet bevestigd.",
+      "status": "bevestigd",
+      "toelichting": "De gemeentelijke vuurwerkpagina verwijst tijdens kantooruren naar de gemeente via 14 035 en buiten kantooruren naar de politie via 0900 8844.",
       "bron_ids": [
-        "laren_meld"
+        "laren_vuurwerk"
+      ],
+      "kanalen": [
+        "gemeente_telefoon",
+        "politie_telefoon"
       ]
     },
     {
@@ -459,11 +591,33 @@
       "categorie": "maatregel",
       "onderwerp": "lokale_jaarwisselingsaanpak",
       "status": "onbekend",
-      "toelichting": "De gemeente linkt naar een vuurwerkpagina waarvan de inhoud niet raadpleegbaar was. Lokale maatregelen voor deze jaarwisseling zijn niet bevestigd.",
+      "toelichting": "Aanvullende lokale maatregelen zoals extra toezicht of cameratoezicht zijn op de gemeentelijke vuurwerkpagina niet vermeld.",
       "bron_ids": [
-        "laren_home",
         "laren_vuurwerk"
       ]
+    },
+    {
+      "gemeentecode": "GM0417",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkopslag",
+      "status": "bevestigd",
+      "toelichting": "Bij vermoedens van vuurwerkopslag verwijst de gemeente naar Meld Misdaad Anoniem.",
+      "bron_ids": [
+        "laren_vuurwerk"
+      ]
+    },
+    {
+      "gemeentecode": "GM0417",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Volgens de gemeentelijke communicatie uit Huizen en Hilversum/Wijdemeren geldt de regionale afspraak om geen ontheffingen te verlenen. Een afzonderlijke gemeentelijke beleidsregel is niet geraadpleegd.",
+      "bron_ids": [
+        "huizen_regio",
+        "hilversum_wijdemeren_jaar",
+        "regio"
+      ],
+      "uitkomst": "geen_ontheffingen"
     },
     {
       "gemeentecode": "GM1696",
@@ -489,11 +643,13 @@
       "gemeentecode": "GM1696",
       "categorie": "meldroute",
       "onderwerp": "vuurwerkoverlast",
-      "status": "onbekend",
-      "toelichting": "Een specifieke route voor het afsteken van vuurwerk kon ik niet bevestigen.",
+      "status": "bevestigd",
+      "toelichting": "De gezamenlijke jaarwisselingspagina roept inwoners op incidenten te melden, ook achteraf. In de bijbehorende meldwijzer verwijzen de gemeenten voor overlast naar de app Zo Gemeld.",
       "bron_ids": [
-        "wijdemeren_meld",
-        "wijdemeren_geluid"
+        "hilversum_wijdemeren_jaar"
+      ],
+      "kanalen": [
+        "zo_gemeld"
       ]
     },
     {
@@ -509,24 +665,55 @@
     },
     {
       "gemeentecode": "GM1696",
-      "categorie": "gebruik_meldingen",
-      "onderwerp": "vuurwerkoverlast",
+      "categorie": "maatregel",
+      "onderwerp": "lokale_jaarwisselingsaanpak",
       "status": "onbekend",
-      "toelichting": "Of de gemeente vuurwerksignalen gebruikt voor toezicht kon ik niet bevestigen.",
+      "toelichting": "Tijdelijk cameratoezicht rond de jaarwisseling is op de gezamenlijke jaarwisselingspagina niet vermeld.",
       "bron_ids": [
-        "wijdemeren_meld",
-        "wijdemeren_geluid"
+        "hilversum_wijdemeren_jaar"
       ]
     },
     {
       "gemeentecode": "GM1696",
       "categorie": "maatregel",
-      "onderwerp": "lokale_jaarwisselingsaanpak",
-      "status": "onbekend",
-      "toelichting": "De gemeente verwijst naar een jaarwisselingspagina waarvan de inhoud niet raadpleegbaar was.",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Op hun gezamenlijke jaarwisselingspagina melden Hilversum en Wijdemeren dat beide gemeenten deze jaarwisseling geen toestemming geven voor het afsteken van consumentenvuurwerk door inwoners, verenigingen of straten.",
       "bron_ids": [
-        "wijdemeren_onderwerpen",
-        "wijdemeren_jaar"
+        "hilversum_wijdemeren_jaar",
+        "wijdemeren_samen"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM1696",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "preventieve_inzet",
+      "status": "bevestigd",
+      "toelichting": "De gemeenten zeggen dat meldingen helpen om zicht te krijgen op waar het misgaat en voor een volgende keer locaties voor extra controle aan te wijzen.",
+      "bron_ids": [
+        "hilversum_wijdemeren_jaar"
+      ]
+    },
+    {
+      "gemeentecode": "GM1696",
+      "categorie": "maatregel",
+      "onderwerp": "veiligheidsinzet",
+      "status": "aangekondigd",
+      "toelichting": "De gezamenlijke jaarwisselingspagina noemt inzet van politie, handhaving, brandweer, jongerenwerk en beveiligers op 31 december.",
+      "bron_ids": [
+        "hilversum_wijdemeren_jaar"
+      ]
+    },
+    {
+      "gemeentecode": "GM1696",
+      "categorie": "maatregel",
+      "onderwerp": "publieksviering",
+      "status": "aangekondigd",
+      "toelichting": "Gezamenlijk programma met Hilversum. Voor de dorpen in Wijdemeren is op 31 december een oliebollentour door beide burgemeesters aangekondigd.",
+      "bron_ids": [
+        "wijdemeren_samen",
+        "hilversum_wijdemeren_jaar"
       ]
     }
   ],
@@ -535,13 +722,18 @@
       "titel": "Amersfoort – Jaarwisseling",
       "url": "https://www.amersfoort.nl/jaarwisseling"
     },
+    "amersfoort_mandaat": {
+      "titel": "Mandaatbesluit verblijfsontzeggingen Soesterkwartier jaarwisseling 2026/2027",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-554959.html",
+      "publicatiedatum": "2026-12-03"
+    },
     "amersfoort_meld": {
       "titel": "Amersfoort – Melding over overlast",
       "url": "https://www.amersfoort.nl/melding-over-overlast"
     },
-    "blaricum_home": {
-      "titel": "Blaricum – Homepage",
-      "url": "https://www.blaricum.nl/"
+    "amersfoort_ont": {
+      "titel": "Amersfoort – Vuurwerkverbod",
+      "url": "https://www.amersfoort.nl/vuurwerkverbod"
     },
     "blaricum_meld": {
       "titel": "Blaricum – Melding openbare ruimte",
@@ -549,12 +741,7 @@
     },
     "blaricum_vuurwerk": {
       "titel": "Blaricum – Landelijk vuurwerkverbod",
-      "url": "https://www.blaricum.nl/landelijk-vuurwerkverbod",
-      "toegankelijkheid": "De homepage verwijst naar deze pagina. De inhoud was niet raadpleegbaar."
-    },
-    "eemnes_home": {
-      "titel": "Eemnes – Homepage",
-      "url": "https://www.eemnes.nl/"
+      "url": "https://www.blaricum.nl/landelijk-vuurwerkverbod"
     },
     "eemnes_meld": {
       "titel": "Eemnes – Melding openbare ruimte",
@@ -562,8 +749,7 @@
     },
     "eemnes_vuurwerk": {
       "titel": "Eemnes – Landelijk vuurwerkverbod",
-      "url": "https://www.eemnes.nl/landelijk-vuurwerkverbod",
-      "toegankelijkheid": "De homepage verwijst naar deze pagina. De inhoud was niet raadpleegbaar."
+      "url": "https://www.eemnes.nl/landelijk-vuurwerkverbod"
     },
     "fusie": {
       "titel": "Hilversum – Gemeenteraadsverkiezing 2026",
@@ -581,13 +767,23 @@
       "titel": "Gooise Meren – Nieuws",
       "url": "https://gooisemeren.nl/nieuws/"
     },
+    "gooise_ont": {
+      "titel": "Beleidsregel veilige jaarwisseling Gooise Meren 2026-2027",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-452805.html",
+      "publicatiedatum": "2026-09-29"
+    },
     "hilversum_meld": {
       "titel": "Hilversum – Melding openbare ruimte",
       "url": "https://hilversum.nl/melding-doen/melding-openbare-ruimte"
     },
-    "hilversum_onderwerpen": {
-      "titel": "Hilversum – Alle onderwerpen",
-      "url": "https://hilversum.nl/alle-onderwerpen"
+    "hilversum_ont": {
+      "titel": "Beleidsregel veilige jaarwisseling Hilversum 2026-2027",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-538221.html",
+      "publicatiedatum": "2026-11-19"
+    },
+    "hilversum_wijdemeren_jaar": {
+      "titel": "Hilversum en Wijdemeren – Oud & nieuw in Hilversum en Wijdemeren",
+      "url": "https://hilversum.nl/oud-nieuw-in-hilversum-wijdemeren"
     },
     "huizen_jaar": {
       "titel": "Huizen – Voorbereiding op de jaarwisseling",
@@ -597,7 +793,8 @@
     "huizen_kop": {
       "titel": "HuizerNieuws – Zes camera’s en acht lichtmasten tijdens jaarwisseling Huizen",
       "url": "https://www.huizernieuws.nl/politie-justitie/politie-justitie/383692/zes-cameras-en-acht-lichtmasten-tijdens-jaarwisseling-huizen-burgemeester-maakt-locaties-bekend",
-      "toegankelijkheid": "Alleen de kop uit de aangeleverde link was beschikbaar."
+      "toegankelijkheid": "Kop, inleiding en publicatiedatum waren zichtbaar. De volledige tekst was niet raadpleegbaar.",
+      "publicatiedatum": "2026-12-01"
     },
     "huizen_meld": {
       "titel": "Huizen – Vuurwerk, explosies en overlast melden",
@@ -607,9 +804,15 @@
       "titel": "Beleidsregel veilige jaarwisseling Huizen 2026/2027",
       "url": "https://lokaleregelgeving.overheid.nl/CVDR766963/1"
     },
-    "laren_home": {
-      "titel": "Laren – Homepage",
-      "url": "https://www.laren.nl/"
+    "huizen_ont_gmb": {
+      "titel": "Beleidsregel veilige jaarwisseling Huizen 2026/2027 – Gemeenteblad",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-452073.html",
+      "publicatiedatum": "2026-09-30"
+    },
+    "huizen_regio": {
+      "titel": "Huizen – Komende jaarwisseling geen ontheffingen voor consumentenvuurwerk in Gooi en Vechtstreek",
+      "url": "https://www.huizen.nl/komende-jaarwisseling-geen-ontheffingen-voor-consumentenvuurwerk-in-gooi-en-vechtstreek",
+      "publicatiedatum": "2026-09-23"
     },
     "laren_meld": {
       "titel": "Laren – Melding openbare ruimte",
@@ -617,8 +820,7 @@
     },
     "laren_vuurwerk": {
       "titel": "Laren – Landelijk vuurwerkverbod",
-      "url": "https://www.laren.nl/landelijk-vuurwerkverbod",
-      "toegankelijkheid": "De homepage verwijst naar deze pagina. De inhoud was niet raadpleegbaar."
+      "url": "https://www.laren.nl/landelijk-vuurwerkverbod"
     },
     "politie": {
       "titel": "Politie – Hoe kan ik vuurwerk melden?",
@@ -636,18 +838,13 @@
       "titel": "Wijdemeren – Geluidsoverlast melden",
       "url": "https://www.wijdemeren.nl/nl/Melding-doen/Geluidsoverlast-melden.html"
     },
-    "wijdemeren_jaar": {
-      "titel": "Wijdemeren – Jaarwisseling",
-      "url": "https://www.wijdemeren.nl/nl/Home/jaarwisseling2026.html",
-      "toegankelijkheid": "De pagina staat in de onderwerpenlijst. De inhoud was niet raadpleegbaar."
-    },
     "wijdemeren_meld": {
       "titel": "Wijdemeren – Melding openbare ruimte",
       "url": "https://www.wijdemeren.nl/meldingen"
     },
-    "wijdemeren_onderwerpen": {
-      "titel": "Wijdemeren – Alle onderwerpen",
-      "url": "https://www.wijdemeren.nl/onderwerpen"
+    "wijdemeren_samen": {
+      "titel": "Wijdemeren – Oud en nieuw in Hilversum en Wijdemeren",
+      "url": "https://www.wijdemeren.nl/nl/Home/jaarwisseling2026/jaarwisseling.html"
     }
   }
 }
