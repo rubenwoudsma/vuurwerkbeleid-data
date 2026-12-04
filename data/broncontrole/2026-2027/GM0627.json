@@ -1,0 +1,60 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0627",
+    "naam": "Waddinxveen",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "bevestigd",
+      "toelichting": "Waddinxveen neemt vuurwerkoverlast aan via 14 0182. Als afsteken gaande is en de melder heeft gezien wie afsteekt, verwijst de gemeente naar 0900-8844 van de politie.",
+      "kanalen": [
+        "gemeente_telefoon",
+        "politie_telefoon"
+      ],
+      "gemeentecode": "GM0627",
+      "bron_ids": [
+        "broncontrole_gm0627_92986a183b00"
+      ]
+    },
+    {
+      "categorie": "maatregel",
+      "onderwerp": "publieksviering",
+      "status": "aangekondigd",
+      "toelichting": "De gemeente kondigt een gezamenlijk aftelmoment en een vuurwerkshow aan.",
+      "gemeentecode": "GM0627",
+      "bron_ids": [
+        "broncontrole_gm0627_92986a183b00"
+      ]
+    },
+    {
+      "gemeentecode": "GM0627",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0627",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "onbekend",
+      "toelichting": "Het beleid voor F2-ontheffingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0627_92986a183b00": {
+      "titel": "Waddinxveen · Meld illegaal vuurwerk in uw buurt",
+      "url": "https://www.waddinxveen.nl/actueel/dendenkt-u-dat-er-illegaal-vuurwerk-ligt-opgeslagen-meld-het/",
+      "passages": [
+        "Ervaart u overlast van vuurwerk? Dan kunt u dit melden bij de gemeente via 14 0182.",
+        "een feestelijke jaarwisseling met aftelmoment naar het nieuwe jaar en een vuurwerkshow"
+      ]
+    }
+  }
+}

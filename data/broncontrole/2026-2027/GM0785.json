@@ -1,0 +1,69 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0785",
+    "naam": "Goirle",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "bevestigd",
+      "toelichting": "Goirle noemt vuurwerkoverlast als categorie voor een gemeentelijke melding via Fixi.",
+      "kanalen": [
+        "fixi"
+      ],
+      "gemeentecode": "GM0785",
+      "bron_ids": [
+        "broncontrole_gm0785_62c50d2b3cb9"
+      ]
+    },
+    {
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "bevestigd",
+      "toelichting": "De gemeente kan melders die contactgegevens invullen op de hoogte houden. In Fixi kunnen inwoners ook aangeven dat ze last hebben van een situatie waarover al een melding bestaat.",
+      "gemeentecode": "GM0785",
+      "bron_ids": [
+        "broncontrole_gm0785_62c50d2b3cb9"
+      ]
+    },
+    {
+      "categorie": "maatregel",
+      "onderwerp": "veiligheidsinzet",
+      "status": "uitgevoerd",
+      "toelichting": "Omroep Brabant meldt op basis van handhavingsteam Samen Sterk in Brabant dat bij een gezamenlijke controle in Goirle 78 kilo vuurwerk in beslag is genomen.",
+      "gemeentecode": "GM0785",
+      "bron_ids": [
+        "broncontrole_gm0785_bec1a46794d9"
+      ]
+    },
+    {
+      "gemeentecode": "GM0785",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "onbekend",
+      "toelichting": "Het beleid voor F2-ontheffingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0785_62c50d2b3cb9": {
+      "titel": "Goirle · Melding doorgeven",
+      "url": "https://www.goirle.nl/melden",
+      "passages": [
+        "Maak dan online een melding in Fixi.",
+        "vuurwerkoverlast",
+        "Vul uw contactgegevens in, zo houden we u op de hoogte"
+      ]
+    },
+    "broncontrole_gm0785_bec1a46794d9": {
+      "titel": "Omroep Brabant · Vuurwerk in beslag genomen bij controle in Goirle",
+      "url": "https://www.omroepbrabant.nl/nieuws/6037475/78-kilo-vuurwerk-gevonden-tijdens-controle-in-goirle",
+      "passages": [
+        "Tijdens een controle in Goirle is 78 kilo vuurwerk in beslag genomen."
+      ]
+    }
+  }
+}

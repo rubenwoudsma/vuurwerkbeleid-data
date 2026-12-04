@@ -1,0 +1,57 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0392",
+    "naam": "Haarlem",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "categorie": "maatregel",
+      "onderwerp": "veiligheidsinzet",
+      "status": "aangekondigd",
+      "toelichting": "De burgemeester kondigde op 19 november aan dat er richting de jaarwisseling meer patrouilles komen tegen vuurwerk- en jeugdoverlast.",
+      "gemeentecode": "GM0392",
+      "bron_ids": [
+        "broncontrole_gm0392_1d10ee1fde5f"
+      ]
+    },
+    {
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "bevestigd",
+      "toelichting": "De burgemeester rapporteerde 176 gemeentelijke meldingen over illegaal vuurwerk sinds 1 oktober. Hij vergelijkt dat aantal met voorgaande jaren en zegt dat politie en handhaving de situatie monitoren.",
+      "gemeentecode": "GM0392",
+      "bron_ids": [
+        "broncontrole_gm0392_1d10ee1fde5f"
+      ]
+    },
+    {
+      "gemeentecode": "GM0392",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0392",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "onbekend",
+      "toelichting": "Het beleid voor F2-ontheffingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0392_1d10ee1fde5f": {
+      "titel": "Haarlem · Officieel transcript vragenuur 19 november 2026",
+      "url": "https://api.notubiz.nl/document/17848623/1",
+      "passages": [
+        "176 meldingen bij de gemeente",
+        "Er wordt gemonitord door politie en door handhaving.",
+        "meer patrouille om hier toe te zien en eventueel in te grijpen inzetten"
+      ]
+    }
+  }
+}

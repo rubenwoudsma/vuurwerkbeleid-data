@@ -1,0 +1,78 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM1652",
+    "naam": "Gemert-Bakel",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "bevestigd",
+      "toelichting": "Gemert-Bakel verwijst bij vuurwerkoverlast naar de politie via 0900-8844. Tijdens kantooruren kunnen inwoners ook de gemeente bellen.",
+      "kanalen": [
+        "gemeente_telefoon",
+        "politie_telefoon"
+      ],
+      "gemeentecode": "GM1652",
+      "bron_ids": [
+        "broncontrole_gm1652_1fa6cbecb8b3"
+      ]
+    },
+    {
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Lokale verenigingen en stichtingen konden onder voorwaarden een F2-ontheffing aanvragen. De gemeente meldde volgens Omroep Brabant dat de termijn zonder aanvragen is verstreken.",
+      "uitkomst": "onder_voorwaarden",
+      "gemeentecode": "GM1652",
+      "bron_ids": [
+        "broncontrole_gm1652_1fa6cbecb8b3",
+        "broncontrole_gm1652_53d117181eb7"
+      ]
+    },
+    {
+      "categorie": "maatregel",
+      "onderwerp": "veiligheidsinzet",
+      "status": "uitgevoerd",
+      "toelichting": "Het Peelland Interventieteam voerde op 18 november met de gemeente en partners een controleactie uit. Daarbij is op twee locaties illegaal vuurwerk aangetroffen.",
+      "gemeentecode": "GM1652",
+      "bron_ids": [
+        "broncontrole_gm1652_6fd77b292cf9"
+      ]
+    },
+    {
+      "gemeentecode": "GM1652",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm1652_1fa6cbecb8b3": {
+      "titel": "Gemert-Bakel · Vuurwerk",
+      "url": "https://www.gemert-bakel.nl/vuurwerk",
+      "passages": [
+        "Ervaar je overlast van vuurwerk, neem dan contact op met de politie via 0900-8844.",
+        "Tijdens kantooruren kun je ook contact opnemen met de gemeente Gemert-Bakel"
+      ]
+    },
+    "broncontrole_gm1652_53d117181eb7": {
+      "titel": "Omroep Brabant · Rondgang over F2-ontheffingen",
+      "url": "https://www.omroepbrabant.nl/nieuws/6034738/knallen-verboden-tijdens-oud-en-nieuw-nergens-ontheffing-vuurwerkverbod",
+      "passages": [
+        "de deadline voor de aanvraag is verstreken en dat er geen aanvragen zijn gedaan"
+      ]
+    },
+    "broncontrole_gm1652_6fd77b292cf9": {
+      "titel": "Omroep Centraal · Controle met Peelland Interventieteam",
+      "url": "https://omroepcentraal.tv/illegaal-vuurwerk-vapes-en-sigaretten-in-beslag-genomen-in-gemert/",
+      "passages": [
+        "Het PIT trof op twee locaties illegaal vuurwerk aan."
+      ]
+    }
+  }
+}

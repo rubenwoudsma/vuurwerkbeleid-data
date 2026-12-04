@@ -1,0 +1,67 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0453",
+    "naam": "Velsen",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "categorie": "maatregel",
+      "onderwerp": "veiligheidsinzet",
+      "status": "besloten",
+      "toelichting": "Velsen neemt in het uitvoeringsprogramma 2026 preventieve en repressieve aanwezigheid in de wijk en een samenwerkingsactie met de politie op. Voor het gemeentelijke toezichtsteam is in december 300 uur gepland.",
+      "gemeentecode": "GM0453",
+      "bron_ids": [
+        "broncontrole_gm0453_f93e0638c84f"
+      ]
+    },
+    {
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "bevestigd",
+      "toelichting": "Velsen gebruikt inwonersmeldingen naast eigen waarnemingen en ervaringen uit eerdere jaren om de inzet te evalueren en bij te sturen. De gemeente houdt interventies bij in een registratiesysteem.",
+      "gemeentecode": "GM0453",
+      "bron_ids": [
+        "broncontrole_gm0453_f93e0638c84f"
+      ]
+    },
+    {
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De gemeente vermeldt dat voor 2026/2027 geen ontheffingen voor georganiseerde vuurwerkactiviteiten worden verleend.",
+      "uitkomst": "geen_ontheffingen",
+      "gemeentecode": "GM0453",
+      "bron_ids": [
+        "broncontrole_gm0453_2cb5b9097267"
+      ]
+    },
+    {
+      "gemeentecode": "GM0453",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0453_f93e0638c84f": {
+      "titel": "Velsen · Uitvoeringsprogramma VTH 2026",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR762725",
+      "passages": [
+        "Het reageren op overlastmeldingen van vuurwerk.",
+        "meldingen van inwoners en ervaringen uit de vorige jaren",
+        "In december 300 uur vanuit THOR"
+      ]
+    },
+    "broncontrole_gm0453_2cb5b9097267": {
+      "titel": "Velsen · Overige vergunningen",
+      "url": "https://www.velsen.nl/overige-vergunningen",
+      "passages": [
+        "geen ontheffingen verleend voor georganiseerde vuurwerkactiviteiten"
+      ]
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0743",
+    "naam": "Asten",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "categorie": "maatregel",
+      "onderwerp": "lokale_vuurwerkregels",
+      "status": "besloten",
+      "toelichting": "Met de APV die sinds 16 oktober 2026 geldt, zijn de afzonderlijke bepalingen over verkoop en gebruik van consumentenvuurwerk vervallen. Hieruit volgt geen lokaal besluit over F2-ontheffingen.",
+      "gemeentecode": "GM0743",
+      "bron_ids": [
+        "broncontrole_gm0743_7fdf715869a4",
+        "broncontrole_gm0743_67d67b384106"
+      ]
+    },
+    {
+      "gemeentecode": "GM0743",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0743",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0743",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "onbekend",
+      "toelichting": "Het beleid voor F2-ontheffingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0743_7fdf715869a4": {
+      "titel": "Asten · Algemene Plaatselijke Verordening 2026",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR767928/1",
+      "passages": [
+        "Artikel 2:73 Gebruik van consumentenvuurwerk",
+        "(Vervallen)"
+      ]
+    },
+    "broncontrole_gm0743_67d67b384106": {
+      "titel": "Asten · Algemene Plaatselijke Verordening 2017",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR455611",
+      "passages": [
+        "Artikel 2:73 Bezigen van consumentenvuurwerk tijdens de jaarwisseling"
+      ]
+    }
+  }
+}
