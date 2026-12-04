@@ -1,0 +1,49 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM1581",
+    "naam": "Utrechtse Heuvelrug",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM1581",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "bevestigd",
+      "toelichting": "De bron noemt Zo Gemeld als meldroute voor vuurwerkoverlast.",
+      "kanalen": [
+        "zo_gemeld"
+      ],
+      "bron_ids": [
+        "broncontrole_gm1581_61aecc90feba"
+      ]
+    },
+    {
+      "gemeentecode": "GM1581",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM1581",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "onbekend",
+      "toelichting": "Het beleid voor F2-ontheffingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm1581_61aecc90feba": {
+      "titel": "Vuurwerkverbod",
+      "url": "https://www.heuvelrug.nl/vuurwerkverbod",
+      "publicatiedatum": "2026-11-11",
+      "passages": [
+        "Gaat het om vuurwerkoverlast zonder dader, vernieling of vuurwerkafval in de openbare ruimte? Geef uw melding dan aan ons door . U kunt"
+      ]
+    }
+  }
+}
