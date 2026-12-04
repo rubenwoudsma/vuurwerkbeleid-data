@@ -1,0 +1,69 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0575",
+    "naam": "Noordwijk",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0575",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "bevestigd",
+      "toelichting": "De bron noemt Fixi als meldroute voor vuurwerkoverlast.",
+      "kanalen": [
+        "fixi"
+      ],
+      "bron_ids": [
+        "broncontrole_gm0575_f44b0415b0b3"
+      ]
+    },
+    {
+      "gemeentecode": "GM0575",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "bevestigd",
+      "toelichting": "De bron noemt politietelefoon als meldroute voor vuurwerkoverlast.",
+      "kanalen": [
+        "politie_telefoon"
+      ],
+      "bron_ids": [
+        "broncontrole_gm0575_76b03b65adf2"
+      ]
+    },
+    {
+      "gemeentecode": "GM0575",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0575",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "onbekend",
+      "toelichting": "Het beleid voor F2-ontheffingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0575_f44b0415b0b3": {
+      "titel": "Een veilige jaarwisseling",
+      "url": "https://www.noordwijk.nl/nieuws/een-veilige-jaarwisseling/",
+      "publicatiedatum": "2026-12-03",
+      "passages": [
+        "Heb je last van vuurwerkoverlast? Meld dit via Fixi.nl onder de categorie ‘Handhaving’. Geef zoveel mogelijk informatie door, zoals de locatie, het aantal"
+      ]
+    },
+    "broncontrole_gm0575_76b03b65adf2": {
+      "titel": "Vuurwerk afsteken",
+      "url": "https://www.noordwijk.nl/direct-regelen/vuurwerk-afsteken/",
+      "passages": [
+        "Onze handhavers zijn niet 24 uur per dag inzetbaar. Daarom adviseren wij jou om vuurwerkoverlast in de avonduren ook te melden bij de"
+      ]
+    }
+  }
+}

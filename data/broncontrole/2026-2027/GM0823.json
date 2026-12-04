@@ -1,0 +1,49 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0823",
+    "naam": "Oirschot",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0823",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "bevestigd",
+      "toelichting": "De bron noemt BuitenBeter als meldroute voor vuurwerkoverlast.",
+      "kanalen": [
+        "buitenbeter"
+      ],
+      "bron_ids": [
+        "broncontrole_gm0823_36552dbc7e87"
+      ]
+    },
+    {
+      "gemeentecode": "GM0823",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0823",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "onbekend",
+      "toelichting": "Het beleid voor F2-ontheffingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0823_36552dbc7e87": {
+      "titel": "Veiligheid - Vuurwerkoverlast of een onveilige situatie? Meld het!",
+      "url": "https://www.oirschot.nl/veiligheid-vuurwerkoverlast",
+      "publicatiedatum": "2026-11-30",
+      "passages": [
+        "Vuurwerkoverlast meldt u via Buiten Beter. Maak eenvoudig een melding via www.buitenbeter.nl/web/#/oirschot of met de Buiten Beter App. U kunt vuurwerkoverlast tijdens kan-tooruren"
+      ]
+    }
+  }
+}
