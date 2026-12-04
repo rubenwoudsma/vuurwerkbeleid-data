@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0299",
+    "naam": "Zevenaar",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Zevenaar koos met de andere twee genoemde gemeenten voor F2-ontheffingen op aanvraag als aan alle voorwaarden is voldaan. De bron vermeldt dat op het moment van beantwoording in geen van de drie gemeenten aanvragen waren gedaan.",
+      "uitkomst": "onder_voorwaarden",
+      "gemeentecode": "GM0299",
+      "bron_ids": [
+        "broncontrole_gm0299_53c2079e550a"
+      ]
+    },
+    {
+      "gemeentecode": "GM0299",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0299",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0299_53c2079e550a": {
+      "titel": "Westervoort · Antwoorden op commissievragen Integraal Veiligheidsplan",
+      "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Westervoort&id=9ce5ddb1-c663-487b-b3e8-d0837fb09dc0",
+      "passages": [
+        "De burgemeesters van Duiven, Westervoort en Zevenaar hebben ervoor gekozen om op aanvraag ontheffingen te verlenen.",
+        "De inzet van gemeente en politie blijft deze jaarwisseling op hetzelfde niveau als voorgaande jaren."
+      ]
+    }
+  }
+}

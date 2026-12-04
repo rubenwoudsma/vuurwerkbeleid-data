@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0473",
+    "naam": "Zandvoort",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De raadsbrief vermeldt dat voor 2026/2027 geen F2-ontheffingen worden verleend. Eventuele aanvragen worden volgens de beschreven afweging afgewezen.",
+      "uitkomst": "geen_ontheffingen",
+      "gemeentecode": "GM0473",
+      "bron_ids": [
+        "broncontrole_gm0473_8bd059894401"
+      ]
+    },
+    {
+      "gemeentecode": "GM0473",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0473",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0473_8bd059894401": {
+      "titel": "Zandvoort · Raadsinformatiebrief 2026/370656",
+      "url": "https://api.notubiz.nl/document/17491978/1",
+      "passages": [
+        "Er worden geen ontheffingen verleend",
+        "Als er alsnog aanvragen komen zullen deze met de argumenten zoals hierboven aangegeven worden afgewezen."
+      ]
+    }
+  }
+}

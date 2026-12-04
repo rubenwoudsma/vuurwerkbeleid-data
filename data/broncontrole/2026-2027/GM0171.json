@@ -1,0 +1,46 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0171",
+    "naam": "Noordoostpolder",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De burgemeester verleent deze jaarwisseling geen F2-ontheffingen. Het raadsmemo vermeldt overleg met veiligheidspartners.",
+      "uitkomst": "geen_ontheffingen",
+      "gemeentecode": "GM0171",
+      "bron_ids": [
+        "broncontrole_gm0171_caf8510b6fc8"
+      ]
+    },
+    {
+      "gemeentecode": "GM0171",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0171",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0171_caf8510b6fc8": {
+      "titel": "Noordoostpolder · Raadsmemo over F2-ontheffingen",
+      "url": "https://raad.noordoostpolder.nl/api/v1/meetings/2333/documents/45690",
+      "passages": [
+        "Voor de jaarwisseling van 2026/2027 zullen er geen ontheffingen op het vuurwerkverbod worden afgegeven"
+      ]
+    }
+  }
+}

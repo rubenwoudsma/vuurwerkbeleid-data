@@ -1,0 +1,63 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0394",
+    "naam": "Haarlemmermeer",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Haarlemmermeer verleent voor de jaarwisseling 2026/2027 geen F2-ontheffingen.",
+      "uitkomst": "geen_ontheffingen",
+      "gemeentecode": "GM0394",
+      "bron_ids": [
+        "broncontrole_gm0394_2d40119f83aa"
+      ]
+    },
+    {
+      "categorie": "maatregel",
+      "onderwerp": "veiligheidsinzet",
+      "status": "in_onderzoek",
+      "toelichting": "De burgemeester meldt op 24 november dat de inzet van politie en handhaving nog met partners wordt besproken.",
+      "gemeentecode": "GM0394",
+      "bron_ids": [
+        "broncontrole_gm0394_5550e4bafce7"
+      ]
+    },
+    {
+      "gemeentecode": "GM0394",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0394",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0394_2d40119f83aa": {
+      "titel": "Haarlemmermeer · Brief aan de raad over de Wet veilige jaarwisseling",
+      "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Haarlemmermeer&id=b4a0f154-b6fc-464c-9708-e5ce03610b5f",
+      "passages": [
+        "voor de jaarwisseling 2026-2027 geen ontheffingen worden verleend"
+      ]
+    },
+    "broncontrole_gm0394_5550e4bafce7": {
+      "titel": "Haarlemmermeer · Beantwoording schriftelijke vragen 13982016",
+      "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Haarlemmermeer&id=0f7f3bd9-ab0a-4d6b-9f5e-f3ae60c8f899",
+      "passages": [
+        "Hierover zijn wij nog in overleg met onze partners."
+      ]
+    }
+  }
+}

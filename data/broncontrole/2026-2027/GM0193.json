@@ -1,0 +1,79 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0193",
+    "naam": "Zwolle",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De raadsbrief bevestigt dat de burgemeester geen F2-ontheffingen verleent voor deze jaarwisseling.",
+      "uitkomst": "geen_ontheffingen",
+      "gemeentecode": "GM0193",
+      "bron_ids": [
+        "broncontrole_gm0193_cf3c571af93e"
+      ]
+    },
+    {
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "bevestigd",
+      "toelichting": "De veiligheidsregio verwijst voor overlast van illegaal vuurwerk waarbij de daders bekend zijn naar 0900-8844 van de politie. Dit is een regionale route.",
+      "kanalen": [
+        "politie_telefoon"
+      ],
+      "gemeentecode": "GM0193",
+      "bron_ids": [
+        "broncontrole_gm0193_bae416c16586",
+        "broncontrole_gm0193_226986610b58"
+      ]
+    },
+    {
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkschade",
+      "status": "bevestigd",
+      "toelichting": "De veiligheidsregio verwijst bij schade aan straatmeubilair of speeltoestellen naar de eigen gemeente.",
+      "kanalen": [],
+      "gemeentecode": "GM0193",
+      "bron_ids": [
+        "broncontrole_gm0193_bae416c16586",
+        "broncontrole_gm0193_226986610b58"
+      ]
+    },
+    {
+      "gemeentecode": "GM0193",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0193_cf3c571af93e": {
+      "titel": "Zwolle · Raadsbrief Vuurwerkverbod, geen ontheffingsmogelijkheid",
+      "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Zwolle&id=b76d0033-7720-49ea-95ba-4f8409561347",
+      "passages": [
+        "De burgemeester heeft besloten dat hij geen gebruik zal maken van deze mogelijkheid."
+      ]
+    },
+    "broncontrole_gm0193_bae416c16586": {
+      "titel": "Veiligheidsregio IJsselland · Veilige jaarwisseling",
+      "url": "https://www.vrijsselland.nl/veilige-jaarwisseling/",
+      "passages": [
+        "Overlast van illegaal vuurwerk en zijn de daders bekend? Bel 0900-8844.",
+        "Meld dit bij je gemeente. Bijvoorbeeld bij een kapotte abri, prullenbak of speeltoestel."
+      ]
+    },
+    "broncontrole_gm0193_226986610b58": {
+      "titel": "Wet veiligheidsregio’s · Bijlage bij artikel 8",
+      "url": "https://wetten.overheid.nl/BWBR0027466/2026-06-12",
+      "passages": [
+        "Dalfsen, Deventer, Hardenberg, Kampen, Olst-Wijhe, Ommen, Raalte, Staphorst, Steenwijkerland, Zwartewaterland, Zwolle."
+      ]
+    }
+  }
+}
