@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0263",
+    "naam": "Maasdriel",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0263",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0263",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0263",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De beleidsregel vermeldt dat de burgemeester geen vuurwerkontheffingen verleent.",
+      "uitkomst": "geen_ontheffingen",
+      "bron_ids": [
+        "broncontrole_gm0263_83d826f577a0"
+      ]
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0263_83d826f577a0": {
+      "titel": "Beleidsregel veilige jaarwisseling Maasdriel",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-451493.html",
+      "publicatiedatum": "2026-09-28",
+      "passages": [
+        "1. De burgemeester verleent geen ontheffing als bedoeld in artikel 9.2.2.1a, vierde lid, van de Wet milieubeheer voor het tot ontbranding brengen van"
+      ]
+    }
+  }
+}
