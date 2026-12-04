@@ -1,0 +1,46 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM1731",
+    "naam": "Midden-Drenthe",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM1731",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Verenigingen en stichtingen konden onder voorwaarden een F2-ontheffing aanvragen tot en met 25 oktober 2026.",
+      "bron_ids": [
+        "broncontrole_gm1731_5937ad4a4808"
+      ],
+      "uitkomst": "onder_voorwaarden"
+    },
+    {
+      "gemeentecode": "GM1731",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM1731",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm1731_5937ad4a4808": {
+      "titel": "Toestemming vuurwerk afsteken (ontheffing)",
+      "url": "https://www.middendrenthe.nl/vergunningen-ontheffingen/toestemming-vuurwerk-afsteken-ontheffing",
+      "passages": [
+        "Verenigingen en stichtingen kunnen onder voorwaarden een ontheffing aanvragen"
+      ]
+    }
+  }
+}

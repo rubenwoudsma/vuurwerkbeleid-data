@@ -1,0 +1,46 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0779",
+    "naam": "Geertruidenberg",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0779",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Verenigingen en stichtingen die een vuurwerkshow wilden organiseren, konden daarvoor onder voorwaarden een ontheffing aanvragen tot 9 oktober 2026.",
+      "bron_ids": [
+        "broncontrole_gm0779_565768340b3b"
+      ],
+      "uitkomst": "onder_voorwaarden"
+    },
+    {
+      "gemeentecode": "GM0779",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0779",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0779_565768340b3b": {
+      "titel": "Ontheffing vuurwerkverbod",
+      "url": "https://www.geertruidenberg.nl/alle-onderwerpen/vergunningen-en-ontheffingen/ontheffing-vuurwerkverbod/",
+      "passages": [
+        "een ontheffing aanvragen vóór 9 oktober 2026"
+      ]
+    }
+  }
+}

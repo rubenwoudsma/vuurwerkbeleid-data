@@ -1,0 +1,46 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM1774",
+    "naam": "Dinkelland",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM1774",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De burgemeester heeft besloten voor de komende jaarwisseling geen F2-ontheffingen te verlenen.",
+      "bron_ids": [
+        "broncontrole_gm1774_905339c6cb90"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM1774",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM1774",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm1774_905339c6cb90": {
+      "titel": "Geen vuurwerkontheffingen in Twente",
+      "url": "https://www.dinkelland.nl/geen-vuurwerkontheffingen-twente",
+      "passages": [
+        "ontheffingen in Dinkelland niet te verlenen"
+      ]
+    }
+  }
+}

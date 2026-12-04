@@ -1,0 +1,46 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0098",
+    "naam": "Weststellingwerf",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0098",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Weststellingwerf beoordeelt aanvragen individueel aan de hand van de landelijke voorwaarden. De gemeente stelt geen maximumaantal vast.",
+      "bron_ids": [
+        "broncontrole_gm0098_9e7d646cd02f"
+      ],
+      "uitkomst": "onder_voorwaarden"
+    },
+    {
+      "gemeentecode": "GM0098",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0098",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0098_9e7d646cd02f": {
+      "titel": "Gemeente kiest voor individuele beoordeling vuurwerkontheffingen",
+      "url": "https://www.weststellingwerf.nl/gemeente-kiest-voor-individuele-beoordeling-vuurwerkontheffingen",
+      "passages": [
+        "aanvragen voor de jaarwisseling 2026–2027 individueel te beoordelen"
+      ]
+    }
+  }
+}
