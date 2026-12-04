@@ -45,7 +45,8 @@ function readPolicy(record, source, body, season) {
   if (!policy) throw new Error('besluit bevat geen eenduidige ontheffingsregel');
   const hasSeason = lines.some(line => seasonMention.test(line));
   const otherSeason = lines.some(line => /\b20\d{2}\s*[-–/]\s*20\d{2}\b/.test(line));
-  const ongoing = !otherSeason && lines.some(line => /\bin werking\b.{0,50}\b(?:bekendmaking|publicatie)\b/i.test(line));
+  const ongoing = !otherSeason && lines.some(line =>
+    /\bin werking\b.{0,50}\b(?:bekendmaking|publicatie)\b|\b(?:bekendmaking|publicatie)\b.{0,55}\bin werking\b/i.test(line));
   if (!hasSeason && !ongoing) throw new Error('geldigheid voor de jaarwisseling is onduidelijk');
   return policy;
 }

@@ -10,9 +10,11 @@
       "gemeentecode": "GM0439",
       "categorie": "gebruik_meldingen",
       "onderwerp": "vuurwerkoverlast",
-      "status": "onbekend",
-      "toelichting": "Het gebruik van meldingen bleef open.",
-      "bron_ids": []
+      "status": "bevestigd",
+      "toelichting": "De app stuurt de locatie mee en de melding komt bij Handhaving terecht. Boa’s gebruiken de locatie om gerichter te reageren. De gemeente ziet waar overlast zich concentreert.",
+      "bron_ids": [
+        "broncontrole_gm0439_e5635b4fd2b2"
+      ]
     },
     {
       "gemeentecode": "GM0439",
@@ -29,9 +31,14 @@
       "gemeentecode": "GM0439",
       "categorie": "meldroute",
       "onderwerp": "vuurwerkoverlast",
-      "status": "onbekend",
-      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
-      "bron_ids": []
+      "status": "bevestigd",
+      "toelichting": "De gemeente verwijst voor vuurwerkoverlast naar de app Zo Gemeld.",
+      "bron_ids": [
+        "broncontrole_gm0439_e5635b4fd2b2"
+      ],
+      "kanalen": [
+        "zo_gemeld"
+      ]
     }
   ],
   "bronnen": {
@@ -41,6 +48,14 @@
       "publicatiedatum": "2026-10-26",
       "passages": [
         "De burgemeester van Purmerend verleent voor de jaarwisseling 2026-2027 geen ontheffingen als bedoeld in artikel 9.2.2.1a, vierde lid, van de Wet milieubeheer. Aanvragen"
+      ]
+    },
+    "broncontrole_gm0439_e5635b4fd2b2": {
+      "titel": "Veiligheid voorop bij integrale controle op vuurwerk en explosieven",
+      "url": "https://purmerend.nl/nieuws/veiligheid-voorop-bij-integrale-controle-op-vuurwerk-en-explosieven",
+      "passages": [
+        "app Zo Gemeld",
+        "gerichter naar de betreffende plaats"
       ]
     }
   }

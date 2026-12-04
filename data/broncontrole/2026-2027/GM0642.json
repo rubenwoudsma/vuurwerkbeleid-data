@@ -8,14 +8,6 @@
   "bevindingen": [
     {
       "gemeentecode": "GM0642",
-      "categorie": "meldroute",
-      "onderwerp": "vuurwerkoverlast",
-      "status": "onbekend",
-      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
-      "bron_ids": []
-    },
-    {
-      "gemeentecode": "GM0642",
       "categorie": "gebruik_meldingen",
       "onderwerp": "vuurwerkoverlast",
       "status": "onbekend",
@@ -27,11 +19,19 @@
       "categorie": "maatregel",
       "onderwerp": "ontheffingen",
       "status": "besloten",
-      "toelichting": "De beleidsregel laat F2-ontheffingen toe als aan de lokale voorwaarden is voldaan.",
+      "toelichting": "Zwijndrecht staat een F2-ontheffing alleen toe onder voorwaarden. De vereniging of stichting moet sterk lokaal verbonden zijn en in Zwijndrecht in het Handelsregister staan. Ook moet de aanvraag aan de vuurwerkregeling voldoen en moeten de hulpdiensten positief adviseren.",
       "uitkomst": "onder_voorwaarden",
       "bron_ids": [
         "broncontrole_gm0642_63ac169d3c57"
       ]
+    },
+    {
+      "gemeentecode": "GM0642",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
     }
   ],
   "bronnen": {
@@ -40,7 +40,10 @@
       "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-432717.html",
       "publicatiedatum": "2026-09-15",
       "passages": [
-        "van F2-vuurwerk tussen 31 december 18.00 uur en 1 januari 02.00 uur, tenzij aan de volgende voorwaarden wordt voldaan;"
+        "tenzij aan de volgende voorwaarden",
+        "sterk verankerde lokale binding",
+        "aan alle voorwaarden wordt voldaan",
+        "hulpdiensten een positief advies geven"
       ]
     }
   }

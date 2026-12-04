@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM1714",
+    "naam": "Sluis",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM1714",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM1714",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Sluis behandelt aanvragen van lokale verenigingen en stichtingen onder voorwaarden. De beleidsregel noemt maximaal één ontheffing per kern.",
+      "bron_ids": [
+        "broncontrole_gm1714_8469fe0d7edf"
+      ],
+      "uitkomst": "onder_voorwaarden"
+    },
+    {
+      "gemeentecode": "GM1714",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm1714_8469fe0d7edf": {
+      "titel": "Beleidsregels vuurwerkontheffingen jaarwisseling gemeente Sluis 2026",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-489266.html",
+      "publicatiedatum": "2026-10-20",
+      "passages": [
+        "5. De burgemeester daarom kiest voor een systeem waarbij per kern maximaal één ontheffing voor het georganiseerd afsteken van vuurwerk tijdens de jaarwisseling"
+      ]
+    }
+  }
+}
