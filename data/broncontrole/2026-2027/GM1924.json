@@ -1,0 +1,49 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM1924",
+    "naam": "Goeree-Overflakkee",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM1924",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "bevestigd",
+      "toelichting": "De bron noemt politietelefoon als meldroute voor vuurwerkoverlast.",
+      "kanalen": [
+        "politie_telefoon"
+      ],
+      "bron_ids": [
+        "broncontrole_gm1924_4b50da91e875"
+      ]
+    },
+    {
+      "gemeentecode": "GM1924",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM1924",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "onbekend",
+      "toelichting": "Het beleid voor F2-ontheffingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm1924_4b50da91e875": {
+      "titel": "Campagne Goeree-Overflakkee tegen handel en opslag van vuurwerk",
+      "url": "https://www.goeree-overflakkee.nl/campagne-goeree-overflakkee-tegen-handel-en-opslag-van-vuurwerk",
+      "publicatiedatum": "2026-11-17",
+      "passages": [
+        "Bij een verdachte situatie kunnen inwoners contact opnemen met de politie via 0900-8844. Is er direct gevaar, bel dan 112. Wie liever niet"
+      ]
+    }
+  }
+}
