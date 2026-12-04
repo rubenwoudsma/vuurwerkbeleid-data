@@ -1,0 +1,45 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0297",
+    "naam": "Zaltbommel",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0297",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0297",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "bevestigd",
+      "toelichting": "De gemeente beschrijft dat meldingen helpen om toezicht of handhaving te richten.",
+      "bron_ids": [
+        "broncontrole_gm0297_74869a8da797"
+      ]
+    },
+    {
+      "gemeentecode": "GM0297",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "onbekend",
+      "toelichting": "Het beleid voor F2-ontheffingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0297_74869a8da797": {
+      "titel": "Vuurwerkoverlast? Meld het!",
+      "url": "https://www.zaltbommel.nl/inwoner-en-ondernemer/wonen-en-leven/oud-en-nieuw/vuurwerkoverlast-meld-het",
+      "passages": [
+        "Met uw meldingen krijgen de handhavers een goed overzicht om preventief op de juiste plaats aanwezig te kunnen zijn. Zij gebruiken meldingen om"
+      ]
+    }
+  }
+}
