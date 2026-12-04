@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM1969",
+    "naam": "Westerkwartier",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM1969",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM1969",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM1969",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De beleidsregel stelt een maximum voor het verlenen van georganiseerde vuurwerkontheffingen.",
+      "uitkomst": "onder_voorwaarden",
+      "bron_ids": [
+        "broncontrole_gm1969_74fe7a1974e2"
+      ]
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm1969_74fe7a1974e2": {
+      "titel": "Beleidsregel ontheffing vuurwerkverbod gemeente Westerkwartier 2026",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-452418.html",
+      "publicatiedatum": "2026-09-24",
+      "passages": [
+        "1. Per locatie en tijdsperiode wordt maximaal één ontheffing verleend. Indien voor dezelfde locatie en dezelfde tijdsperiode meerdere aanvragen worden ingediend die voor"
+      ]
+    }
+  }
+}
