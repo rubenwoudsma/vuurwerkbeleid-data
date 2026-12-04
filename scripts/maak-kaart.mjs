@@ -1,11 +1,12 @@
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { basename, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { latestSnapshot, readSnapshot } from './lees-peiling.mjs';
 
 const root = new URL('../', import.meta.url);
-const datasetPath = process.argv[2] ?? fileURLToPath(new URL('data/2026-12-04.json', root));
-const dataset = JSON.parse(await readFile(datasetPath, 'utf8'));
-const year = dataset.peildatum.slice(0, 4);
+const datasetPath = process.argv[2] ?? await latestSnapshot();
+const dataset = await readSnapshot(datasetPath);
+const year = dataset.jaarwisseling.slice(0, 4);
 const endpoint = new URL(`https://service.pdok.nl/cbs/wijken-en-buurten-${year}/wfs/v1_0`);
 endpoint.search = new URLSearchParams({
   service: 'WFS',

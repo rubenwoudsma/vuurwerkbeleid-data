@@ -9,7 +9,7 @@ const officialSearch = 'https://repository.overheid.nl/sru';
 const outputDirectory = fileURLToPath(new URL('../harvest/', import.meta.url));
 const paths = [
   '/vuurwerk', '/landelijk-vuurwerkverbod', '/jaarwisseling', '/oud-en-nieuw',
-  '/melding-openbare-ruimte', '/melding-doen', '/meldingen',
+  '/vuurwerkoverlast', '/vuurwerkoverlast-melden', '/melding-openbare-ruimte', '/melding-doen', '/meldingen',
 ];
 const fireworks = /vuurwerk|carbid/i;
 const yearEnd = /jaarwisseling|oud[ -]+en[ -]+nieuw/i;
@@ -84,7 +84,7 @@ function candidate({ url, body }, reason) {
   return { url: url.href, titel: heading || title, onderwerpen: subjects, gevonden_via: reason };
 }
 
-async function download(url) {
+export async function download(url) {
   const response = await fetch(url, {
     signal: AbortSignal.timeout(8_000),
     headers: { 'User-Agent': 'Vuurwerkbeleid-data/0.1 (onderzoek naar openbare gemeentelijke informatie)' },
@@ -109,6 +109,14 @@ async function download(url) {
     body += decoder.decode(value, { stream: true });
   }
   return { url: new URL(response.url), body: body + decoder.decode() };
+}
+
+export function sourceText(html) {
+  const content = html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/i)?.[1]
+    ?? html.match(/<article\b[^>]*>([\s\S]*?)<\/article>/i)?.[1] ?? html;
+  return content.replace(/<(nav|header|footer|aside|script|style|template|noscript)\b[^>]*>[\s\S]*?<\/\1>/gi, ' ')
+    .split(/<\/(?:p|li|h[1-6]|tr|div|section|dt|dd)>|<br\s*\/?>/gi)
+    .map(visible).filter(Boolean);
 }
 
 function municipalityLinks(html) {

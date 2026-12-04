@@ -15,7 +15,7 @@ Hier staat wat in de geraadpleegde openbare informatie kon worden vastgesteld. D
 - `gemeenten` bevat de gemeentecode, naam en rol in deze peiling. De codes zijn afkomstig uit [TOOI, Register gemeenten compleet, versie 5](https://identifier.overheid.nl/tooi/set/rwc_gemeenten_compleet/5) en staan als `GM` plus vier cijfers in de dataset.
 - `bevindingen` bevat per gemeente een regel per observatie, met categorie (`meldroute`, `gebruik_meldingen` of `maatregel`), onderwerp, status, toelichting en verwijzingen naar bronnen.
 - Waar van toepassing gebruiken bevindingen `kanalen` voor bevestigde meldroutes en `uitkomst` voor het ontheffingenbesluit. Die velden sturen de kaartlagen.
-- De kaart rekent gemeentelijke webformulieren, meldapps en WhatsApp tot digitale gemeentelijke meldroutes. In de toelichting per gemeente staat het specifieke kanaal.
+- De kaart rekent gemeentelijke webformulieren, meldapps, e-mail en WhatsApp tot digitale gemeentelijke meldroutes. In de toelichting per gemeente staat het specifieke kanaal.
 - De kaart toont bij ontheffingen het beleid van de gemeente. `onder_voorwaarden` betekent dat de gemeente aanvragen beoordeelt. Een verleende ontheffing vraagt een aparte bron.
 - `bronnen` bevat de bronverwijzingen met titel, URL en waar vastgesteld de publicatiedatum. Bij beperkt raadpleegbare bronnen staat welke informatie beschikbaar was. `contextbron_ids` verwijst naar de bronnen voor de afbakening, codes, herindeling en landelijke meldroute.
 - `bevestigd` staat voor een expliciete vermelding in een geraadpleegde bron. De maatregelstatussen `in_onderzoek`, `aangekondigd` en `besloten` geven aan hoever een maatregel volgens de bron was gevorderd. Voeg `uitgevoerd` toe zodra uitvoering uit een bron blijkt.
@@ -47,7 +47,9 @@ Maak uit een landelijke zoekronde een controlelijst met de verwijzingen per geme
 node scripts/maak-controlelijst.mjs harvest/2026-12-04T11-51-44-502Z.json
 ```
 
-Start een landelijke zoekronde via [GitHub Actions → Bronnen verzamelen](https://github.com/rubenwoudsma/vuurwerkbeleid-data/actions/workflows/bronnen-verzamelen.yml) met **Run workflow**. Na de run kun je de zoekresultaten en controlelijst downloaden onder **Artifacts**. De broncontrole en het verwerken van bevindingen in de dataset volgen de [onderzoeksmethode](METHODE.md).
+De [landelijke broncontrole](https://github.com/rubenwoudsma/vuurwerkbeleid-data/actions/workflows/bronnen-verzamelen.yml) loopt dagelijks om 05.23 uur UTC en kan ook direct starten via **Run workflow**. De Action doorzoekt het volledige register, leest voor openstaande gemeenten de gevonden bronpagina's en toetst tekstpassages aan regels voor meldroutes, gebruik van meldingen en F2-ontheffingen. Het bestand **broncontrole** onder **Artifacts** bevat het rapport voor alle gemeenten, met links, onzekerheden en ophaalfouten. Een kandidaat kan buiten de automatische herkenning vallen. Raadpleeg de bron en zoek zo nodig verder volgens de [onderzoeksmethode](METHODE.md).
+
+De Action zet onderbouwde voorstellen in groepen van maximaal twintig naast elkaar klaar als pull requests. Per gemeente bevat het bestand onder **data/broncontrole/** de peildatum, bevindingen, bronlinks en korte passages. Controleer het voorstel en pas zo nodig de bestanden aan voordat je het samenvoegt. Gemeenten zonder voorstel blijven in het rapport openstaan. Voor het aanmaken van pull requests is in de Actions-instellingen van de repo de optie **Allow GitHub Actions to create and approve pull requests** nodig. De workflow maakt alleen voorstellen aan.
 
 ## Uitbreiden naar een landelijke kaart
 
@@ -63,4 +65,4 @@ Open `harvest/kaart-2026-12-04.html` in een browser. Het bestand bevat de datase
 
 Het script koppelt op gemeentecode aan de CBS-gemeentelaag via PDOK en vereenvoudigt de landgeometrie voor weergave. Wijdemeren blijft als zelfstandige gemeente zichtbaar op deze peildatum. Geef optioneel een ander databestand mee om een volgende peiling te gebruiken. [CBS Wijk- en buurtkaart 2026](https://www.cbs.nl/nl-nl/dossier/nederland-regionaal/geografische-data/wijk-en-buurtkaart-2026) · [PDOK-webservice](https://www.pdok.nl/ogc-webservices/-/article/cbs-wijken-en-buurten)
 
-GitHub Pages gebruikt `docs/index.html` op de branch `main`. Bouw na een onderzoeksupdate de juiste peiling, controleer de kaart en kopieer het nieuwe HTML-bestand naar `docs/index.html`. Een push van die versie naar `main` publiceert de kaart op dezelfde URL.
+De [publicatieworkflow](https://github.com/rubenwoudsma/vuurwerkbeleid-data/actions/workflows/kaart-publiceren.yml) bouwt en publiceert de kaart na wijzigingen in de dataset op de hoofdbranch. Een open voorstel heeft geen invloed op de gepubliceerde kaart.

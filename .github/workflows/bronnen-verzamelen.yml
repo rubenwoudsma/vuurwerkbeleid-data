@@ -1,15 +1,21 @@
-name: Bronnen verzamelen
+name: Landelijke broncontrole
 
 on:
   workflow_dispatch:
+  schedule:
+    - cron: '23 5 * * *'
+
+concurrency:
+  group: landelijke-broncontrole
+  cancel-in-progress: false
 
 permissions:
   contents: read
 
 jobs:
-  broncontrole-voorbereiden:
+  bronnen-controleren:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 90
     steps:
       - name: Onderzoeksrepo ophalen
         uses: actions/checkout@v6
@@ -20,14 +26,15 @@ jobs:
         with:
           node-version: '24'
       - name: Harvesting testen
-        run: node --test --test-isolation=none scripts/harvest.test.mjs
-      - name: Bronnen en controlelijst verzamelen
+        run: node --test --test-isolation=none scripts/*.test.mjs
+      - name: Bronnen verzamelen en controleren
         shell: bash
         run: |
-          node --use-system-ca scripts/harvest.mjs
+          start=$(node --input-type=module -e "import {readSnapshot} from './scripts/lees-peiling.mjs'; console.log((await readSnapshot()).jaarwisseling.slice(0,4)+'-08-01')")
+          node --use-system-ca scripts/harvest.mjs --vanaf "$start"
           runs=(harvest/*Z.json)
-          datasets=(data/????-??-??.json)
-          node scripts/maak-controlelijst.mjs "${runs[0]}" "${datasets[-1]}"
+          node scripts/maak-controlelijst.mjs "${runs[0]}"
+          node --use-system-ca scripts/controleer-bronnen.mjs "${runs[0]}"
       - name: Zoekresultaten en controlelijst bewaren
         uses: actions/upload-artifact@v4
         with:
@@ -35,4 +42,30 @@ jobs:
           path: |
             harvest/*Z.json
             harvest/controlelijst-*.md
+            harvest/broncontrole/
           if-no-files-found: error
+  voorstellen:
+    needs: bronnen-controleren
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - uses: actions/download-artifact@v4
+        with:
+          name: broncontrole
+          path: harvest
+      - name: Pull requests klaarzetten
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          node scripts/maak-voorstellen.mjs

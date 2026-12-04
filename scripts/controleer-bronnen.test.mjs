@@ -1,0 +1,31 @@
+import assert from 'node:assert/strict';
+import test from 'node:test';
+import { extract } from './controleer-bronnen.mjs';
+
+const season = '2026/2027';
+const checkedOn = '2026-12-04';
+const page = (url, body) => ({ url: new URL(url), body: '<main>' + body + '</main>' });
+
+test('gebruikt de expliciete vuurwerkroute uit de tekst en negeert de navigatie', () => {
+  const found = extract({ titel: 'Vuurwerkoverlast' }, page('https://gemeente.example/vuurwerk',
+    '<nav><p>Meld vuurwerkoverlast via WhatsApp.</p></nav>' +
+    '<p>Vuurwerkoverlast meldt u via BuitenBeter.</p>' +
+    '<p>Met uw meldingen zijn wij preventief op de juiste plek aanwezig.</p>'), season, checkedOn);
+  assert.deepEqual(found.map(row => row.categorie), ['meldroute', 'gebruik_meldingen']);
+  assert.deepEqual(found[0].kanalen, ['buitenbeter']);
+  assert.equal(found[0].source.url, 'https://gemeente.example/vuurwerk');
+});
+
+test('hergebruikt geen expliciet oud jaar of oude publicatiedatum', () => {
+  const outdated = page('https://gemeente.example/vuurwerk', '<p>Meld vuurwerkoverlast via Fixi.</p>');
+  assert.deepEqual(extract({ titel: 'Jaarwisseling 2025/2026' }, outdated, season, checkedOn), []);
+  assert.deepEqual(extract({ titel: 'Vuurwerkoverlast', publicatiedatum: '2025-12-31' }, outdated, season, checkedOn), []);
+});
+
+test('leidt beleid af uit een inhoudelijke passage in het Gemeenteblad', () => {
+  const candidate = { titel: 'Beleidsregel veilige jaarwisseling', publicatiedatum: '2026-09-10' };
+  const url = 'https://zoek.officielebekendmakingen.nl/gmb-2026-1000.html';
+  const result = extract(candidate, page(url, '<p>De burgemeester van Voorbeeld verleent geen ontheffing voor het afsteken van F2-vuurwerk.</p>'), season, checkedOn);
+  assert.equal(result[0].uitkomst, 'geen_ontheffingen');
+  assert.deepEqual(extract(candidate, page(url, '<p>De burgemeester kan overwegen om geen ontheffingen te verlenen.</p>'), season, checkedOn), []);
+});

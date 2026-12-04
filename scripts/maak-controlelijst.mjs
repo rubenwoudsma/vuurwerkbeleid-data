@@ -1,12 +1,12 @@
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { readSnapshot } from './lees-peiling.mjs';
 
 const root = new URL('../', import.meta.url);
-const [runPath, datasetPath = new URL('data/2026-12-04.json', root)] = process.argv.slice(2);
+const [runPath, datasetPath] = process.argv.slice(2);
 if (!runPath) throw new Error('Gebruik node scripts/maak-controlelijst.mjs HARVEST.json [DATASET.json]');
-const [run, dataset] = await Promise.all([runPath, datasetPath].map(async path =>
-  JSON.parse(await readFile(path, 'utf8'))));
+const [run, dataset] = await Promise.all([JSON.parse(await readFile(runPath, 'utf8')), readSnapshot(datasetPath)]);
 if (run.aantal_gemeenten !== run.gemeenten_in_register || run.gemeenten.length !== run.gemeenten_in_register) {
   throw new Error('Kies voor de landelijke controlelijst de uitvoer van een volledige zoekronde.');
 }
