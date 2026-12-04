@@ -27,8 +27,8 @@
       "categorie": "maatregel",
       "onderwerp": "ontheffingen",
       "status": "besloten",
-      "toelichting": "De beleidsregel vermeldt dat de burgemeester geen vuurwerkontheffingen verleent.",
-      "uitkomst": "geen_ontheffingen",
+      "toelichting": "De beleidsregel laat F2-ontheffingen toe als aan de lokale voorwaarden is voldaan.",
+      "uitkomst": "onder_voorwaarden",
       "bron_ids": [
         "broncontrole_gm0642_63ac169d3c57"
       ]
@@ -40,7 +40,7 @@
       "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-432717.html",
       "publicatiedatum": "2026-09-15",
       "passages": [
-        "De burgemeester van Zwijndrecht maakt geen gebruik van zijn bevoegdheid om ontheffing te verlenen als bedoeld in artikel 9.2.2. 1a, vierder lid, van"
+        "van F2-vuurwerk tussen 31 december 18.00 uur en 1 januari 02.00 uur, tenzij aan de volgende voorwaarden wordt voldaan;"
       ]
     }
   }
