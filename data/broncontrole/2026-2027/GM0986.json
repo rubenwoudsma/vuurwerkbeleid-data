@@ -1,0 +1,46 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0986",
+    "naam": "Voerendaal",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0986",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "uitkomst": "geen_ontheffingen",
+      "toelichting": "Voerendaal verleent deze jaarwisseling geen ontheffingen voor georganiseerde vuurwerkactiviteiten.",
+      "bron_ids": [
+        "broncontrole_gm0986_07597c81a9fd"
+      ]
+    },
+    {
+      "gemeentecode": "GM0986",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "status": "onbekend",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0986",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "status": "onbekend",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0986_07597c81a9fd": {
+      "titel": "Voerendaal · Vuurwerk",
+      "url": "https://www.voerendaal.nl/over-voerendaal/veiligheid/vuurwerk",
+      "passages": [
+        "In gemeente Voerendaal is besloten dit jaar geen ontheffingen hiervoor te verlenen"
+      ]
+    }
+  }
+}

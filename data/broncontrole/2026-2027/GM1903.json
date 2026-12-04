@@ -1,0 +1,54 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM1903",
+    "naam": "Eijsden-Margraten",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM1903",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "uitkomst": "geen_ontheffingen",
+      "toelichting": "Meerssen publiceert dat de Zuid-Limburgse gemeenten gezamenlijk hebben besloten geen ontheffingen te geven. Eijsden-Margraten behoort volgens de wettelijke indeling tot Zuid-Limburg.",
+      "bron_ids": [
+        "broncontrole_gm1903_f2ac57a1af28",
+        "broncontrole_gm1903_226986610b58"
+      ]
+    },
+    {
+      "gemeentecode": "GM1903",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "status": "onbekend",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM1903",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "status": "onbekend",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm1903_f2ac57a1af28": {
+      "titel": "Meerssen · Vuurwerk afsteken",
+      "url": "https://www.meerssen.nl/vuurwerk-afsteken",
+      "passages": [
+        "samen met alle gemeenten in Zuid-Limburg besloten om geen ontheffingen te geven"
+      ]
+    },
+    "broncontrole_gm1903_226986610b58": {
+      "titel": "Wet veiligheidsregio’s · Bijlage bij artikel 8",
+      "url": "https://wetten.overheid.nl/BWBR0027466/2026-06-12",
+      "passages": [
+        "Beek, Beekdaelen, Brunssum, Eijsden-Margraten, Gulpen-Wittem, Heerlen, Kerkrade, Landgraaf, Maastricht, Meerssen, Simpelveld, Sittard-Geleen, Stein, Vaals, Valkenburg aan de Geul, Voerendaal."
+      ]
+    }
+  }
+}
