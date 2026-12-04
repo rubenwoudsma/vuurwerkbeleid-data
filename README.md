@@ -16,6 +16,26 @@ Hier staat wat in de geraadpleegde openbare informatie kon worden vastgesteld. D
 - `bevestigd` staat voor een expliciete vermelding in een geraadpleegde bron. De maatregelstatussen `in_onderzoek`, `aangekondigd` en `besloten` geven aan hoever een maatregel volgens de bron was gevorderd. Voeg `uitgevoerd` toe zodra uitvoering uit een bron blijkt.
 - `onbekend` betekent dat een bevinding niet kon worden bevestigd. `onbevestigde_berichtgeving` betekent dat er een concrete aanwijzing in de berichtgeving is, waarvan bevestiging nog ontbreekt. Meerdere regels over hetzelfde onderwerp kunnen verschillende bronnen of besluitstatussen beschrijven.
 
+## Bronnen verzamelen
+
+Draai het script vanuit de repository met Node.js 24 of hoger.
+
+```powershell
+node --use-system-ca scripts/harvest.mjs
+```
+
+Met deze opdracht beperk je de proef tot Huizen en Amersfoort en kies je de begindatum van de zoekactie in het Gemeenteblad.
+
+```powershell
+node --use-system-ca scripts/harvest.mjs --gemeente Huizen --gemeente Amersfoort --vanaf 2026-08-01
+```
+
+Het script leest de actuele gemeentelijst, codes en websites uit het [Register van Overheidsorganisaties](https://organisaties.overheid.nl/Gemeenten/). Per website zoekt het in links, sitemaps en gangbare webadressen. Daarnaast doorzoekt het de titels van officiële publicaties via de zoekdienst van Overheid.nl. Resultaten uit het Gemeenteblad worden op uitgeversnaam gekoppeld aan een gemeente. Standaard begint die zoekactie op 1 augustus van de lopende jaarwisselingsperiode. De datum `--vanaf` verandert alleen de zoekperiode voor het Gemeenteblad. De gemeentelijst en websites worden op het moment van de run gelezen.
+
+Elke run schrijft een nieuw JSON-bestand met tijdstempel onder `harvest/`. Daarin staan per gemeente de kandidaatbronnen, hun herkomst en eventuele ophaalproblemen. Controleer vóór opname in de dataset of de pagina over de bedoelde gemeente en jaarwisseling gaat, welke meldroute ze beschrijft en of een maatregel is onderzocht, aangekondigd, besloten of uitgevoerd. Een lege lijst kan ontstaan door de beperkte zoekronde, een onbereikbare website of een pagina die pas in de browser wordt opgebouwd. Officiële publicaties uit de zoekdienst zijn geselecteerd op titel en moeten nog worden gelezen. Bij een landelijke run staan niet-gekoppelde publicaties apart in de uitvoer. De bestanden in `data/` worden alleen na controle bijgewerkt.
+
+Met `node --test --test-isolation=none scripts/harvest.test.mjs` controleer je de verwerking van voorbeeldpagina’s en zoekresultaten zonder internetverbinding.
+
 ## Uitbreiden naar een landelijke kaart
 
 Neem voor iedere peildatum de dan geldige gemeenten uit TOOI. Zoek per gemeente naar de vuurwerk- of jaarwisselingspagina, het meldformulier en besluiten in het Gemeenteblad. Controleer de gevonden bronnen en leg per bevinding vast wat ze ondersteunen. Sla een nieuwe peiling op als `data/JJJJ-MM-DD.json`, zodat eerdere waarnemingen terug te vinden blijven. [TOOI](https://identifier.overheid.nl/tooi/set/rwc_gemeenten_compleet/5) · [Gemeenteblad](https://www.officielebekendmakingen.nl/gemeenteblad)
