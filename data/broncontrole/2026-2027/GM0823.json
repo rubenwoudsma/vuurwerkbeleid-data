@@ -1,0 +1,60 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0823",
+    "naam": "Oirschot",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0823",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "bevestigd",
+      "toelichting": "De bron noemt BuitenBeter als meldroute voor vuurwerkoverlast.",
+      "kanalen": [
+        "buitenbeter"
+      ],
+      "bron_ids": [
+        "broncontrole_gm0823_36552dbc7e87"
+      ]
+    },
+    {
+      "gemeentecode": "GM0823",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0823",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De beleidsregel vermeldt dat de burgemeester geen vuurwerkontheffingen verleent.",
+      "uitkomst": "geen_ontheffingen",
+      "bron_ids": [
+        "broncontrole_gm0823_af15882b53b8"
+      ]
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0823_36552dbc7e87": {
+      "titel": "Veiligheid - Vuurwerkoverlast of een onveilige situatie? Meld het!",
+      "url": "https://www.oirschot.nl/veiligheid-vuurwerkoverlast",
+      "publicatiedatum": "2026-11-30",
+      "passages": [
+        "Vuurwerkoverlast meldt u via Buiten Beter. Maak eenvoudig een melding via www.buitenbeter.nl/web/#/oirschot of met de Buiten Beter App. U kunt vuurwerkoverlast tijdens kan-tooruren"
+      ]
+    },
+    "broncontrole_gm0823_af15882b53b8": {
+      "titel": "Beleidsregel nulbeleid vuurwerkontheffingen jaarwisseling 2026/2027 gemeente Oirschot",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-508097.html",
+      "publicatiedatum": "2026-11-03",
+      "passages": [
+        "1. De burgemeester maakt voor de jaarwisseling 2026/2027 geen gebruik van de bevoegdheid om ontheffingen te verlenen voor het bezit en het tot"
+      ]
+    }
+  }
+}

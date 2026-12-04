@@ -1,0 +1,59 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0826",
+    "naam": "Oosterhout",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0826",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "bevestigd",
+      "toelichting": "De bron noemt BuitenBeter als meldroute voor vuurwerkoverlast.",
+      "kanalen": [
+        "buitenbeter"
+      ],
+      "bron_ids": [
+        "broncontrole_gm0826_e042511b2737"
+      ]
+    },
+    {
+      "gemeentecode": "GM0826",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0826",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De beleidsregel vermeldt dat de burgemeester geen vuurwerkontheffingen verleent.",
+      "uitkomst": "geen_ontheffingen",
+      "bron_ids": [
+        "broncontrole_gm0826_511294d87d19"
+      ]
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0826_e042511b2737": {
+      "titel": "Overlast (illegaal) vuurwerk",
+      "url": "https://www.oosterhout.nl/melding-klacht-en-bezwaar/melden-bij-de-gemeente/melden-overlast/overlast-illegaal-vuurwerk",
+      "passages": [
+        "Ervaart u overlast door vuurwerk? Dan helpt u ons door dat te melden. Geef uw melding door aan het Meldpunt Openbare Ruimte, 24"
+      ]
+    },
+    "broncontrole_gm0826_511294d87d19": {
+      "titel": "Beleidsregel veilige jaarwisseling Oosterhout 2026-2027",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-556116.html",
+      "publicatiedatum": "2026-11-30",
+      "passages": [
+        "De burgemeester van Oosterhout verleent voor de jaarwisseling 2026–2027 geen ontheffingen als bedoeld in artikel 9.2.2.1a, vierde lid, van de Wet milieubeheer."
+      ]
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0269",
+    "naam": "Oldebroek",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0269",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0269",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0269",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De beleidsregel vermeldt dat de burgemeester geen vuurwerkontheffingen verleent.",
+      "uitkomst": "geen_ontheffingen",
+      "bron_ids": [
+        "broncontrole_gm0269_8d9b54ac7f0d"
+      ]
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0269_8d9b54ac7f0d": {
+      "titel": "Beleidsregel veilige jaarwisseling gemeente Oldebroek 2026-2027",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-419581.html",
+      "publicatiedatum": "2026-09-09",
+      "passages": [
+        "De burgemeester van de gemeente Oldebroek zal voorafgaand aan de jaarwisseling van 2026-2027 geen ontheffing als bedoeld in artikel 9.2.2.1a, vierde lid, van"
+      ]
+    }
+  }
+}
