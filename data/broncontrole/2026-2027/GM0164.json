@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0164",
+    "naam": "Hengelo",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0164",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0164",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0164",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De beleidsregel vermeldt dat de burgemeester geen vuurwerkontheffingen verleent.",
+      "uitkomst": "geen_ontheffingen",
+      "bron_ids": [
+        "broncontrole_gm0164_2e03b870bac9"
+      ]
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0164_2e03b870bac9": {
+      "titel": "Beleidsregel veilige jaarwisseling gemeente Hengelo",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-525289.html",
+      "publicatiedatum": "2026-11-18",
+      "passages": [
+        "De burgemeester van de gemeente Hengelo zal voorafgaand aan de jaarwisseling geen ontheffing als bedoeld in artikel 9.2.2.1a, vierde lid, van de Wet"
+      ]
+    }
+  }
+}

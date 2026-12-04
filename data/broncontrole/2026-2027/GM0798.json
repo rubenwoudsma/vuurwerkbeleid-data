@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0798",
+    "naam": "Hilvarenbeek",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0798",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0798",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0798",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De beleidsregel vermeldt dat de burgemeester geen vuurwerkontheffingen verleent.",
+      "uitkomst": "geen_ontheffingen",
+      "bron_ids": [
+        "broncontrole_gm0798_ba23113f3c27"
+      ]
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0798_ba23113f3c27": {
+      "titel": "Beleidsregel veilige jaarwisseling Hilvarenbeek",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-369165.html",
+      "publicatiedatum": "2026-08-04",
+      "passages": [
+        "De burgemeester van Hilvarenbeek zal voorafgaand aan de jaarwisseling van 2026-2027 geen ontheffing als bedoeld in artikel 9.2.2.1a, vierde lid, van de Wet"
+      ]
+    }
+  }
+}

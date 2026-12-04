@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0252",
+    "naam": "Heumen",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0252",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0252",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0252",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De beleidsregel vermeldt dat de burgemeester geen vuurwerkontheffingen verleent.",
+      "uitkomst": "geen_ontheffingen",
+      "bron_ids": [
+        "broncontrole_gm0252_af1cee0cbf51"
+      ]
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0252_af1cee0cbf51": {
+      "titel": "Beleidsregel veilige jaarwisseling gemeente Heumen 2026",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-507481.html",
+      "publicatiedatum": "2026-10-30",
+      "passages": [
+        "1. De burgemeester verleent geen ontheffing als bedoeld in artikel 9.2.2.1a, vierde lid, van de Wet milieubeheer voor het tot ontbranding brengen van"
+      ]
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM1963",
+    "naam": "Hoeksche Waard",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM1963",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM1963",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM1963",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De beleidsregel vermeldt dat de burgemeester geen vuurwerkontheffingen verleent.",
+      "uitkomst": "geen_ontheffingen",
+      "bron_ids": [
+        "broncontrole_gm1963_6ac0d9ae24ce"
+      ]
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm1963_6ac0d9ae24ce": {
+      "titel": "Beleidsregel veilige jaarwisseling Hoeksche Waard 2026-2027",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-500182.html",
+      "publicatiedatum": "2026-10-29",
+      "passages": [
+        "De burgemeester van de gemeente Hoeksche Waard zal voorafgaand aan de jaarwisseling van 2026-2027 geen ontheffing als bedoeld in artikel 9.2.2.1a, vierde lid,"
+      ]
+    }
+  }
+}

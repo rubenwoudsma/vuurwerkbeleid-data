@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0163",
+    "naam": "Hellendoorn",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0163",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0163",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0163",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De beleidsregel vermeldt dat de burgemeester geen vuurwerkontheffingen verleent.",
+      "uitkomst": "geen_ontheffingen",
+      "bron_ids": [
+        "broncontrole_gm0163_057dd3724fd6"
+      ]
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0163_057dd3724fd6": {
+      "titel": "Beleidsregel veilige jaarwisseling gemeente Hellendoorn 2026-2027",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-540551.html",
+      "publicatiedatum": "2026-11-23",
+      "passages": [
+        "1. De burgemeester maakt geen gebruik van de bevoegdheid om een ontheffing te verlenen voor het afsteken van aangewezen categorie F2-vuurwerk tijdens de"
+      ]
+    }
+  }
+}

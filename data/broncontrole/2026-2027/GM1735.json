@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM1735",
+    "naam": "Hof van Twente",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM1735",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM1735",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM1735",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De beleidsregel vermeldt dat de burgemeester geen vuurwerkontheffingen verleent.",
+      "uitkomst": "geen_ontheffingen",
+      "bron_ids": [
+        "broncontrole_gm1735_6ffb9794b300"
+      ]
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm1735_6ffb9794b300": {
+      "titel": "Beleidsregel veilige jaarwisseling Hof van Twente",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-442364.html",
+      "publicatiedatum": "2026-09-21",
+      "passages": [
+        "De burgemeester van Hof van Twente zal voorafgaand aan de jaarwisseling geen ontheffing als bedoeld in artikel 9.2.2.1a, vierde lid, van de Wet"
+      ]
+    }
+  }
+}
