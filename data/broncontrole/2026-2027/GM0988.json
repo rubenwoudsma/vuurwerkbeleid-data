@@ -1,0 +1,46 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0988",
+    "naam": "Weert",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0988",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "uitkomst": "geen_ontheffingen",
+      "toelichting": "Weert geeft voor de komende jaarwisseling geen lokale ontheffingen voor het afsteken van vuurwerk.",
+      "bron_ids": [
+        "broncontrole_gm0988_d32b9914b936"
+      ]
+    },
+    {
+      "gemeentecode": "GM0988",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "status": "onbekend",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0988",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "status": "onbekend",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0988_d32b9914b936": {
+      "titel": "Weert · Vuurwerkverbod",
+      "url": "https://www.weert.nl/vuurwerkverbod",
+      "passages": [
+        "zullen géén lokale ontheffingen verleend worden om vuurwerk af te steken"
+      ]
+    }
+  }
+}

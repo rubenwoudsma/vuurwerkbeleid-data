@@ -1,0 +1,54 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0189",
+    "naam": "Wierden",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0189",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "uitkomst": "geen_ontheffingen",
+      "toelichting": "De Twentse burgemeesters hebben afgesproken voor de jaarwisseling 2026/2027 geen F2-ontheffingen te verlenen. Wierden valt binnen de groep Twentse gemeenten.",
+      "bron_ids": [
+        "broncontrole_gm0189_905339c6cb90",
+        "broncontrole_gm0189_226986610b58"
+      ]
+    },
+    {
+      "gemeentecode": "GM0189",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "status": "onbekend",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0189",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "status": "onbekend",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0189_905339c6cb90": {
+      "titel": "Dinkelland · Geen vuurwerkontheffingen in Twente",
+      "url": "https://www.dinkelland.nl/geen-vuurwerkontheffingen-twente",
+      "passages": [
+        "er worden in Twente geen ontheffingen verleend"
+      ]
+    },
+    "broncontrole_gm0189_226986610b58": {
+      "titel": "Wet veiligheidsregio’s · Bijlage bij artikel 8",
+      "url": "https://wetten.overheid.nl/BWBR0027466/2026-06-12",
+      "passages": [
+        "Almelo, Borne, Dinkelland, Enschede, Haaksbergen, Hellendoorn, Hengelo, Hof van Twente, Losser, Oldenzaal, Rijssen-Holten, Tubbergen, Twenterand, Wierden."
+      ]
+    }
+  }
+}

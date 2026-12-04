@@ -1,0 +1,63 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0809",
+    "naam": "Loon op Zand",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0809",
+      "categorie": "maatregel",
+      "onderwerp": "evenementenvergunningen",
+      "status": "besloten",
+      "toelichting": "Het Gemeenteblad publiceert twee verklaringen van geen bezwaar voor vuurwerk tijdens oud en nieuw in Kaatsheuvel.",
+      "bron_ids": [
+        "broncontrole_gm0809_8cc3edcfad09",
+        "broncontrole_gm0809_fade6d86bb67"
+      ]
+    },
+    {
+      "gemeentecode": "GM0809",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "status": "onbekend",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0809",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "status": "onbekend",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0809",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "toelichting": "Het beleid voor F2-ontheffingen bleef open.",
+      "status": "onbekend",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0809_8cc3edcfad09": {
+      "titel": "Verklaring van geen bezwaar voor Aquanura in Kaatsheuvel",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-537517.html",
+      "publicatiedatum": "2026-11-18",
+      "passages": [
+        "Verklaring van geen bezwaar voor vuurwerk Oudjaar Aquanura"
+      ]
+    },
+    "broncontrole_gm0809_fade6d86bb67": {
+      "titel": "Verklaring van geen bezwaar voor Traptreintjes in Kaatsheuvel",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-537552.html",
+      "publicatiedatum": "2026-11-18",
+      "passages": [
+        "Verklaring van geen bezwaar voor Vuurwerk Oudjaar Traptreintjes"
+      ]
+    }
+  }
+}
