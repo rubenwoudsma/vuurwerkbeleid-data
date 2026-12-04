@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0861",
+    "naam": "Veldhoven",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0861",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0861",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0861",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De beleidsregel vermeldt dat de burgemeester geen vuurwerkontheffingen verleent.",
+      "uitkomst": "geen_ontheffingen",
+      "bron_ids": [
+        "broncontrole_gm0861_d7f45f013dc7"
+      ]
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0861_d7f45f013dc7": {
+      "titel": "Beleidsregel nulbeleid vuurwerkontheffingen jaarwisseling 2026/2027 gemeente Veldhoven",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-510517.html",
+      "publicatiedatum": "2026-11-02",
+      "passages": [
+        "1. De burgemeester maakt voor de jaarwisseling 2026/2027 geen gebruik van de bevoegdheid om ontheffingen te verlenen voor het bezit en het tot"
+      ]
+    }
+  }
+}

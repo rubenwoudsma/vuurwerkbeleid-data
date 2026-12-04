@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0983",
+    "naam": "Venlo",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0983",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0983",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0983",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De beleidsregel vermeldt dat de burgemeester geen vuurwerkontheffingen verleent.",
+      "uitkomst": "geen_ontheffingen",
+      "bron_ids": [
+        "broncontrole_gm0983_6db61c6868c3"
+      ]
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0983_6db61c6868c3": {
+      "titel": "Beleidsregel veilige jaarwisseling Venlo 2026",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-445291.html",
+      "publicatiedatum": "2026-09-23",
+      "passages": [
+        "De burgemeester van Venlo zal voorafgaand aan de jaarwisseling van 2026-2027 geen ontheffingen verlenen als bedoeld in artikel 9.2.2.1a, vierde lid, van de"
+      ]
+    }
+  }
+}

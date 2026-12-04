@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM1992",
+    "naam": "Voorne aan Zee",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM1992",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM1992",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM1992",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De beleidsregel vermeldt dat de burgemeester geen vuurwerkontheffingen verleent.",
+      "uitkomst": "geen_ontheffingen",
+      "bron_ids": [
+        "broncontrole_gm1992_883a599b0117"
+      ]
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm1992_883a599b0117": {
+      "titel": "Beleidsregels veilige jaarwisseling Voorne aan Zee 2026-2027",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-459839.html",
+      "publicatiedatum": "2026-10-01",
+      "passages": [
+        "1. De burgemeester verleent voor de jaarwisseling 2026-2027 geen ontheffing als bedoeld in artikel 9.2.2.1a, vierde lid, van de Wet milieubeheer. Dit betekent"
+      ]
+    }
+  }
+}
