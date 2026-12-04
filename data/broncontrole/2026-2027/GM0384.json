@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0384",
+    "naam": "Diemen",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0384",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0384",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0384",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De beleidsregel vermeldt dat de burgemeester geen vuurwerkontheffingen verleent.",
+      "uitkomst": "geen_ontheffingen",
+      "bron_ids": [
+        "broncontrole_gm0384_0493441e0ec4"
+      ]
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0384_0493441e0ec4": {
+      "titel": "Beleidsregel veilige jaarwisseling 2026-2027 Diemen",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-461873.html",
+      "publicatiedatum": "2026-10-02",
+      "passages": [
+        "De burgemeester van Diemen zal voor de jaarwisseling 2026-2027 geen ontheffingen als bedoeld in artikel 9.2.2.1a, vierde lid, van de Wet milieubeheer verlenen."
+      ]
+    }
+  }
+}
