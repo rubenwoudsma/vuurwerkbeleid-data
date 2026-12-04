@@ -31,12 +31,9 @@
       "gemeentecode": "GM0855",
       "categorie": "maatregel",
       "onderwerp": "ontheffingen",
-      "status": "besloten",
-      "toelichting": "De beleidsregel vermeldt dat de burgemeester geen vuurwerkontheffingen verleent.",
-      "uitkomst": "geen_ontheffingen",
-      "bron_ids": [
-        "broncontrole_gm0855_a2bdff1c076d"
-      ]
+      "status": "onbekend",
+      "toelichting": "Het beleid voor F2-ontheffingen bleef open.",
+      "bron_ids": []
     }
   ],
   "bronnen": {
@@ -44,15 +41,7 @@
       "titel": "Kerstbomen en vuurwerk",
       "url": "https://www.tilburg.nl/inwoners/afval/kerstbomen-en-vuurwerk/",
       "passages": [
-        "We horen het graag als je vuurwerkoverlast ervaart. Vuurwerkoverlast melden kan eenvoudig via de Fixi app . Geef hierbij zoveel mogelijk gerichte informatie"
-      ]
-    },
-    "broncontrole_gm0855_a2bdff1c076d": {
-      "titel": "Beleidsregels toepassing Wet veilige jaarwisseling Tilburg 2026",
-      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-529607.html",
-      "publicatiedatum": "2026-11-16",
-      "passages": [
-        "De burgemeester van Tilburg zal voorafgaand aan de jaarwisseling geen ontheffing verlenen als bedoeld in artikel 9.2.2.1a lid 4 Wet Milieubeheer. Eventuele ontheffingsaanvragen"
+        "het graag als je vuurwerkoverlast ervaart. Vuurwerkoverlast melden kan eenvoudig via de Fixi app . Geef hierbij zoveel mogelijk gerichte informatie over de"
       ]
     }
   }
