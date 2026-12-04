@@ -1,0 +1,46 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM1773",
+    "naam": "Olst-Wijhe",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM1773",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Olst-Wijhe beoordeelt aanvragen van verenigingen en stichtingen onder voorwaarden. Individuele inwoners komen niet in aanmerking.",
+      "bron_ids": [
+        "broncontrole_gm1773_853467c4daf6"
+      ],
+      "uitkomst": "onder_voorwaarden"
+    },
+    {
+      "gemeentecode": "GM1773",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM1773",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm1773_853467c4daf6": {
+      "titel": "Aanvragen ontheffing vuurwerkverbod",
+      "url": "https://www.olst-wijhe.nl/bestuur/nieuws/nieuwsberichten/vuurwerkontheffing-mogelijk-voor-verenigingen-en-stichtingen",
+      "passages": [
+        "verenigingen en stichtingen de mogelijkheid te geven een ontheffing aan te vragen"
+      ]
+    }
+  }
+}

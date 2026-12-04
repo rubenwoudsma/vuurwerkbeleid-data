@@ -1,0 +1,46 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0327",
+    "naam": "Leusden",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0327",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Leusden verleent geen F2-ontheffingen aan lokale verenigingen of stichtingen voor 2026/2027.",
+      "bron_ids": [
+        "broncontrole_gm0327_fc0d262f4cfb"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM0327",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0327",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0327_fc0d262f4cfb": {
+      "titel": "Nieuwe vuurwerkregels tijdens de jaarwisseling 2026-2027",
+      "url": "https://www.leusden.nl/nieuwe-vuurwerkregels-tijdens-de-jaarwisseling-2026-2027",
+      "passages": [
+        "De burgemeester heeft besloten geen ontheffingen te verlenen"
+      ]
+    }
+  }
+}

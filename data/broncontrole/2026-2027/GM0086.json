@@ -1,0 +1,46 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0086",
+    "naam": "Opsterland",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0086",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Opsterland bood een aanvraagroute voor vuurwerkontheffingen, met een uiterste aanvraagdatum van 1 november 2026.",
+      "bron_ids": [
+        "broncontrole_gm0086_df8f96d6228f"
+      ],
+      "uitkomst": "onder_voorwaarden"
+    },
+    {
+      "gemeentecode": "GM0086",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0086",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0086_df8f96d6228f": {
+      "titel": "Vraag uiterlijk 1 november een vuurwerk ontheffing aan",
+      "url": "https://www.opsterland.nl/vraag-uiterlijk-1-november-een-vuurwerk-ontheffing-aan",
+      "passages": [
+        "Stuur het formulier volledig ingevuld op naar de gemeente"
+      ]
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0668",
+    "naam": "West Maas en Waal",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0668",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "West Maas en Waal verleent in lijn met de regionale afspraak geen ontheffingen voor kleinschalige georganiseerde vuurwerkshows.",
+      "bron_ids": [
+        "broncontrole_gm0668_b9a332c856dd"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM0668",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0668",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0668_b9a332c856dd": {
+      "titel": "Geen ontheffingen voor kleinschalige vuurwerkshows",
+      "url": "https://www.westmaasenwaal.nl/geen-ontheffingen-voor-kleinschalige-vuurwerkshows",
+      "passages": [
+        "burgemeesters van gemeenten in Gelderland-Zuid besloten hier geen gebruik van te maken"
+      ]
+    }
+  }
+}

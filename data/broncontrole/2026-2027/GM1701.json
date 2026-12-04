@@ -1,0 +1,63 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM1701",
+    "naam": "Westerveld",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM1701",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Westerveld bood verenigingen en stichtingen een aanvraagroute voor georganiseerde vuurwerkactiviteiten onder voorwaarden.",
+      "bron_ids": [
+        "broncontrole_gm1701_2f0427069406"
+      ],
+      "uitkomst": "onder_voorwaarden"
+    },
+    {
+      "gemeentecode": "GM1701",
+      "categorie": "maatregel",
+      "onderwerp": "verleende_ontheffingen",
+      "status": "besloten",
+      "toelichting": "De gemeente meldt drie verleende ontheffingen.",
+      "bron_ids": [
+        "broncontrole_gm1701_4431d8802b1b"
+      ]
+    },
+    {
+      "gemeentecode": "GM1701",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM1701",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm1701_2f0427069406": {
+      "titel": "Ontheffing voor vuurwerkactiviteiten door verenigingen en stichtingen nu aan te vragen",
+      "url": "https://www.gemeentewesterveld.nl/Alle_onderwerpen/Nieuws/Nieuwsberichten/September_2026/Ontheffing_voor_vuurwerkactiviteiten_door_verenigingen_en_stichtingen_nu_aan_te_vragen",
+      "passages": [
+        "Verenigingen en stichtingen kunnen tot en met zondag 18 oktober een ontheffing aanvragen"
+      ]
+    },
+    "broncontrole_gm1701_4431d8802b1b": {
+      "titel": "Voor het eerst drie vuurwerkontheffingen in Westerveld",
+      "url": "https://www.gemeentewesterveld.nl/Alle_onderwerpen/Nieuws/Nieuwsberichten/November_2026/Voor_het_eerst_drie_vuurwerkontheffingen_in_Westerveld",
+      "passages": [
+        "de drie binnengekomen aanvragen beoordeeld en een ontheffing verleend"
+      ]
+    }
+  }
+}

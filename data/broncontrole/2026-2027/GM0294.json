@@ -1,0 +1,46 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0294",
+    "naam": "Winterswijk",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0294",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Winterswijk volgt de gezamenlijke aanpak van de Achterhoekse gemeenten en verleent deze jaarwisseling geen ontheffingen.",
+      "bron_ids": [
+        "broncontrole_gm0294_09e97090250f"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM0294",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0294",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0294_09e97090250f": {
+      "titel": "Gemeenten Achterhoek verlenen komende jaarwisseling geen vuurwerkontheffingen",
+      "url": "https://www.winterswijk.nl/gemeenten-achterhoek-verlenen-komende-jaarwisseling-geen-vuurwerkontheffingen",
+      "passages": [
+        "Voor de komende jaarwisseling worden geen ontheffingen verleend"
+      ]
+    }
+  }
+}

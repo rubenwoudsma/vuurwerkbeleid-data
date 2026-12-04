@@ -1,0 +1,46 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0399",
+    "naam": "Heiloo",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0399",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De burgemeesters van Bergen, Castricum en Heiloo verlenen voor 2026/2027 geen F2-ontheffingen aan verenigingen of stichtingen.",
+      "bron_ids": [
+        "broncontrole_gm0399_316ed4b316a1"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM0399",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0399",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0399_316ed4b316a1": {
+      "titel": "Geen vuurwerkontheffingen in Bergen, Castricum en Heiloo",
+      "url": "https://www.heiloo.nl/nieuws/geen-vuurwerkontheffingen-in-bergen-castricum-en-heiloo",
+      "passages": [
+        "Bergen, Castricum en Heiloo verlenen tijdens de jaarwisseling 2026-2027 geen"
+      ]
+    }
+  }
+}

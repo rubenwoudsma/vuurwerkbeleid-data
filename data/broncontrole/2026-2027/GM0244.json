@@ -1,0 +1,46 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0244",
+    "naam": "Hattem",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0244",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Hattem heeft met andere Noord-Veluwse gemeenten besloten voor 2026/2027 geen ontheffingen te verlenen voor georganiseerd vuurwerk.",
+      "bron_ids": [
+        "broncontrole_gm0244_731f2bad17d1"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM0244",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0244",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0244_731f2bad17d1": {
+      "titel": "Geen vuurwerkontheffingen tijdens jaarwisseling",
+      "url": "https://www.hattem.nl/Inwoners/Actueel/Nieuwsberichten/September/Geen_vuurwerkontheffingen_tijdens_jaarwisseling",
+      "passages": [
+        "geen ontheffingen te verlenen voor het afsteken van georganiseerd vuurwerk"
+      ]
+    }
+  }
+}

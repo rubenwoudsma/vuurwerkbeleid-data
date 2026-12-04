@@ -1,0 +1,46 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0450",
+    "naam": "Uitgeest",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0450",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De burgemeester verleent deze jaarwisseling geen ontheffingen aan verenigingen of stichtingen.",
+      "bron_ids": [
+        "broncontrole_gm0450_a6ce60a8adf0"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM0450",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0450",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0450_a6ce60a8adf0": {
+      "titel": "Vuurwerkverbod jaarwisseling",
+      "url": "https://www.uitgeest.nl/over-de-gemeente/vuurwerkverbod-jaarwisseling/",
+      "passages": [
+        "de burgemeester van Uitgeest verleent dit jaar geen ontheffingen"
+      ]
+    }
+  }
+}

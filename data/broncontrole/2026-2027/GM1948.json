@@ -1,0 +1,46 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM1948",
+    "naam": "Meierijstad",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM1948",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De burgemeester volgt het gezamenlijke besluit van de gemeenten in basisteam De Meierij om voor 2026/2027 geen F2-ontheffingen te verlenen.",
+      "bron_ids": [
+        "broncontrole_gm1948_a0e344bbe1b8"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM1948",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM1948",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm1948_a0e344bbe1b8": {
+      "titel": "Geen uitzonderingen op landelijk vuurwerkverbod",
+      "url": "https://www.meierijstad.nl/Nieuws/2026/Oktober_2026/Geen_uitzonderingen_op_landelijk_vuurwerkverbod",
+      "passages": [
+        "hebben na overleg met de politie en het Openbaar Ministerie besloten"
+      ]
+    }
+  }
+}

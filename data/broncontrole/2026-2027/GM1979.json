@@ -1,0 +1,46 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM1979",
+    "naam": "Eemsdelta",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM1979",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Eemsdelta verleent voor 2026/2027 geen F2-ontheffingen aan verenigingen en stichtingen.",
+      "bron_ids": [
+        "broncontrole_gm1979_33abaa9a269c"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM1979",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM1979",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm1979_33abaa9a269c": {
+      "titel": "We geven komende jaarwisseling geen ontheffingen voor vuurwerk",
+      "url": "https://www.eemsdelta.nl/we-geven-komende-jaarwisseling-geen-ontheffingen-voor-vuurwerk",
+      "passages": [
+        "We verlenen deze jaarwisseling geen ontheffingen"
+      ]
+    }
+  }
+}

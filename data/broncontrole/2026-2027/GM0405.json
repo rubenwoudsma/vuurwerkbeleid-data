@@ -1,0 +1,46 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0405",
+    "naam": "Hoorn",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0405",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Hoorn verleent tijdens de jaarwisseling geen ontheffingen aan verenigingen of stichtingen, in afstemming met andere West-Friese gemeenten.",
+      "bron_ids": [
+        "broncontrole_gm0405_a48e6c030f0a"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM0405",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0405",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0405_a48e6c030f0a": {
+      "titel": "Geen vuurwerkontheffingen in Hoorn en Westfriesland",
+      "url": "https://www.hoorn.nl/nieuws/Geen-vuurwerkontheffingen-in-Hoorn-en-Westfriesland.html",
+      "passages": [
+        "Er worden tijdens de jaarwisseling in Hoorn geen ontheffingen verleend"
+      ]
+    }
+  }
+}

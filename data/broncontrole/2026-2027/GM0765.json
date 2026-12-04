@@ -1,0 +1,46 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0765",
+    "naam": "Pekela",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0765",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Pekela maakt ruimte voor maximaal drie ontheffingen voor verenigingen of stichtingen, zodat in elke kern een vuurwerkshow mogelijk kan zijn.",
+      "bron_ids": [
+        "broncontrole_gm0765_b85929c6df94"
+      ],
+      "uitkomst": "onder_voorwaarden"
+    },
+    {
+      "gemeentecode": "GM0765",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0765",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0765_b85929c6df94": {
+      "titel": "Pekela geeft verenigingen ruimte voor vuurwerkontheffing tijdens jaarwisseling",
+      "url": "https://www.pekela.nl/Homepage/Actueel/Archief/2026/Pekela_geeft_verenigingen_ruimte_voor_vuurwerkontheffing_tijdens_jaarwisseling",
+      "passages": [
+        "ruimte voor drie vuurwerkontheffingen"
+      ]
+    }
+  }
+}

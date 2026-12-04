@@ -1,0 +1,46 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM1894",
+    "naam": "Peel en Maas",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM1894",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Peel en Maas verleent aan verenigingen of stichtingen geen ontheffingen voor de komende jaarwisseling.",
+      "bron_ids": [
+        "broncontrole_gm1894_765b87305616"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM1894",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM1894",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm1894_765b87305616": {
+      "titel": "Geen ontheffingen voor vuurwerk tijdens de jaarwisseling in Peel en Maas",
+      "url": "https://www.peelenmaas.nl/nieuws/2026/10/12/geen-ontheffingen-voor-vuurwerk-tijdens-de-jaarwisseling-in-peel-en-maas",
+      "passages": [
+        "In de gemeente Peel en Maas worden bij de komende jaarwisseling geen ontheffingen verleend"
+      ]
+    }
+  }
+}

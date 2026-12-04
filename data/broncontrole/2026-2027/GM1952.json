@@ -1,0 +1,46 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM1952",
+    "naam": "Midden-Groningen",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM1952",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Midden-Groningen verleent voor de jaarwisseling 2026/2027 geen F2-ontheffingen.",
+      "bron_ids": [
+        "broncontrole_gm1952_6389d6ae4d8f"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM1952",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM1952",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm1952_6389d6ae4d8f": {
+      "titel": "Gemeente Midden-Groningen verleent geen vuurwerkontheffingen tijdens jaarwisseling 2026-2027",
+      "url": "https://www.midden-groningen.nl/gemeente-midden-groningen-verleent-geen-vuurwerkontheffingen-tijdens-jaarwisseling-2026-2027",
+      "passages": [
+        "verleent voor de komende jaarwisseling geen ontheffingen"
+      ]
+    }
+  }
+}
