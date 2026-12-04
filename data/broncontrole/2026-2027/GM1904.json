@@ -1,0 +1,62 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM1904",
+    "naam": "Stichtse Vecht",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM1904",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "bevestigd",
+      "toelichting": "De bron noemt Fixi als meldroute voor vuurwerkoverlast.",
+      "kanalen": [
+        "fixi"
+      ],
+      "bron_ids": [
+        "broncontrole_gm1904_0d900c5ee367"
+      ]
+    },
+    {
+      "gemeentecode": "GM1904",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "bevestigd",
+      "toelichting": "De bron noemt WhatsApp als meldroute voor vuurwerkoverlast.",
+      "kanalen": [
+        "gemeente_whatsapp"
+      ],
+      "bron_ids": [
+        "broncontrole_gm1904_0d900c5ee367"
+      ]
+    },
+    {
+      "gemeentecode": "GM1904",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM1904",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "onbekend",
+      "toelichting": "Het beleid voor F2-ontheffingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm1904_0d900c5ee367": {
+      "titel": "Stichtse Vecht bereidt zich voor op eerste jaarwisseling met landelijk vuurwerkverbod",
+      "url": "https://www.stichtsevecht.nl/nieuws/stichtse-vecht-bereidt-zich-voor-op-eerste-jaarwisseling-met-landelijk-vuurwerkverbod",
+      "publicatiedatum": "2026-10-02",
+      "passages": [
+        "Inwoners krijgen de komende maanden meer informatie over het vuurwerkverbod. Vuurwerkoverlast in de aanloop naar de jaarwisseling kunnen inwoners melden via vuurwerkoverlast@stichtsevecht.nl (Verwijst"
+      ]
+    }
+  }
+}
