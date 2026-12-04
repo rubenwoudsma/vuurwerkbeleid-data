@@ -6,7 +6,7 @@ Deze onderzoeksrepo legt vast hoe gemeenten vuurwerkoverlast laten melden, wat z
 
 ## Eerste inventarisatie
 
-[Open de dataset](data/2026-12-04.json) voor de jaarwisseling 2026/2027, met peildatum **4 december 2026**. De eerste controle omvatte de zeven gemeenten van Gooi en Vechtstreek en Amersfoort. Daarna zijn de eerste tien gemeenten uit de landelijke controlelijst toegevoegd. Wijdemeren telt op deze peildatum als zelfstandige gemeente en gaat op 1 januari 2027 op in Hilversum. [Regio Gooi en Vechtstreek](https://www.regiogv.nl/over-ons/organisatie/) · [Gemeente Hilversum](https://hilversum.nl/verkiezingen/gemeenteraadsverkiezing-2026)
+[Open de dataset](data/2026-12-04.json) voor de jaarwisseling 2026/2027, met peildatum **4 december 2026**. De eerste controle omvatte de zeven gemeenten van Gooi en Vechtstreek en Amersfoort. Daarna zijn twee batches van tien gemeenten uit de landelijke controlelijst toegevoegd. Wijdemeren telt op deze peildatum als zelfstandige gemeente en gaat op 1 januari 2027 op in Hilversum. [Regio Gooi en Vechtstreek](https://www.regiogv.nl/over-ons/organisatie/) · [Gemeente Hilversum](https://hilversum.nl/verkiezingen/gemeenteraadsverkiezing-2026)
 
 Hier staat wat in de geraadpleegde openbare informatie kon worden vastgesteld. De bronnen geven per gemeente een verschillend beeld van wat openbaar is. Bij algemene meldroutes en algemene afhandeling staat expliciet aangegeven waarop de bevinding betrekking heeft. Vuurwerkschade en vuurwerkoverlast hebben elk een eigen onderwerp. De politie beschrijft de landelijke route voor actuele overlast en spoed. [Politie](https://www.politie.nl/informatie/hoe-kan-ik-vuurwerk-melden.html)
 
@@ -45,6 +45,8 @@ Maak uit een landelijke zoekronde een controlelijst met de verwijzingen per geme
 ```powershell
 node scripts/maak-controlelijst.mjs harvest/2026-12-04T11-51-44-502Z.json
 ```
+
+In [automation/bronnen-verzamelen.yml](automation/bronnen-verzamelen.yml) staat een workflow voor een handmatig gestarte landelijke zoekronde. Plaats het bestand onder `.github/workflows/` om de knop **Run workflow** in GitHub Actions beschikbaar te maken. De workflow maakt twee downloadbare bestanden met de zoekresultaten en de bijgewerkte controlelijst. De broncontrole en het verwerken van bevindingen in de dataset volgen de [onderzoeksmethode](METHODE.md).
 
 ## Uitbreiden naar een landelijke kaart
 

@@ -1,7 +1,7 @@
 {
   "peildatum": "2026-12-04",
   "jaarwisseling": "2026/2027",
-  "afbakening": "De zeven gemeenten van Regio Gooi en Vechtstreek op de peildatum, met Amersfoort als vergelijking.",
+  "afbakening": "Landelijke inventarisatie. Deze peiling bevat Gooi en Vechtstreek, Amersfoort en de gemeenten waarvan de bronnen in de landelijke batches zijn gecontroleerd.",
   "contextbron_ids": [
     "regio",
     "tooi",
@@ -98,6 +98,56 @@
     {
       "gemeentecode": "GM0484",
       "naam": "Alphen aan den Rijn",
+      "groep": "landelijk"
+    },
+    {
+      "gemeentecode": "GM1959",
+      "naam": "Altena",
+      "groep": "landelijk"
+    },
+    {
+      "gemeentecode": "GM0060",
+      "naam": "Ameland",
+      "groep": "landelijk"
+    },
+    {
+      "gemeentecode": "GM0362",
+      "naam": "Amstelveen",
+      "groep": "landelijk"
+    },
+    {
+      "gemeentecode": "GM0363",
+      "naam": "Amsterdam",
+      "groep": "landelijk"
+    },
+    {
+      "gemeentecode": "GM0200",
+      "naam": "Apeldoorn",
+      "groep": "landelijk"
+    },
+    {
+      "gemeentecode": "GM0202",
+      "naam": "Arnhem",
+      "groep": "landelijk"
+    },
+    {
+      "gemeentecode": "GM0744",
+      "naam": "Baarle-Nassau",
+      "groep": "landelijk"
+    },
+    {
+      "gemeentecode": "GM0489",
+      "naam": "Barendrecht",
+      "groep": "landelijk"
+    },
+    {
+      "gemeentecode": "GM0203",
+      "naam": "Barneveld",
+      "groep": "landelijk"
+    },
+    {
+      "gemeentecode": "GM0888",
+      "naam": "Beek",
       "groep": "landelijk"
     }
   ],
@@ -1209,6 +1259,465 @@
       "bron_ids": [
         "alphen_carbid"
       ]
+    },
+    {
+      "gemeentecode": "GM1959",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "bevestigd",
+      "toelichting": "Inwoners kunnen vuurwerkoverlast bij de gemeente melden via Fixi. De algemene meldpagina noemt vuurwerkoverlast uitdrukkelijk.",
+      "bron_ids": [
+        "altena_jaar",
+        "altena_meld"
+      ],
+      "kanalen": [
+        "fixi"
+      ]
+    },
+    {
+      "gemeentecode": "GM1959",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "preventieve_inzet",
+      "status": "bevestigd",
+      "toelichting": "De gemeente zegt dat meldingen laten zien waar en wanneer overlast voorkomt en politie en handhavers helpen om gerichter te surveilleren.",
+      "bron_ids": [
+        "altena_jaar"
+      ]
+    },
+    {
+      "gemeentecode": "GM1959",
+      "categorie": "maatregel",
+      "onderwerp": "carbidschieten",
+      "status": "bevestigd",
+      "toelichting": "De gemeente staat carbidschieten op oudejaarsdag buiten de bebouwde kom toe onder lokale voorwaarden.",
+      "bron_ids": [
+        "altena_jaar"
+      ]
+    },
+    {
+      "gemeentecode": "GM1959",
+      "categorie": "maatregel",
+      "onderwerp": "vuurkorven_en_vuurtonnen",
+      "status": "bevestigd",
+      "toelichting": "Voor een vuurkorf of vuurton tijdens de jaarwisseling gelden gemeentelijke voorwaarden en een voorafgaande meldplicht.",
+      "bron_ids": [
+        "altena_jaar"
+      ]
+    },
+    {
+      "gemeentecode": "GM1959",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "onbekend",
+      "toelichting": "De geraadpleegde jaarwisselingspagina geeft geen uitsluitsel over een lokaal besluit over F2-ontheffingen.",
+      "bron_ids": [
+        "altena_jaar"
+      ]
+    },
+    {
+      "gemeentecode": "GM0060",
+      "categorie": "meldroute",
+      "onderwerp": "algemene_mor",
+      "status": "bevestigd",
+      "toelichting": "Ameland heeft een online formulier voor meldingen over de openbare ruimte.",
+      "bron_ids": [
+        "ameland_meld"
+      ]
+    },
+    {
+      "gemeentecode": "GM0060",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "algemene_afhandeling",
+      "status": "bevestigd",
+      "toelichting": "De gemeente zegt algemene meldingen openbare ruimte doorgaans binnen vijf werkdagen te behandelen. De oplossing kan langer duren.",
+      "bron_ids": [
+        "ameland_meld"
+      ]
+    },
+    {
+      "gemeentecode": "GM0060",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "bevestigd",
+      "toelichting": "De gemeente meldt dat verenigingen en stichtingen voor 2026/2027 geen ontheffing krijgen. Ze gaat de mogelijkheden voor een volgende jaarwisseling opnieuw onderzoeken.",
+      "bron_ids": [
+        "ameland_jaar"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM0060",
+      "categorie": "maatregel",
+      "onderwerp": "carbidschieten",
+      "status": "bevestigd",
+      "toelichting": "Ameland houdt voor carbidschieten de bestaande lokale regels aan.",
+      "bron_ids": [
+        "ameland_jaar"
+      ]
+    },
+    {
+      "gemeentecode": "GM0060",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een specifieke meldroute voor vuurwerkoverlast in 2026/2027 vond ik niet in de geraadpleegde gemeentelijke informatie.",
+      "bron_ids": [
+        "ameland_jaar",
+        "ameland_meld"
+      ]
+    },
+    {
+      "gemeentecode": "GM0060",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Hoe de gemeente vuurwerkoverlastmeldingen gebruikt voor de jaarwisseling, bleef onduidelijk in de geraadpleegde bronnen.",
+      "bron_ids": [
+        "ameland_jaar",
+        "ameland_meld"
+      ]
+    },
+    {
+      "gemeentecode": "GM0362",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "bevestigd",
+      "toelichting": "Voor vuurwerkoverlast achteraf verwijst Amstelveen naar het gemeentelijke meldformulier. Als het nog gebeurt en de veroorzakers zijn gezien, verwijst de gemeente naar het meldformulier van de politie.",
+      "bron_ids": [
+        "amstelveen_meld"
+      ],
+      "kanalen": [
+        "mor_online",
+        "politie_online"
+      ]
+    },
+    {
+      "gemeentecode": "GM0362",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De burgemeester verleent voor de jaarwisseling 2026/2027 geen F2-ontheffingen. Het besluit beschrijft afstemming met onder meer politie en Openbaar Ministerie.",
+      "bron_ids": [
+        "amstelveen_ont",
+        "amstelveen_meld"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM0362",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Hoe de gemeente vuurwerkoverlastmeldingen gebruikt voor de jaarwisseling, bleef onduidelijk in de geraadpleegde bronnen.",
+      "bron_ids": [
+        "amstelveen_meld"
+      ]
+    },
+    {
+      "gemeentecode": "GM0363",
+      "categorie": "meldroute",
+      "onderwerp": "algemene_mor",
+      "status": "bevestigd",
+      "toelichting": "De gemeente biedt een algemeen online meldformulier en een pagina om meldingen te volgen.",
+      "bron_ids": [
+        "amsterdam_meld"
+      ]
+    },
+    {
+      "gemeentecode": "GM0363",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "bevestigd",
+      "toelichting": "De gemeente meldt dat ze voor de jaarwisseling geen ontheffingen voor consumentenvuurwerk verleent.",
+      "bron_ids": [
+        "amsterdam_vuurwerk"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM0363",
+      "categorie": "maatregel",
+      "onderwerp": "evenementenvergunningen",
+      "status": "besloten",
+      "toelichting": "Amsterdam verleent deze jaarwisseling alleen evenementenvergunningen voor professioneel vuurwerk als de gemeente of een partij namens de gemeente de show organiseert.",
+      "bron_ids": [
+        "amsterdam_evenementen"
+      ]
+    },
+    {
+      "gemeentecode": "GM0363",
+      "categorie": "maatregel",
+      "onderwerp": "publieksviering",
+      "status": "aangekondigd",
+      "toelichting": "De gemeente kondigt zes nieuwjaarsvieringen aan, waaronder Electric Fireworks op het Museumplein.",
+      "bron_ids": [
+        "amsterdam_vieringen"
+      ]
+    },
+    {
+      "gemeentecode": "GM0363",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een specifieke meldroute voor vuurwerkoverlast in 2026/2027 vond ik niet in de geraadpleegde gemeentelijke informatie.",
+      "bron_ids": [
+        "amsterdam_vuurwerk",
+        "amsterdam_meld"
+      ]
+    },
+    {
+      "gemeentecode": "GM0363",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Hoe de gemeente vuurwerkoverlastmeldingen gebruikt voor de jaarwisseling, bleef onduidelijk in de geraadpleegde bronnen.",
+      "bron_ids": [
+        "amsterdam_vuurwerk",
+        "amsterdam_meld"
+      ]
+    },
+    {
+      "gemeentecode": "GM0200",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "bevestigd",
+      "toelichting": "Apeldoorn biedt een online en een telefonische gemeentelijke meldroute voor vuurwerkoverlast. De pagina noemt ook de politie als meldroute.",
+      "bron_ids": [
+        "apeldoorn_meld"
+      ],
+      "kanalen": [
+        "mor_online",
+        "gemeente_telefoon",
+        "politie_telefoon"
+      ]
+    },
+    {
+      "gemeentecode": "GM0200",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Apeldoorn verleent voor deze jaarwisseling geen ontheffingen voor consumentenvuurwerk. De beleidsregel verwijst naar afstemming met politie en Openbaar Ministerie.",
+      "bron_ids": [
+        "apeldoorn_ont"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM0200",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Hoe de gemeente vuurwerkoverlastmeldingen gebruikt voor de jaarwisseling, bleef onduidelijk in de geraadpleegde bronnen.",
+      "bron_ids": [
+        "apeldoorn_meld"
+      ]
+    },
+    {
+      "gemeentecode": "GM0202",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "De gemeentelijke pagina’s die zijn geprobeerd gaven geen leesbare informatie waarmee een specifieke vuurwerkmeldroute kon worden bevestigd.",
+      "bron_ids": [
+        "arnhem_site"
+      ]
+    },
+    {
+      "gemeentecode": "GM0202",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De burgemeester heeft het maximumaantal F2-ontheffingen per jaarwisseling op nul vastgesteld.",
+      "bron_ids": [
+        "arnhem_ont"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM0202",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Hoe de gemeente vuurwerkoverlastmeldingen gebruikt voor de jaarwisseling, bleef onduidelijk in de geraadpleegde bronnen.",
+      "bron_ids": [
+        "arnhem_site"
+      ]
+    },
+    {
+      "gemeentecode": "GM0744",
+      "categorie": "meldroute",
+      "onderwerp": "algemene_mor",
+      "status": "bevestigd",
+      "toelichting": "De gemeente biedt een algemene route voor overlast in de omgeving.",
+      "bron_ids": [
+        "baarle_meld"
+      ]
+    },
+    {
+      "gemeentecode": "GM0744",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "onbekend",
+      "toelichting": "De gevonden kennisgeving betreft een milieumelding van een bedrijf. Uit de geraadpleegde bronnen volgt geen gemeentelijk ontheffingenbeleid voor deze jaarwisseling.",
+      "bron_ids": [
+        "baarle_publicatie",
+        "baarle_meld"
+      ]
+    },
+    {
+      "gemeentecode": "GM0744",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een specifieke meldroute voor vuurwerkoverlast in 2026/2027 vond ik niet in de geraadpleegde gemeentelijke informatie.",
+      "bron_ids": [
+        "baarle_meld",
+        "baarle_publicatie"
+      ]
+    },
+    {
+      "gemeentecode": "GM0744",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Hoe de gemeente vuurwerkoverlastmeldingen gebruikt voor de jaarwisseling, bleef onduidelijk in de geraadpleegde bronnen.",
+      "bron_ids": [
+        "baarle_meld",
+        "baarle_publicatie"
+      ]
+    },
+    {
+      "gemeentecode": "GM0489",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "bevestigd",
+      "toelichting": "Het actuele bericht verwijst naar de politie als de overlast gaande is en de veroorzakers zijn gezien. Het bericht geeft geen specifieke route voor overlast achteraf.",
+      "bron_ids": [
+        "barendrecht_meld"
+      ],
+      "kanalen": [
+        "politie_telefoon"
+      ]
+    },
+    {
+      "gemeentecode": "GM0489",
+      "categorie": "meldroute",
+      "onderwerp": "algemene_mor",
+      "status": "bevestigd",
+      "toelichting": "De gemeente biedt een algemeen formulier en een app voor meldingen over de woonomgeving, toezicht en handhaving.",
+      "bron_ids": [
+        "barendrecht_mor"
+      ]
+    },
+    {
+      "gemeentecode": "GM0489",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De burgemeester verleent voor 2026/2027 geen F2-ontheffingen aan verenigingen en stichtingen.",
+      "bron_ids": [
+        "barendrecht_ont"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM0489",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Hoe de gemeente vuurwerkoverlastmeldingen gebruikt voor de jaarwisseling, bleef onduidelijk in de geraadpleegde bronnen.",
+      "bron_ids": [
+        "barendrecht_meld"
+      ]
+    },
+    {
+      "gemeentecode": "GM0203",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "bevestigd",
+      "toelichting": "Voor vuurwerkoverlast verwijst Barneveld naar het online formulier van de politie. Voor verdachte situaties noemt de gemeente daarnaast een eigen meldformulier.",
+      "bron_ids": [
+        "barneveld_jaar"
+      ],
+      "kanalen": [
+        "politie_online"
+      ]
+    },
+    {
+      "gemeentecode": "GM0203",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Verenigingen en stichtingen konden onder voorwaarden een ontheffing aanvragen. Voor kernen met een professionele vuurwerkshow biedt de beleidsregel geen ruimte voor een ontheffing voor consumentenvuurwerk.",
+      "bron_ids": [
+        "barneveld_ont",
+        "barneveld_jaar"
+      ],
+      "uitkomst": "onder_voorwaarden"
+    },
+    {
+      "gemeentecode": "GM0203",
+      "categorie": "maatregel",
+      "onderwerp": "carbidschieten",
+      "status": "bevestigd",
+      "toelichting": "Voor carbidschieten op oudejaarsdag is in Barneveld een afzonderlijke ontheffing nodig.",
+      "bron_ids": [
+        "barneveld_jaar"
+      ]
+    },
+    {
+      "gemeentecode": "GM0203",
+      "categorie": "maatregel",
+      "onderwerp": "subsidie_jaarwisseling",
+      "status": "bevestigd",
+      "toelichting": "Barneveld publiceerde een subsidieregeling voor organisaties die een feest rond de jaarwisseling 2026/2027 organiseren.",
+      "bron_ids": [
+        "barneveld_subsidie"
+      ]
+    },
+    {
+      "gemeentecode": "GM0203",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Hoe de gemeente vuurwerkoverlastmeldingen gebruikt voor de jaarwisseling, bleef onduidelijk in de geraadpleegde bronnen.",
+      "bron_ids": [
+        "barneveld_jaar"
+      ]
+    },
+    {
+      "gemeentecode": "GM0888",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "bevestigd",
+      "toelichting": "Beek verwijst voor vuurwerkoverlast naar het gemeentelijke contactformulier en noemt ook het landelijke politienummer.",
+      "bron_ids": [
+        "beek_vuurwerk"
+      ],
+      "kanalen": [
+        "gemeente_formulier",
+        "politie_telefoon"
+      ]
+    },
+    {
+      "gemeentecode": "GM0888",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "preventieve_inzet",
+      "status": "bevestigd",
+      "toelichting": "De gemeente gebruikt signalen over plekken waar vuurwerk wordt afgestoken om gerichter te handhaven, bijvoorbeeld door daar vaker aanwezig te zijn.",
+      "bron_ids": [
+        "beek_vuurwerk"
+      ]
+    },
+    {
+      "gemeentecode": "GM0888",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "onbekend",
+      "toelichting": "De vuurwerkpagina beschrijft het landelijke verbod en geeft geen uitsluitsel over gemeentelijk ontheffingenbeleid.",
+      "bron_ids": [
+        "beek_vuurwerk"
+      ]
     }
   ],
   "bronnen": {
@@ -1335,6 +1844,23 @@
       "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-447834.html",
       "publicatiedatum": "2026-09-24"
     },
+    "altena_jaar": {
+      "titel": "Altena – Veiligheid en regels rond de jaarwisseling",
+      "url": "https://www.gemeentealtena.nl/veiligheid/veiligheid-en-regels-rond-de-jaarwisseling"
+    },
+    "altena_meld": {
+      "titel": "Altena – Iets melden",
+      "url": "https://www.gemeentealtena.nl/iets-melden"
+    },
+    "ameland_jaar": {
+      "titel": "Ameland – Nieuwe vuurwerkregels vanaf komende jaarwisseling",
+      "url": "https://www.ameland.nl/vuurwerk-afsteken-Ameland",
+      "publicatiedatum": "2026-10-26"
+    },
+    "ameland_meld": {
+      "titel": "Ameland – Melding openbare ruimte",
+      "url": "https://www.ameland.nl/melding-openbare-ruimte"
+    },
     "amersfoort_jaar": {
       "titel": "Amersfoort – Jaarwisseling",
       "url": "https://www.amersfoort.nl/jaarwisseling"
@@ -1351,6 +1877,90 @@
     "amersfoort_ont": {
       "titel": "Amersfoort – Vuurwerkverbod",
       "url": "https://www.amersfoort.nl/vuurwerkverbod"
+    },
+    "amstelveen_meld": {
+      "titel": "Amstelveen – Vuurwerk",
+      "url": "https://www.amstelveen.nl/vuurwerk"
+    },
+    "amstelveen_ont": {
+      "titel": "Beleidsregel veilige jaarwisseling 2026-2027 Amstelveen",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-419142.html",
+      "publicatiedatum": "2026-09-07"
+    },
+    "amsterdam_evenementen": {
+      "titel": "Amsterdam – Beleid vuurwerk bij evenementen jaarwisseling 2026/2027",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-564129.html",
+      "publicatiedatum": "2026-12-01"
+    },
+    "amsterdam_meld": {
+      "titel": "Amsterdam – Een melding doen",
+      "url": "https://www.amsterdam.nl/leefomgeving/een-melding-doen/"
+    },
+    "amsterdam_vieringen": {
+      "titel": "Amsterdam – Gezamenlijk het nieuwe jaar inluiden",
+      "url": "https://www.amsterdam.nl/nieuws/evenementen-herdenkingen/oud-nieuw-amsterdam/oud-en-nieuw-vieringen/"
+    },
+    "amsterdam_vuurwerk": {
+      "titel": "Amsterdam – Vuurwerkverbod in heel Nederland",
+      "url": "https://www.amsterdam.nl/nieuws/evenementen-herdenkingen/oud-nieuw-amsterdam/vuurwerkverbod/"
+    },
+    "apeldoorn_meld": {
+      "titel": "Apeldoorn – Vuurwerkoverlast",
+      "url": "https://www.apeldoorn.nl/regelen-en-weten/melding-klacht-of-bezwaar/melding-van-schade-of-overlast-in-de-openbare-ruimte/overlast-in-de-buitenruimte/vuurwerkoverlast"
+    },
+    "apeldoorn_ont": {
+      "titel": "Beleidsregel veilige jaarwisseling gemeente Apeldoorn 2026-2027",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-442211.html",
+      "publicatiedatum": "2026-09-23"
+    },
+    "arnhem_ont": {
+      "titel": "Beleidsregel ontheffingen F2-vuurwerk jaarwisseling gemeente Arnhem",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-564335.html",
+      "publicatiedatum": "2026-12-04"
+    },
+    "arnhem_site": {
+      "titel": "Gemeente Arnhem – Gemeentelijke website",
+      "url": "https://www.arnhem.nl/"
+    },
+    "baarle_meld": {
+      "titel": "Baarle-Nassau – Klacht en melding",
+      "url": "https://www.baarle-nassau.nl/klachtenmelding"
+    },
+    "baarle_publicatie": {
+      "titel": "Baarle-Nassau – Kennisgeving milieumelding vuurwerkbedrijf",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-500137.html",
+      "publicatiedatum": "2026-10-27"
+    },
+    "barendrecht_meld": {
+      "titel": "Barendrecht – Hoe meld je vuurwerkoverlast?",
+      "url": "https://www.barendrecht.nl/actueel/hoe-meld-je-vuurwerkoverlast/",
+      "publicatiedatum": "2026-11-26"
+    },
+    "barendrecht_mor": {
+      "titel": "Barendrecht – Melding woonomgeving",
+      "url": "https://www.barendrecht.nl/direct-regelen/melding-klacht-en-bezwaar/melden/melding-woonomgeving/"
+    },
+    "barendrecht_ont": {
+      "titel": "Beleidsregel veilige jaarwisseling Barendrecht 2026",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-438958.html",
+      "publicatiedatum": "2026-09-21"
+    },
+    "barneveld_jaar": {
+      "titel": "Barneveld – Veilige jaarwisseling",
+      "url": "https://www.barneveld.nl/melden-en-meedoen/veilige-jaarwisseling"
+    },
+    "barneveld_ont": {
+      "titel": "Beleidsregel ontheffingen vuurwerk jaarwisseling gemeente Barneveld",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-489189.html",
+      "publicatiedatum": "2026-10-22"
+    },
+    "barneveld_subsidie": {
+      "titel": "Barneveld – Subsidie voor feest jaarwisseling",
+      "url": "https://www.barneveld.nl/ondernemen/subsidies-voor-organisaties/subsidie-voor-feest-jaarwisseling"
+    },
+    "beek_vuurwerk": {
+      "titel": "Beek – Vuurwerk kopen en afsteken",
+      "url": "https://www.gemeentebeek.nl/vuurwerk-kopen-en-afsteken"
     },
     "blaricum_meld": {
       "titel": "Blaricum – Melding openbare ruimte",

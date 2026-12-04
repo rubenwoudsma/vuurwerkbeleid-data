@@ -92,7 +92,8 @@
     const colors = {
       exemption: ['#126779', 'Geen ontheffingen'], conditional: ['#73549c', 'Ontheffing onder voorwaarden'],
       digital: ['#126779', 'Online of via een app'],
-      phone: ['#bd6a35', 'Telefonische route'], active: ['#126779', 'Lokale inzet beschreven'],
+      phone: ['#bd6a35', 'Telefonisch bij de gemeente'], police: ['#73549c', 'Politie als bevestigde meldroute'],
+      active: ['#126779', 'Lokale inzet beschreven'],
       unknown: ['#f3d9a1', 'Onderzocht, nog onbekend'], unreviewed: ['#e1e6e5', 'Nog niet onderzocht']
     };
     const categories = { meldroute: 'Meldroutes', gebruik_meldingen: 'Wat gemeenten met meldingen doen', maatregel: 'Maatregelen' };
@@ -129,8 +130,9 @@
       if (theme.value === 'meldroute') {
         const channels = rows.filter(row => row.onderwerp === 'vuurwerkoverlast' && row.status === 'bevestigd')
           .flatMap(row => row.kanalen ?? []);
-        if (channels.some(channel => ['mor_online', 'buitenbeter', 'zo_gemeld'].includes(channel))) return 'digital';
+        if (channels.some(channel => ['mor_online', 'gemeente_formulier', 'buitenbeter', 'zo_gemeld', 'fixi'].includes(channel))) return 'digital';
         if (channels.includes('gemeente_telefoon')) return 'phone';
+        if (channels.some(channel => ['politie_online', 'politie_telefoon'].includes(channel))) return 'police';
       }
       if (theme.value === 'toezicht' && rows.some(row => localMeasures.has(row.onderwerp) &&
         ['aangekondigd', 'besloten', 'uitgevoerd', 'bevestigd'].includes(row.status))) return 'active';
@@ -223,7 +225,7 @@
       }
     }
     function showLegend() {
-      const keys = { ontheffingen: ['exemption', 'conditional'], meldroute: ['digital', 'phone'], toezicht: ['active'] };
+      const keys = { ontheffingen: ['exemption', 'conditional'], meldroute: ['digital', 'phone', 'police'], toezicht: ['active'] };
       const legend = document.querySelector('#legend');
       legend.replaceChildren();
       for (const key of [...keys[theme.value], 'unknown', 'unreviewed']) {

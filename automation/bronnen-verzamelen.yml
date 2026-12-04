@@ -1,0 +1,38 @@
+name: Bronnen verzamelen
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  broncontrole-voorbereiden:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Onderzoeksrepo ophalen
+        uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Node.js beschikbaar maken
+        uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - name: Harvesting testen
+        run: node --test --test-isolation=none scripts/harvest.test.mjs
+      - name: Bronnen en controlelijst verzamelen
+        shell: bash
+        run: |
+          node --use-system-ca scripts/harvest.mjs
+          runs=(harvest/*Z.json)
+          datasets=(data/????-??-??.json)
+          node scripts/maak-controlelijst.mjs "${runs[0]}" "${datasets[-1]}"
+      - name: Zoekresultaten en controlelijst bewaren
+        uses: actions/upload-artifact@v4
+        with:
+          name: broncontrole
+          path: |
+            harvest/*Z.json
+            harvest/controlelijst-*.md
+          if-no-files-found: error
