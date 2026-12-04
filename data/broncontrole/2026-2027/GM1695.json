@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM1695",
+    "naam": "Noord-Beveland",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM1695",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM1695",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM1695",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De beleidsregel vermeldt dat de burgemeester geen vuurwerkontheffingen verleent.",
+      "uitkomst": "geen_ontheffingen",
+      "bron_ids": [
+        "broncontrole_gm1695_4ca621df9800"
+      ]
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm1695_4ca621df9800": {
+      "titel": "Beleidsregels ontheffing vuurwerkverbod Wet veilige jaarwisseling Noord-Beveland",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-547415.html",
+      "publicatiedatum": "2026-11-26",
+      "passages": [
+        "De burgemeester verleent geen ontheffingen als bedoeld in artikel 9.2.2.1a, vierde lid, van de wet en artikel 2.3.1 e.v. van het besluit voor"
+      ]
+    }
+  }
+}

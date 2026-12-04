@@ -1,0 +1,59 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0268",
+    "naam": "Nijmegen",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0268",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "bevestigd",
+      "toelichting": "De bron noemt online formulier als meldroute voor vuurwerkoverlast.",
+      "kanalen": [
+        "gemeente_formulier"
+      ],
+      "bron_ids": [
+        "broncontrole_gm0268_fd28922dc628"
+      ]
+    },
+    {
+      "gemeentecode": "GM0268",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0268",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De beleidsregel vermeldt dat de burgemeester geen vuurwerkontheffingen verleent.",
+      "uitkomst": "geen_ontheffingen",
+      "bron_ids": [
+        "broncontrole_gm0268_d1b58765e2e8"
+      ]
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0268_fd28922dc628": {
+      "titel": "Vuurwerk",
+      "url": "https://www.nijmegen.nl/evenementen/vuurwerk/",
+      "passages": [
+        "Meld overlast van vuurwerk direct via Meld & Herstel. Gebruik het online formulier of de app. Zorgt de overlast voor een gevaarlijke situatie?"
+      ]
+    },
+    "broncontrole_gm0268_d1b58765e2e8": {
+      "titel": "Beleidsregel veilige jaarwisseling Nijmegen",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-466156.html",
+      "publicatiedatum": "2026-10-06",
+      "passages": [
+        "De burgemeester van Nijmegen zal voorafgaand aan de komende jaarwisseling van 2026-2027 geen ontheffing als bedoeld in artikel 9.2.2.1a, vierde lid, van de"
+      ]
+    }
+  }
+}

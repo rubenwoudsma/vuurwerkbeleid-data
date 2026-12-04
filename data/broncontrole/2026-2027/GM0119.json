@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0119",
+    "naam": "Meppel",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0119",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0119",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0119",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De beleidsregel vermeldt dat de burgemeester geen vuurwerkontheffingen verleent.",
+      "uitkomst": "geen_ontheffingen",
+      "bron_ids": [
+        "broncontrole_gm0119_39ad2ff481f0"
+      ]
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0119_39ad2ff481f0": {
+      "titel": "Beleidsregels ontheffingen vuurwerk jaarwisseling gemeente Meppel",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-470566.html",
+      "publicatiedatum": "2026-10-09",
+      "passages": [
+        "2. De burgemeester verleent geen ontheffing indien dit naar verwachting leidt tot onaanvaardbare risico’s voor de openbare orde, veiligheid of gezondheid, of tot"
+      ]
+    }
+  }
+}
