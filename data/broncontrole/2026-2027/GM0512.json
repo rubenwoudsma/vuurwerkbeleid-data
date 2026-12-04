@@ -31,12 +31,9 @@
       "gemeentecode": "GM0512",
       "categorie": "maatregel",
       "onderwerp": "ontheffingen",
-      "status": "besloten",
-      "toelichting": "De beleidsregel vermeldt dat de burgemeester geen vuurwerkontheffingen verleent.",
-      "uitkomst": "geen_ontheffingen",
-      "bron_ids": [
-        "broncontrole_gm0512_d3ffee8bf9f5"
-      ]
+      "status": "onbekend",
+      "toelichting": "Het beleid voor F2-ontheffingen bleef open.",
+      "bron_ids": []
     }
   ],
   "bronnen": {
@@ -45,14 +42,6 @@
       "url": "https://www.gorinchem.nl/direct-regelen/wonen-verhuizen-verbouwen/veiligheid/landelijk-vuurwerkverbod/",
       "passages": [
         "Vuurwerkoverlast in Gorinchem melden via Fixi"
-      ]
-    },
-    "broncontrole_gm0512_d3ffee8bf9f5": {
-      "titel": "Beleidsregel Veilige jaarwisseling Gorinchem 2026-2027",
-      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-516093.html",
-      "publicatiedatum": "2026-11-05",
-      "passages": [
-        "De burgemeester van Gorinchem zal voorafgaand aan de jaarwisseling 2026-2027 geen ontheffing als bedoeld artikel 9.2.2.1a, vierde lid, van de Wet milieubeheer verlenen."
       ]
     }
   }
