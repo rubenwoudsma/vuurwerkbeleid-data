@@ -140,6 +140,17 @@ function municipalityDetails({ body, url }) {
   return { gemeentecode: code?.toUpperCase() ?? null, website: website ?? null };
 }
 
+let municipalityIndex;
+export async function municipalityWebsite(name, code) {
+  municipalityIndex ??= download(register).then(page => municipalityLinks(page.body));
+  const entries = await municipalityIndex;
+  for (const entry of entries.filter(row => row.naam.toLowerCase() === name.toLowerCase())) {
+    const detail = municipalityDetails(await download(entry.registerpagina));
+    if (detail.gemeentecode === code) return detail.website;
+  }
+  return null;
+}
+
 function dateToUse(today = new Date()) {
   const [year, month] = today.toISOString().split('-').map(Number);
   return `${month < 8 ? year - 1 : year}-08-01`;

@@ -37,3 +37,8 @@ test('leest de publicatietekst achter het artikel met metadata', () => {
     '<p>De burgemeester maakt voor de jaarwisseling 2026/2027 geen gebruik van de bevoegdheid om ontheffingen te verlenen.</p></div></article>';
   assert.equal(extract(candidate, { url, body }, season, checkedOn)[0].uitkomst, 'geen_ontheffingen');
 });
+
+test('verwart het melden van verdachte opslag niet met vuurwerkoverlast', () => {
+  const body = '<p>Bij verdachte opslag kan men de politie bellen via 0900-8844. Meld Misdaad Anoniem is niet bedoeld voor het melden van vuurwerkoverlast.</p>';
+  assert.deepEqual(extract({ titel: 'Illegaal vuurwerk' }, page('https://gemeente.example/vuurwerk', body), season, checkedOn), []);
+});

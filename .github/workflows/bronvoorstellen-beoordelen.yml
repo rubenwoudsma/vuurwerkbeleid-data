@@ -11,6 +11,10 @@ on:
       voorstel:
         description: 'Optioneel nummer van één te beoordelen pull request'
         type: string
+      herstel:
+        description: 'Corrigeer bestaande bronvoorstellen en publiceer de onderbouwde inhoud'
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -66,9 +70,10 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           VOORSTEL: ${{ inputs.voorstel }}
+          HERSTEL: ${{ inputs.herstel }}
         run: |
           node --test --test-isolation=none scripts/*.test.mjs
-          node --use-system-ca scripts/beoordeel-bronvoorstellen.mjs beoordeling.json "$VOORSTEL"
+          node --use-system-ca scripts/beoordeel-bronvoorstellen.mjs beoordeling.json "$VOORSTEL" "$HERSTEL"
       - uses: actions/upload-artifact@v4
         with:
           name: beoordeelde-bronvoorstellen
@@ -84,8 +89,6 @@ jobs:
       actions: write
     steps:
       - uses: actions/checkout@v6
-        with:
-          persist-credentials: false
       - uses: actions/setup-node@v6
         with:
           node-version: '24'

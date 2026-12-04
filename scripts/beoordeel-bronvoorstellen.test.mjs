@@ -14,9 +14,11 @@ test('aanvaardt een expliciete en teruggevonden passage met actuele peildatum en
   assert.equal(checkPolicy(record, source, publication(), '2026/2027'), null);
 });
 
-test('houdt een voorstel open bij een voorwaardelijke uitzondering', () => {
-  const body = publication('<p>Geen F2-ontheffing wordt verleend, tenzij aan de volgende voorwaarden is voldaan.</p>');
+test('onderscheidt een voorwaardelijke uitzondering van nulbeleid', () => {
+  const conditional = 'Geen F2-ontheffing wordt verleend, tenzij aan de volgende voorwaarden is voldaan.';
+  const body = publication('<p>' + conditional + '</p>');
   assert.match(checkPolicy(record, source, body, '2026/2027'), /uitzonderingen/);
+  assert.equal(checkPolicy(record, { ...source, passages: [conditional] }, body, '2026/2027', 'onder_voorwaarden'), null);
 });
 
 test('houdt een voorstel open bij een andere uitgever, periode of onvindbare passage', () => {
