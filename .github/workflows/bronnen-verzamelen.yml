@@ -51,7 +51,7 @@ jobs:
             cp vorige-zoekronde/*Z.json harvest/
           else
             start=$(node --input-type=module -e "import {readSnapshot} from './scripts/lees-peiling.mjs'; console.log((await readSnapshot()).jaarwisseling.slice(0,4)+'-08-01')")
-            node --use-system-ca scripts/harvest.mjs --vanaf "$start"
+            node --use-system-ca scripts/harvest.mjs --vanaf "$start" --openstaand
           fi
           runs=(harvest/*Z.json)
           node scripts/maak-controlelijst.mjs "${runs[0]}"
@@ -93,6 +93,8 @@ jobs:
   beoordelen:
     needs: voorstellen
     uses: ./.github/workflows/bronvoorstellen-beoordelen.yml
+    with:
+      herstel: true
     permissions:
       contents: write
       pull-requests: write

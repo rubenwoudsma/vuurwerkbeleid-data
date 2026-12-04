@@ -2,6 +2,10 @@ name: Bronvoorstellen beoordelen
 
 on:
   workflow_call:
+    inputs:
+      herstel:
+        type: boolean
+        default: false
   workflow_dispatch:
     inputs:
       proef:
