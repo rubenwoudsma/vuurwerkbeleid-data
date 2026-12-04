@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0642",
+    "naam": "Zwijndrecht",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0642",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0642",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0642",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De beleidsregel laat F2-ontheffingen toe als aan de lokale voorwaarden is voldaan.",
+      "uitkomst": "onder_voorwaarden",
+      "bron_ids": [
+        "broncontrole_gm0642_63ac169d3c57"
+      ]
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0642_63ac169d3c57": {
+      "titel": "Beleidsregel Veilige jaarwisseling Zwijndrecht",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-432717.html",
+      "publicatiedatum": "2026-09-15",
+      "passages": [
+        "van F2-vuurwerk tussen 31 december 18.00 uur en 1 januari 02.00 uur, tenzij aan de volgende voorwaarden wordt voldaan;"
+      ]
+    }
+  }
+}
