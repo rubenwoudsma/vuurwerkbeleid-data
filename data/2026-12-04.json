@@ -1,0 +1,653 @@
+{
+  "peildatum": "2026-12-04",
+  "jaarwisseling": "2026/2027",
+  "afbakening": "De zeven gemeenten van Regio Gooi en Vechtstreek op de peildatum, met Amersfoort als vergelijking.",
+  "contextbron_ids": [
+    "regio",
+    "tooi",
+    "fusie",
+    "politie"
+  ],
+  "gemeenten": [
+    {
+      "gemeentecode": "GM0307",
+      "naam": "Amersfoort",
+      "groep": "vergelijking"
+    },
+    {
+      "gemeentecode": "GM0376",
+      "naam": "Blaricum",
+      "groep": "gooi_en_vechtstreek"
+    },
+    {
+      "gemeentecode": "GM0317",
+      "naam": "Eemnes",
+      "groep": "gooi_en_vechtstreek"
+    },
+    {
+      "gemeentecode": "GM1942",
+      "naam": "Gooise Meren",
+      "groep": "gooi_en_vechtstreek"
+    },
+    {
+      "gemeentecode": "GM0402",
+      "naam": "Hilversum",
+      "groep": "gooi_en_vechtstreek"
+    },
+    {
+      "gemeentecode": "GM0406",
+      "naam": "Huizen",
+      "groep": "gooi_en_vechtstreek"
+    },
+    {
+      "gemeentecode": "GM0417",
+      "naam": "Laren",
+      "groep": "gooi_en_vechtstreek"
+    },
+    {
+      "gemeentecode": "GM1696",
+      "naam": "Wijdemeren",
+      "groep": "gooi_en_vechtstreek"
+    }
+  ],
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0307",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "bevestigd",
+      "toelichting": "De gemeentelijke overlastpagina noemt vuurwerkoverlast expliciet. Melden kan online, via BuitenBeter of via 14 033.",
+      "bron_ids": [
+        "amersfoort_meld"
+      ]
+    },
+    {
+      "gemeentecode": "GM0307",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "preventieve_inzet",
+      "status": "bevestigd",
+      "toelichting": "De gemeente gebruikt meldingen om zicht te krijgen op de overlast en preventief op de juiste plek aanwezig te zijn.",
+      "bron_ids": [
+        "amersfoort_jaar"
+      ]
+    },
+    {
+      "gemeentecode": "GM0307",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De gemeente verleent geen ontheffingen aan verenigingen of stichtingen voor deze jaarwisseling.",
+      "bron_ids": [
+        "amersfoort_jaar"
+      ]
+    },
+    {
+      "gemeentecode": "GM0307",
+      "categorie": "maatregel",
+      "onderwerp": "inleveractie",
+      "status": "aangekondigd",
+      "toelichting": "Gemeentelijke inleveractie op 30 december en 2 januari.",
+      "bron_ids": [
+        "amersfoort_jaar"
+      ]
+    },
+    {
+      "gemeentecode": "GM0307",
+      "categorie": "maatregel",
+      "onderwerp": "publieksviering",
+      "status": "aangekondigd",
+      "toelichting": "Countdown033 op 31 december en een vervolgprogramma op 1 januari.",
+      "bron_ids": [
+        "amersfoort_jaar"
+      ]
+    },
+    {
+      "gemeentecode": "GM0307",
+      "categorie": "maatregel",
+      "onderwerp": "cameratoezicht",
+      "status": "onbekend",
+      "toelichting": "Cameratoezicht staat niet op de geraadpleegde jaarwisselingspagina.",
+      "bron_ids": [
+        "amersfoort_jaar"
+      ]
+    },
+    {
+      "gemeentecode": "GM0376",
+      "categorie": "meldroute",
+      "onderwerp": "algemene_mor",
+      "status": "bevestigd",
+      "toelichting": "Algemene MOR voor onder meer overlast via het BEL-webformulier of de app Zo Gemeld.",
+      "bron_ids": [
+        "blaricum_meld"
+      ]
+    },
+    {
+      "gemeentecode": "GM0376",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Op de openbare MOR-pagina is een specifieke vuurwerkcategorie niet bevestigd.",
+      "bron_ids": [
+        "blaricum_meld"
+      ]
+    },
+    {
+      "gemeentecode": "GM0376",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "algemene_afhandeling",
+      "status": "bevestigd",
+      "toelichting": "Wie een reactie wil, kan contactgegevens bij de melding achterlaten.",
+      "bron_ids": [
+        "blaricum_meld"
+      ]
+    },
+    {
+      "gemeentecode": "GM0376",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van vuurwerkoverlastmeldingen is niet bevestigd.",
+      "bron_ids": [
+        "blaricum_meld"
+      ]
+    },
+    {
+      "gemeentecode": "GM0376",
+      "categorie": "maatregel",
+      "onderwerp": "lokale_jaarwisselingsaanpak",
+      "status": "onbekend",
+      "toelichting": "De gemeente linkt naar een vuurwerkpagina waarvan de inhoud niet raadpleegbaar was. Lokale maatregelen voor deze jaarwisseling zijn niet bevestigd.",
+      "bron_ids": [
+        "blaricum_home",
+        "blaricum_vuurwerk"
+      ]
+    },
+    {
+      "gemeentecode": "GM0317",
+      "categorie": "meldroute",
+      "onderwerp": "algemene_mor",
+      "status": "bevestigd",
+      "toelichting": "Algemene MOR voor onder meer overlast via het BEL-webformulier of de app Zo Gemeld.",
+      "bron_ids": [
+        "eemnes_meld"
+      ]
+    },
+    {
+      "gemeentecode": "GM0317",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Op de openbare MOR-pagina is een specifieke vuurwerkcategorie niet bevestigd.",
+      "bron_ids": [
+        "eemnes_meld"
+      ]
+    },
+    {
+      "gemeentecode": "GM0317",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "algemene_afhandeling",
+      "status": "bevestigd",
+      "toelichting": "Wie een reactie wil, kan contactgegevens bij de melding achterlaten.",
+      "bron_ids": [
+        "eemnes_meld"
+      ]
+    },
+    {
+      "gemeentecode": "GM0317",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van vuurwerkoverlastmeldingen is niet bevestigd.",
+      "bron_ids": [
+        "eemnes_meld"
+      ]
+    },
+    {
+      "gemeentecode": "GM0317",
+      "categorie": "maatregel",
+      "onderwerp": "lokale_jaarwisselingsaanpak",
+      "status": "onbekend",
+      "toelichting": "De gemeente linkt naar een vuurwerkpagina waarvan de inhoud niet raadpleegbaar was. Lokale maatregelen voor deze jaarwisseling zijn niet bevestigd.",
+      "bron_ids": [
+        "eemnes_home",
+        "eemnes_vuurwerk"
+      ]
+    },
+    {
+      "gemeentecode": "GM1942",
+      "categorie": "meldroute",
+      "onderwerp": "algemene_mor",
+      "status": "bevestigd",
+      "toelichting": "Online Melding Openbare Ruimte. Bij ernstige overlast die direct gemeentelijk handelen vraagt, verwijst de gemeente naar haar telefoonnummer.",
+      "bron_ids": [
+        "gooise_meld"
+      ]
+    },
+    {
+      "gemeentecode": "GM1942",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Op de MOR-pagina en in het geraadpleegde formulier was geen expliciete vuurwerkcategorie zichtbaar.",
+      "bron_ids": [
+        "gooise_meld",
+        "gooise_form"
+      ]
+    },
+    {
+      "gemeentecode": "GM1942",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "algemene_afhandeling",
+      "status": "bevestigd",
+      "toelichting": "De gemeente zegt binnen vijf werkdagen te reageren op een MOR-melding.",
+      "bron_ids": [
+        "gooise_meld"
+      ]
+    },
+    {
+      "gemeentecode": "GM1942",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Hoe de gemeente vuurwerkoverlastmeldingen gebruikt, kon ik niet bevestigen.",
+      "bron_ids": [
+        "gooise_meld"
+      ]
+    },
+    {
+      "gemeentecode": "GM1942",
+      "categorie": "maatregel",
+      "onderwerp": "lokale_jaarwisselingsaanpak",
+      "status": "onbekend",
+      "toelichting": "Lokale vuurwerkmaatregelen voor deze jaarwisseling zijn in het geraadpleegde gemeentenieuws niet bevestigd.",
+      "bron_ids": [
+        "gooise_nieuws"
+      ]
+    },
+    {
+      "gemeentecode": "GM0402",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkschade",
+      "status": "bevestigd",
+      "toelichting": "Schade door vuurwerk aan de openbare ruimte kan via MOR worden gemeld, online, telefonisch of via Zo Gemeld.",
+      "bron_ids": [
+        "hilversum_meld"
+      ]
+    },
+    {
+      "gemeentecode": "GM0402",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "De MOR-pagina noemt geluidsoverlast in algemene zin. Een specifieke route voor het afsteken van vuurwerk is niet bevestigd.",
+      "bron_ids": [
+        "hilversum_meld"
+      ]
+    },
+    {
+      "gemeentecode": "GM0402",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "algemene_afhandeling",
+      "status": "bevestigd",
+      "toelichting": "De gemeente handelt MOR-meldingen zo snel mogelijk af, plant werk zo nodig in en biedt terugkoppeling via Mijn Meldingen of de app.",
+      "bron_ids": [
+        "hilversum_meld"
+      ]
+    },
+    {
+      "gemeentecode": "GM0402",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Gebruik van vuurwerkoverlastmeldingen voor toezicht kon ik niet bevestigen.",
+      "bron_ids": [
+        "hilversum_meld"
+      ]
+    },
+    {
+      "gemeentecode": "GM0402",
+      "categorie": "maatregel",
+      "onderwerp": "lokale_jaarwisselingsaanpak",
+      "status": "onbekend",
+      "toelichting": "Lokale vuurwerkmaatregelen voor deze jaarwisseling zijn in de geraadpleegde gemeentelijke informatie niet bevestigd.",
+      "bron_ids": [
+        "hilversum_onderwerpen"
+      ]
+    },
+    {
+      "gemeentecode": "GM0406",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "bevestigd",
+      "toelichting": "Bij overlast zonder onveilige situatie verwijst Huizen naar MOR of BuitenBeter. In de app staat Vuurwerk onder Handhaving boa’s.",
+      "bron_ids": [
+        "huizen_meld"
+      ]
+    },
+    {
+      "gemeentecode": "GM0406",
+      "categorie": "meldroute",
+      "onderwerp": "politie",
+      "status": "bevestigd",
+      "toelichting": "Huizen verwijst bij lopende overlast waarbij politie nodig is naar 0900 8844 en bij spoed of direct gevaar naar 112.",
+      "bron_ids": [
+        "huizen_meld"
+      ]
+    },
+    {
+      "gemeentecode": "GM0406",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "preventieve_inzet",
+      "status": "bevestigd",
+      "toelichting": "De gemeente brengt met meldingen aard, omvang en locaties van de overlast in beeld en gebruikt die informatie om maatregelen te bepalen en uit te voeren.",
+      "bron_ids": [
+        "huizen_meld"
+      ]
+    },
+    {
+      "gemeentecode": "GM0406",
+      "categorie": "maatregel",
+      "onderwerp": "extra_toezicht",
+      "status": "aangekondigd",
+      "toelichting": "Extra toezicht door gemeente en politie. In de laatste dagen van december worden ook beveiligers en gespecialiseerd ambulant jongerenwerk ingezet.",
+      "bron_ids": [
+        "huizen_jaar"
+      ]
+    },
+    {
+      "gemeentecode": "GM0406",
+      "categorie": "maatregel",
+      "onderwerp": "voorlichting",
+      "status": "aangekondigd",
+      "toelichting": "Halt geeft voorlichting op scholen. Jongerenwerkers organiseren activiteiten.",
+      "bron_ids": [
+        "huizen_jaar"
+      ]
+    },
+    {
+      "gemeentecode": "GM0406",
+      "categorie": "maatregel",
+      "onderwerp": "extra_verlichting",
+      "status": "aangekondigd",
+      "toelichting": "De gemeente kondigde een proef met extra verlichting aan.",
+      "bron_ids": [
+        "huizen_jaar"
+      ]
+    },
+    {
+      "gemeentecode": "GM0406",
+      "categorie": "maatregel",
+      "onderwerp": "cameratoezicht",
+      "status": "in_onderzoek",
+      "toelichting": "In het gemeentelijke bericht van 11 november onderzoekt de burgemeester samen met politie en Openbaar Ministerie waar tijdelijk cameratoezicht nodig is.",
+      "bron_ids": [
+        "huizen_jaar"
+      ]
+    },
+    {
+      "gemeentecode": "GM0406",
+      "categorie": "maatregel",
+      "onderwerp": "cameratoezicht",
+      "status": "onbevestigde_berichtgeving",
+      "toelichting": "De aangeleverde kop noemt zes camera’s. Het artikel en een bijbehorend gemeentelijk besluit konden niet worden geraadpleegd.",
+      "bron_ids": [
+        "huizen_kop"
+      ]
+    },
+    {
+      "gemeentecode": "GM0406",
+      "categorie": "maatregel",
+      "onderwerp": "extra_verlichting",
+      "status": "onbevestigde_berichtgeving",
+      "toelichting": "De aangeleverde kop noemt acht lichtmasten. Het aantal is niet onafhankelijk geverifieerd.",
+      "bron_ids": [
+        "huizen_kop"
+      ]
+    },
+    {
+      "gemeentecode": "GM0406",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Huizen verleent voor de jaarwisseling 2026/2027 geen ontheffingen.",
+      "bron_ids": [
+        "huizen_ont"
+      ]
+    },
+    {
+      "gemeentecode": "GM0417",
+      "categorie": "meldroute",
+      "onderwerp": "algemene_mor",
+      "status": "bevestigd",
+      "toelichting": "Algemene MOR voor onder meer overlast via het BEL-webformulier of de app Zo Gemeld.",
+      "bron_ids": [
+        "laren_meld"
+      ]
+    },
+    {
+      "gemeentecode": "GM0417",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Op de openbare MOR-pagina is een specifieke vuurwerkcategorie niet bevestigd.",
+      "bron_ids": [
+        "laren_meld"
+      ]
+    },
+    {
+      "gemeentecode": "GM0417",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "algemene_afhandeling",
+      "status": "bevestigd",
+      "toelichting": "Wie een reactie wil, kan contactgegevens bij de melding achterlaten.",
+      "bron_ids": [
+        "laren_meld"
+      ]
+    },
+    {
+      "gemeentecode": "GM0417",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van vuurwerkoverlastmeldingen is niet bevestigd.",
+      "bron_ids": [
+        "laren_meld"
+      ]
+    },
+    {
+      "gemeentecode": "GM0417",
+      "categorie": "maatregel",
+      "onderwerp": "lokale_jaarwisselingsaanpak",
+      "status": "onbekend",
+      "toelichting": "De gemeente linkt naar een vuurwerkpagina waarvan de inhoud niet raadpleegbaar was. Lokale maatregelen voor deze jaarwisseling zijn niet bevestigd.",
+      "bron_ids": [
+        "laren_home",
+        "laren_vuurwerk"
+      ]
+    },
+    {
+      "gemeentecode": "GM1696",
+      "categorie": "meldroute",
+      "onderwerp": "algemene_mor",
+      "status": "bevestigd",
+      "toelichting": "MOR via Signalen of de app Zo Gemeld.",
+      "bron_ids": [
+        "wijdemeren_meld"
+      ]
+    },
+    {
+      "gemeentecode": "GM1696",
+      "categorie": "meldroute",
+      "onderwerp": "algemene_geluidsoverlast",
+      "status": "bevestigd",
+      "toelichting": "De gemeente biedt een route voor terugkerende geluidsoverlast.",
+      "bron_ids": [
+        "wijdemeren_geluid"
+      ]
+    },
+    {
+      "gemeentecode": "GM1696",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een specifieke route voor het afsteken van vuurwerk kon ik niet bevestigen.",
+      "bron_ids": [
+        "wijdemeren_meld",
+        "wijdemeren_geluid"
+      ]
+    },
+    {
+      "gemeentecode": "GM1696",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "algemene_afhandeling",
+      "status": "bevestigd",
+      "toelichting": "Beheer Openbare Ruimte beoordeelt MOR-meldingen ter plekke. Bij algemene geluidsoverlast zegt de gemeente zo nodig bevoegde partijen in te schakelen en terug te koppelen.",
+      "bron_ids": [
+        "wijdemeren_meld",
+        "wijdemeren_geluid"
+      ]
+    },
+    {
+      "gemeentecode": "GM1696",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Of de gemeente vuurwerksignalen gebruikt voor toezicht kon ik niet bevestigen.",
+      "bron_ids": [
+        "wijdemeren_meld",
+        "wijdemeren_geluid"
+      ]
+    },
+    {
+      "gemeentecode": "GM1696",
+      "categorie": "maatregel",
+      "onderwerp": "lokale_jaarwisselingsaanpak",
+      "status": "onbekend",
+      "toelichting": "De gemeente verwijst naar een jaarwisselingspagina waarvan de inhoud niet raadpleegbaar was.",
+      "bron_ids": [
+        "wijdemeren_onderwerpen",
+        "wijdemeren_jaar"
+      ]
+    }
+  ],
+  "bronnen": {
+    "amersfoort_jaar": {
+      "titel": "Amersfoort – Jaarwisseling",
+      "url": "https://www.amersfoort.nl/jaarwisseling"
+    },
+    "amersfoort_meld": {
+      "titel": "Amersfoort – Melding over overlast",
+      "url": "https://www.amersfoort.nl/melding-over-overlast"
+    },
+    "blaricum_home": {
+      "titel": "Blaricum – Homepage",
+      "url": "https://www.blaricum.nl/"
+    },
+    "blaricum_meld": {
+      "titel": "Blaricum – Melding openbare ruimte",
+      "url": "https://www.blaricum.nl/melding-openbare-ruimte"
+    },
+    "blaricum_vuurwerk": {
+      "titel": "Blaricum – Landelijk vuurwerkverbod",
+      "url": "https://www.blaricum.nl/landelijk-vuurwerkverbod",
+      "toegankelijkheid": "De homepage verwijst naar deze pagina. De inhoud was niet raadpleegbaar."
+    },
+    "eemnes_home": {
+      "titel": "Eemnes – Homepage",
+      "url": "https://www.eemnes.nl/"
+    },
+    "eemnes_meld": {
+      "titel": "Eemnes – Melding openbare ruimte",
+      "url": "https://www.eemnes.nl/melding-openbare-ruimte"
+    },
+    "eemnes_vuurwerk": {
+      "titel": "Eemnes – Landelijk vuurwerkverbod",
+      "url": "https://www.eemnes.nl/landelijk-vuurwerkverbod",
+      "toegankelijkheid": "De homepage verwijst naar deze pagina. De inhoud was niet raadpleegbaar."
+    },
+    "fusie": {
+      "titel": "Hilversum – Gemeenteraadsverkiezing 2026",
+      "url": "https://hilversum.nl/verkiezingen/gemeenteraadsverkiezing-2026"
+    },
+    "gooise_form": {
+      "titel": "Gooise Meren – Formulier Melden bij de gemeente",
+      "url": "https://mijn.gooisemeren.nl/aanvragen/534/onbekend/melden-bij-de-gemeente"
+    },
+    "gooise_meld": {
+      "titel": "Gooise Meren – Melding openbare ruimte",
+      "url": "https://gooisemeren.nl/melden-bij-de-gemeente/melding-openbare-ruimte/"
+    },
+    "gooise_nieuws": {
+      "titel": "Gooise Meren – Nieuws",
+      "url": "https://gooisemeren.nl/nieuws/"
+    },
+    "hilversum_meld": {
+      "titel": "Hilversum – Melding openbare ruimte",
+      "url": "https://hilversum.nl/melding-doen/melding-openbare-ruimte"
+    },
+    "hilversum_onderwerpen": {
+      "titel": "Hilversum – Alle onderwerpen",
+      "url": "https://hilversum.nl/alle-onderwerpen"
+    },
+    "huizen_jaar": {
+      "titel": "Huizen – Voorbereiding op de jaarwisseling",
+      "url": "https://www.huizen.nl/jaarwisseling",
+      "publicatiedatum": "2026-11-11"
+    },
+    "huizen_kop": {
+      "titel": "HuizerNieuws – Zes camera’s en acht lichtmasten tijdens jaarwisseling Huizen",
+      "url": "https://www.huizernieuws.nl/politie-justitie/politie-justitie/383692/zes-cameras-en-acht-lichtmasten-tijdens-jaarwisseling-huizen-burgemeester-maakt-locaties-bekend",
+      "toegankelijkheid": "Alleen de kop uit de aangeleverde link was beschikbaar."
+    },
+    "huizen_meld": {
+      "titel": "Huizen – Vuurwerk, explosies en overlast melden",
+      "url": "https://www.huizen.nl/vuurwerk"
+    },
+    "huizen_ont": {
+      "titel": "Beleidsregel veilige jaarwisseling Huizen 2026/2027",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR766963/1"
+    },
+    "laren_home": {
+      "titel": "Laren – Homepage",
+      "url": "https://www.laren.nl/"
+    },
+    "laren_meld": {
+      "titel": "Laren – Melding openbare ruimte",
+      "url": "https://www.laren.nl/melding-openbare-ruimte"
+    },
+    "laren_vuurwerk": {
+      "titel": "Laren – Landelijk vuurwerkverbod",
+      "url": "https://www.laren.nl/landelijk-vuurwerkverbod",
+      "toegankelijkheid": "De homepage verwijst naar deze pagina. De inhoud was niet raadpleegbaar."
+    },
+    "politie": {
+      "titel": "Politie – Hoe kan ik vuurwerk melden?",
+      "url": "https://www.politie.nl/informatie/hoe-kan-ik-vuurwerk-melden.html"
+    },
+    "regio": {
+      "titel": "Regio Gooi en Vechtstreek – Organisatie",
+      "url": "https://www.regiogv.nl/over-ons/organisatie/"
+    },
+    "tooi": {
+      "titel": "TOOI – Register gemeenten compleet, versie 5",
+      "url": "https://identifier.overheid.nl/tooi/set/rwc_gemeenten_compleet/5"
+    },
+    "wijdemeren_geluid": {
+      "titel": "Wijdemeren – Geluidsoverlast melden",
+      "url": "https://www.wijdemeren.nl/nl/Melding-doen/Geluidsoverlast-melden.html"
+    },
+    "wijdemeren_jaar": {
+      "titel": "Wijdemeren – Jaarwisseling",
+      "url": "https://www.wijdemeren.nl/nl/Home/jaarwisseling2026.html",
+      "toegankelijkheid": "De pagina staat in de onderwerpenlijst. De inhoud was niet raadpleegbaar."
+    },
+    "wijdemeren_meld": {
+      "titel": "Wijdemeren – Melding openbare ruimte",
+      "url": "https://www.wijdemeren.nl/meldingen"
+    },
+    "wijdemeren_onderwerpen": {
+      "titel": "Wijdemeren – Alle onderwerpen",
+      "url": "https://www.wijdemeren.nl/onderwerpen"
+    }
+  }
+}
