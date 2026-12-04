@@ -20,6 +20,9 @@ export async function readSnapshot(path) {
     if (error.code !== 'ENOENT') throw error;
     return [];
   });
+  if (files.length) {
+    snapshot.gemeenten = snapshot.gemeenten.map(gemeente => ({ peildatum: snapshot.peildatum, ...gemeente }));
+  }
   const known = new Set(snapshot.gemeenten.map(row => row.gemeentecode));
   for (const file of files.sort()) {
     if (!/^GM\d{4}\.json$/.test(file)) throw new Error(`Onverwacht bestand in broncontrole: ${file}`);
@@ -32,7 +35,10 @@ export async function readSnapshot(path) {
       throw new Error(`Ongeldige gemeentelijke broncontrole in ${file}`);
     }
     if (known.has(gemeente.gemeentecode)) continue;
-    if (Object.keys(bronnen).some(id => Object.hasOwn(snapshot.bronnen, id))) throw new Error(`Dubbele bron in ${file}`);
+    if (Object.entries(bronnen).some(([id, source]) =>
+      Object.hasOwn(snapshot.bronnen, id) || new URL(source.url).protocol !== 'https:')) {
+      throw new Error(`Dubbele of ongeldige bron in ${file}`);
+    }
     known.add(gemeente.gemeentecode);
     snapshot.gemeenten.push({ ...gemeente, peildatum });
     snapshot.bevindingen.push(...bevindingen);

@@ -115,7 +115,9 @@
       select.append(group);
     }
     select.value = 'GM0406';
-    const date = new Intl.DateTimeFormat('nl-NL', { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(dataset.peildatum));
+    const formatDate = new Intl.DateTimeFormat('nl-NL', { dateStyle: 'long', timeZone: 'UTC' });
+    const municipalityDates = new Map(dataset.gemeenten.map(row => [row.gemeentecode, row.peildatum]));
+    const date = formatDate.format(new Date(dataset.peildatum));
     document.querySelector('#subtitle').textContent = `Jaarwisseling ${dataset.jaarwisseling} · peildatum ${date} · ${byMunicipality.size} gemeenten onderzocht`;
     if (municipalities.has('GM1696')) document.querySelector('#boundary-note').textContent = 'Wijdemeren staat op deze peildatum nog apart.';
 
@@ -148,6 +150,10 @@
       if (!rows) {
         panel.append(element('p', 'Deze gemeente is nog niet onderzocht.'));
         return;
+      }
+      const localDate = municipalityDates.get(code);
+      if (localDate && localDate !== dataset.peildatum) {
+        panel.append(element('p', 'Peildatum ' + formatDate.format(new Date(localDate))));
       }
       for (const [category, label] of Object.entries(categories)) {
         const block = element('article');

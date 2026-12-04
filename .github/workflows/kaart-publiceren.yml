@@ -35,6 +35,7 @@ jobs:
           node --use-system-ca scripts/maak-kaart.mjs
           mkdir site
           cp harvest/kaart-*.html site/index.html
+          node --input-type=module -e "import { readSnapshot } from './scripts/lees-peiling.mjs'; console.log(JSON.stringify(await readSnapshot(), null, 2))" > site/dataset.json
       - uses: actions/upload-pages-artifact@v4
         with:
           path: site
