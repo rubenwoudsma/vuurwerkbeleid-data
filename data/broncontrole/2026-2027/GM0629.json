@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0629",
+    "naam": "Wassenaar",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0629",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0629",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0629",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De beleidsregel vermeldt dat de burgemeester geen vuurwerkontheffingen verleent.",
+      "uitkomst": "geen_ontheffingen",
+      "bron_ids": [
+        "broncontrole_gm0629_a3321778389e"
+      ]
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0629_a3321778389e": {
+      "titel": "Beleidsregels vuurwerkontheffingen jaarwisseling gemeente Wassenaar 2026-2027",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-482641.html",
+      "publicatiedatum": "2026-10-15",
+      "passages": [
+        "1. De burgemeester verleent geen ontheffing indien de veiligheidszone geheel of gedeeltelijk is gelegen binnen of nabij een locatie waar dit, gelet op"
+      ]
+    }
+  }
+}

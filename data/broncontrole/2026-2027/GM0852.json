@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0852",
+    "naam": "Waterland",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0852",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0852",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0852",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De beleidsregel vermeldt dat de burgemeester geen vuurwerkontheffingen verleent.",
+      "uitkomst": "geen_ontheffingen",
+      "bron_ids": [
+        "broncontrole_gm0852_f266e125baf4"
+      ]
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0852_f266e125baf4": {
+      "titel": "Beleidsregel veilige jaarwisseling Waterland",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-480462.html",
+      "publicatiedatum": "2026-10-22",
+      "passages": [
+        "De burgemeester van de gemeente Waterland zal voorafgaand aan de jaarwisseling van 2026-2027 geen ontheffing als bedoeld in artikel 9.2.2.1a, vierde lid, van"
+      ]
+    }
+  }
+}
