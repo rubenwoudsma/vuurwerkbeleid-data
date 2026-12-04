@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM1966",
+    "naam": "Het Hogeland",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM1966",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM1966",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM1966",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De beleidsregel stelt een maximum voor het verlenen van georganiseerde vuurwerkontheffingen.",
+      "uitkomst": "onder_voorwaarden",
+      "bron_ids": [
+        "broncontrole_gm1966_e7fab385d698"
+      ]
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm1966_e7fab385d698": {
+      "titel": "Beleidsregel ontheffing vuurwerkverbod gemeente Het Hogeland 2026",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-443398.html",
+      "publicatiedatum": "2026-09-22",
+      "passages": [
+        "1. Per locatie en tijdsperiode wordt maximaal één ontheffing verleend. Indien voor dezelfde locatie en dezelfde tijdsperiode meerdere aanvragen worden ingediend die voor"
+      ]
+    }
+  }
+}
