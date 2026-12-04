@@ -1,0 +1,55 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM1930",
+    "naam": "Nissewaard",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM1930",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM1930",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM1930",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De beleidsregel bepaalt dat de burgemeester van Nissewaard voor jaarwisselingen geen F2-ontheffingen verleent. De gemeentelijke vuurwerkpagina bevestigt deze lijn.",
+      "uitkomst": "geen_ontheffingen",
+      "bron_ids": [
+        "broncontrole_gm1930_548b0824e6d5",
+        "nissewaard_vuurwerkverbod_gm1930"
+      ]
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm1930_548b0824e6d5": {
+      "titel": "Beleidsregel geen ontheffing vuurwerkverbod Nissewaard",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-551711.html",
+      "publicatiedatum": "2026-11-26",
+      "passages": [
+        "De burgemeester van Nissewaard verleent voor jaarwisselingen geen ontheffing als bedoeld in artikel 9.2.2.1a, vierde lid, van de Wet milieubeheer voor het tot"
+      ]
+    },
+    "nissewaard_vuurwerkverbod_gm1930": {
+      "titel": "Nissewaard · Vuurwerkverbod",
+      "url": "https://www.nissewaard.nl/wonen-en-leefomgeving/veilig-nissewaard/vuurwerkverbod",
+      "passages": [
+        "In Nissewaard worden geen ontheffingen afgegeven."
+      ]
+    }
+  }
+}
