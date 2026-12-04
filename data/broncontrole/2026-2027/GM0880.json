@@ -1,0 +1,51 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0880",
+    "naam": "Wormerland",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0880",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "bevestigd",
+      "toelichting": "De gemeente verwijst voor vuurwerkoverlast naar een online formulier.",
+      "bron_ids": [
+        "broncontrole_gm0880_f28bae2967a7"
+      ],
+      "kanalen": [
+        "gemeente_formulier"
+      ]
+    },
+    {
+      "gemeentecode": "GM0880",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "preventieve_inzet",
+      "status": "bevestigd",
+      "toelichting": "De gemeente gebruikt meldingen om overlastlocaties te vinden en toezicht gericht in te zetten.",
+      "bron_ids": [
+        "broncontrole_gm0880_f28bae2967a7"
+      ]
+    },
+    {
+      "gemeentecode": "GM0880",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "onbekend",
+      "toelichting": "Het beleid voor F2-ontheffingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0880_f28bae2967a7": {
+      "titel": "Vuurwerkoverlast",
+      "url": "https://wormerland.nl/melding-doen/vuurwerkoverlast",
+      "passages": [
+        "dit online melden bij de gemeente",
+        "het toezicht gericht in te zetten"
+      ]
+    }
+  }
+}

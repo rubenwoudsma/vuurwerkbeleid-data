@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0498",
+    "naam": "Drechterland",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0498",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Drechterland verleent geen F2-ontheffingen aan verenigingen en stichtingen. De beleidsregel bevat een algemene hardheidsclausule.",
+      "bron_ids": [
+        "broncontrole_gm0498_00f78ad9feba"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM0498",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0498",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0498_00f78ad9feba": {
+      "titel": "Beleidsregel Wet veilige jaarwisseling gemeente Drechterland",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-547624.html",
+      "publicatiedatum": "2026-11-26",
+      "passages": [
+        "De burgemeester maakt geen gebruik van de mogelijkheid"
+      ]
+    }
+  }
+}

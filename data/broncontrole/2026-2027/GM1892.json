@@ -1,0 +1,51 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM1892",
+    "naam": "Zuidplas",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM1892",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "bevestigd",
+      "toelichting": "Zuidplas vraagt inwoners vuurwerkoverlast per e-mail bij de gemeente te melden.",
+      "bron_ids": [
+        "broncontrole_gm1892_550f798b1fc5"
+      ],
+      "kanalen": [
+        "gemeente_email"
+      ]
+    },
+    {
+      "gemeentecode": "GM1892",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "preventieve_inzet",
+      "status": "bevestigd",
+      "toelichting": "Handhavers gebruiken meldingen om te bepalen waar toezicht nodig is.",
+      "bron_ids": [
+        "broncontrole_gm1892_550f798b1fc5"
+      ]
+    },
+    {
+      "gemeentecode": "GM1892",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "onbekend",
+      "toelichting": "Het beleid voor F2-ontheffingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm1892_550f798b1fc5": {
+      "titel": "Ervaart u vuurwerkoverlast?",
+      "url": "https://www.zuidplas.nl/vuurwerkoverlast-meld-het-bij-de-gemeente",
+      "passages": [
+        "vuurwerkoverlast@zuidplas.nl",
+        "gerichter toezicht houden"
+      ]
+    }
+  }
+}

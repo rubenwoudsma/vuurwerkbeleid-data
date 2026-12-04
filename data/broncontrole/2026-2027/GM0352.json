@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0352",
+    "naam": "Wijk bij Duurstede",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0352",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De burgemeester verleent geen F2-ontheffingen aan verenigingen en stichtingen voor de jaarwisseling.",
+      "bron_ids": [
+        "broncontrole_gm0352_84f98e794b86"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM0352",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0352",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0352_84f98e794b86": {
+      "titel": "Beleidsregel ontheffingen vuurwerkverbod Wet veilige jaarwisseling Wijk bij Duurstede",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-416531.html",
+      "publicatiedatum": "2026-09-04",
+      "passages": [
+        "De burgemeester maakt geen gebruik van de mogelijkheid"
+      ]
+    }
+  }
+}

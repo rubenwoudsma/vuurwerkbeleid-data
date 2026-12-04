@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0397",
+    "naam": "Heemstede",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0397",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De burgemeester verleent vanaf de jaarwisseling 2026/2027 geen F2-ontheffingen.",
+      "bron_ids": [
+        "broncontrole_gm0397_00eb6736da09"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM0397",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0397",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0397_00eb6736da09": {
+      "titel": "Beleid veilige jaarwisseling Heemstede 2026",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-532551.html",
+      "publicatiedatum": "2026-11-16",
+      "passages": [
+        "jaarwisselingen vanaf 2026-2027"
+      ]
+    }
+  }
+}

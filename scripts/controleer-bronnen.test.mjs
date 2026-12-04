@@ -42,3 +42,13 @@ test('verwart het melden van verdachte opslag niet met vuurwerkoverlast', () => 
   const body = '<p>Bij verdachte opslag kan men de politie bellen via 0900-8844. Meld Misdaad Anoniem is niet bedoeld voor het melden van vuurwerkoverlast.</p>';
   assert.deepEqual(extract({ titel: 'Illegaal vuurwerk' }, page('https://gemeente.example/vuurwerk', body), season, checkedOn), []);
 });
+
+test('herkent een expliciet besluit zonder het woord beleidsregel', () => {
+  const url = 'https://zoek.officielebekendmakingen.nl/gmb-2026-1000.html';
+  const candidate = {
+    titel: 'Besluit tot het niet verlenen van een ontheffing voor het vervoeren en afsteken van vuurwerk tijdens de jaarwisseling 2026-2027',
+    publicatiedatum: '2026-10-15',
+  };
+  const document = '<p>Voor de jaarwisseling 2026-2027 geen ontheffingen op het vuurwerkverbod te verlenen.</p>';
+  assert.equal(extract(candidate, page(url, document), season, checkedOn)[0].uitkomst, 'geen_ontheffingen');
+});

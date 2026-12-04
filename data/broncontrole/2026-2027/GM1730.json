@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM1730",
+    "naam": "Tynaarlo",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM1730",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Tynaarlo behandelt aanvragen onder voorwaarden. Een vereniging of stichting kan per jaarwisseling maximaal één ontheffing krijgen.",
+      "bron_ids": [
+        "broncontrole_gm1730_12265d47b25a"
+      ],
+      "uitkomst": "onder_voorwaarden"
+    },
+    {
+      "gemeentecode": "GM1730",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM1730",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm1730_12265d47b25a": {
+      "titel": "Beleidsregel ontheffingen vuurwerk jaarwisseling gemeente Tynaarlo",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-436873.html",
+      "publicatiedatum": "2026-09-17",
+      "passages": [
+        "per jaarwisseling maximaal één ontheffing verleend"
+      ]
+    }
+  }
+}

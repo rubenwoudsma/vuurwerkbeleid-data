@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0228",
+    "naam": "Ede",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0228",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Ede behandelt aanvragen onder voorwaarden. Een vereniging of stichting kan per jaarwisseling maximaal één ontheffing krijgen.",
+      "bron_ids": [
+        "broncontrole_gm0228_58c15e2de4a8"
+      ],
+      "uitkomst": "onder_voorwaarden"
+    },
+    {
+      "gemeentecode": "GM0228",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0228",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0228_58c15e2de4a8": {
+      "titel": "Beleidsregel ontheffingen vuurwerk jaarwisseling Ede",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-387600.html",
+      "publicatiedatum": "2026-08-14",
+      "passages": [
+        "per jaarwisseling maximaal één ontheffing verleend"
+      ]
+    }
+  }
+}

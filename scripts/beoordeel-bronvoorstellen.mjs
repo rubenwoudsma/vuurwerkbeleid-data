@@ -4,7 +4,7 @@ import { pathToFileURL } from 'node:url';
 import { download, municipalityWebsite, sourceText } from './harvest.mjs';
 import { readSnapshot } from './lees-peiling.mjs';
 import { extract } from './controleer-bronnen.mjs';
-import { channelRules, evidenceExcerpt, policyEvidence, policyTexts, reportingUseText } from './bronregels.mjs';
+import { channelRules, evidenceExcerpt, isPolicyTitle, policyEvidence, policyTexts, reportingUseText } from './bronregels.mjs';
 
 const unknownTexts = new Map([
   ['meldroute:vuurwerkoverlast', 'Een concrete meldroute voor vuurwerkoverlast bleef open.'],
@@ -39,7 +39,7 @@ function readPolicy(record, source, body, season) {
     throw new Error('publicatiedatum sluit niet aan op de peiling');
   }
   const lines = sourceText(body);
-  const title = lines.find(line => /^(?:rectificatie:\s*)?beleidsregel.*(?:vuurwerk|veilige jaarwisseling)/i.test(line));
+  const title = lines.find(isPolicyTitle);
   if (!title || normalize(title) !== normalize(source.titel)) throw new Error('titel geen bevestigde lokale beleidsregel');
   const policy = policyEvidence(lines);
   if (!policy) throw new Error('besluit bevat geen eenduidige ontheffingsregel');

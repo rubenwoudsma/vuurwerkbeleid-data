@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM1955",
+    "naam": "Montferland",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM1955",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Montferland verleent tijdens de jaarwisseling geen F2-ontheffingen aan verenigingen en stichtingen.",
+      "bron_ids": [
+        "broncontrole_gm1955_ddc5132bf874"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM1955",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM1955",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm1955_ddc5132bf874": {
+      "titel": "Beleidsregel ontheffing vuurwerkverbod Wet veilige jaarwisseling gemeente Montferland",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-545068.html",
+      "publicatiedatum": "2026-11-26",
+      "passages": [
+        "De burgemeester maakt geen gebruik van de mogelijkheid"
+      ]
+    }
+  }
+}

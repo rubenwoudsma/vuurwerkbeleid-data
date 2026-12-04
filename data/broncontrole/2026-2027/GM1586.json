@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM1586",
+    "naam": "Oost Gelre",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM1586",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Oost Gelre verleent tijdens de jaarwisseling geen F2-ontheffingen aan verenigingen en stichtingen.",
+      "bron_ids": [
+        "broncontrole_gm1586_b07969bb7993"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM1586",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM1586",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm1586_b07969bb7993": {
+      "titel": "Beleidsregel ontheffingen vuurwerkverbod Wet veilige jaarwisseling 2026",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-484963.html",
+      "publicatiedatum": "2026-10-21",
+      "passages": [
+        "De burgemeester maakt geen gebruik van de mogelijkheid"
+      ]
+    }
+  }
+}

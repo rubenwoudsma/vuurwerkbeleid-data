@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0388",
+    "naam": "Enkhuizen",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0388",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Enkhuizen verleent tijdens 2026/2027 geen F2-ontheffingen aan verenigingen en stichtingen. De beleidsregel bevat een algemene hardheidsclausule.",
+      "bron_ids": [
+        "broncontrole_gm0388_02f367f0335f"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM0388",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0388",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0388_02f367f0335f": {
+      "titel": "Beleidsregel Wet veilige jaarwisseling gemeente Enkhuizen 2026/2027",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-558563.html",
+      "publicatiedatum": "2026-12-01",
+      "passages": [
+        "De burgemeester maakt geen gebruik van de mogelijkheid"
+      ]
+    }
+  }
+}

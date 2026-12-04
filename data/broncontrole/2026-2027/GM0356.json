@@ -1,0 +1,51 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0356",
+    "naam": "Nieuwegein",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0356",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "bevestigd",
+      "toelichting": "De gemeente geeft een online route voor meldingen van vuurwerkoverlast.",
+      "bron_ids": [
+        "broncontrole_gm0356_aee8dccb360e"
+      ],
+      "kanalen": [
+        "gemeente_formulier"
+      ]
+    },
+    {
+      "gemeentecode": "GM0356",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "preventieve_inzet",
+      "status": "bevestigd",
+      "toelichting": "Boa’s gebruiken meldingen samen met andere signalen en politie-informatie om gericht de stad in te gaan.",
+      "bron_ids": [
+        "broncontrole_gm0356_aee8dccb360e"
+      ]
+    },
+    {
+      "gemeentecode": "GM0356",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "onbekend",
+      "toelichting": "Het beleid voor F2-ontheffingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0356_aee8dccb360e": {
+      "titel": "Vuurwerkoverlast melden",
+      "url": "https://www.nieuwegein.nl/contact/meldingen/vuurwerkoverlast",
+      "passages": [
+        "Direct melden",
+        "Op basis van signalen, meldingen en politie-informatie"
+      ]
+    }
+  }
+}

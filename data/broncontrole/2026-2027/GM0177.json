@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0177",
+    "naam": "Raalte",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0177",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De beleidsregels beperken het aantal ontheffingen tot één per kern en twee voor de kern Raalte.",
+      "bron_ids": [
+        "broncontrole_gm0177_3168de4739f2"
+      ],
+      "uitkomst": "onder_voorwaarden"
+    },
+    {
+      "gemeentecode": "GM0177",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0177",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0177_3168de4739f2": {
+      "titel": "Beleidsregels vuurwerkontheffingen gemeente Raalte jaarwisseling 2026-2027",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-406849.html",
+      "publicatiedatum": "2026-09-03",
+      "passages": [
+        "Voor de kern Raalte worden maximaal twee vuurwerkontheffingen verleend"
+      ]
+    }
+  }
+}

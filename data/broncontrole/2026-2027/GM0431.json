@@ -1,0 +1,59 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0431",
+    "naam": "Oostzaan",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0431",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "bevestigd",
+      "toelichting": "Oostzaan heeft een online meldformulier voor vuurwerkoverlast.",
+      "bron_ids": [
+        "broncontrole_gm0431_1368df483e5d"
+      ],
+      "kanalen": [
+        "gemeente_formulier"
+      ]
+    },
+    {
+      "gemeentecode": "GM0431",
+      "categorie": "maatregel",
+      "onderwerp": "extra_toezicht",
+      "status": "aangekondigd",
+      "toelichting": "Boa’s en politie houden extra toezicht op plekken met veel overlast. Voor oudjaarsnacht noemt de gemeente ook particuliere beveiliging.",
+      "bron_ids": [
+        "broncontrole_gm0431_1368df483e5d"
+      ]
+    },
+    {
+      "gemeentecode": "GM0431",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0431",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "onbekend",
+      "toelichting": "Het beleid voor F2-ontheffingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0431_1368df483e5d": {
+      "titel": "Vuurwerkoverlast",
+      "url": "https://oostzaan.nl/melding-doen/vuurwerkoverlast",
+      "passages": [
+        "melding vuurwerkoverlast Oostzaan",
+        "zijn er ook particuliere beveiligers aanwezig"
+      ]
+    }
+  }
+}
