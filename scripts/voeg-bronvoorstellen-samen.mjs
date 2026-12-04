@@ -1,5 +1,6 @@
 import { execFileSync } from 'node:child_process';
 import { appendFile, readFile } from 'node:fs/promises';
+import { setTimeout as delay } from 'node:timers/promises';
 
 const [file] = process.argv.slice(2);
 const { base, decisions } = JSON.parse(await readFile(file, 'utf8'));
@@ -10,6 +11,25 @@ const send = (method, endpoint, data) => JSON.parse(execFileSync('gh', ['api', '
   { encoding: 'utf8', input: JSON.stringify(data) }));
 const git = (...args) => execFileSync('git', args, { encoding: 'utf8' }).trim();
 const validSha = value => /^[a-f0-9]{40}$/.test(value);
+
+async function mergeChecked(number, branch, head, previous) {
+  for (let attempt = 0; attempt < 8; attempt++) {
+    const refSha = api(repo + '/git/ref/heads/' + branch).object.sha;
+    if (refSha !== head) throw new Error('Voorstelbranch is gewijzigd');
+    const proposalSha = api(repo + '/pulls/' + number).head.sha;
+    if (proposalSha === head) {
+      try {
+        return api('-X', 'PUT', repo + '/pulls/' + number + '/merge', '-f', 'sha=' + head, '-f', 'merge_method=squash');
+      } catch (error) {
+        if (!/Head branch was modified.*HTTP 409/.test(String(error.stderr))) throw error;
+      }
+    } else if (proposalSha !== previous) {
+      throw new Error('Pull request is gewijzigd sinds de broncontrole');
+    }
+    await delay(2000);
+  }
+  throw new Error('GitHub heeft de bijgewerkte pull request nog niet verwerkt: #' + number);
+}
 if (!validSha(base)) throw new Error('Controle mist het commitnummer van de hoofdbranch');
 let expected = base;
 for (const { number, sha, branch, open, repairs } of decisions) {
@@ -48,7 +68,7 @@ for (const { number, sha, branch, open, repairs } of decisions) {
     send('PATCH', repo + '/git/refs/heads/' + branch, { sha: commit.sha, force: false });
     head = commit.sha;
   }
-  const result = api('-X', 'PUT', repo + '/pulls/' + number + '/merge', '-f', 'sha=' + head, '-f', 'merge_method=squash');
+  const result = await mergeChecked(number, branch, head, sha);
   if (!result.merged || !validSha(result.sha)) throw new Error('GitHub heeft het samenvoegen van #' + number + ' geweigerd');
   expected = result.sha;
   await appendFile(process.env.GITHUB_OUTPUT, 'gewijzigd=true\n');

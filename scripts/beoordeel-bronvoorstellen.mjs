@@ -16,6 +16,7 @@ const officialPrefix = 'https://zoek.officielebekendmakingen.nl/gmb-';
 const normalize = text => text.normalize('NFKC').replace(/\s+/g, ' ').trim().toLowerCase();
 const hostname = url => url.hostname.toLowerCase().replace(/^www\./, '');
 const keyOf = row => row.categorie + ':' + row.onderwerp;
+const policyAnchor = /(?:tenzij|maximaal|ten hoogste|geen gebruik|geen ontheffing)/i;
 const git = (...args) => execFileSync('git', args, { encoding: 'utf8' }).trim();
 const api = (...args) => JSON.parse(execFileSync('gh', ['api', ...args], { encoding: 'utf8' }));
 
@@ -67,7 +68,8 @@ async function checkRecord(path, record, snapshot, municipalities, today, repair
   const year = snapshot.jaarwisseling.slice(0, 4);
   const code = path.split('/').at(-1).slice(0, -5);
   if (gemeente.gemeentecode !== code || gemeente.groep !== 'landelijk' ||
-      !municipalities.has(code) || normalize(gemeente.naam) !== normalize(municipalities.get(code)) ||
+      !municipalities.has(code) ||
+      normalize(gemeente.naam) !== normalize(municipalities.get(code)).replace(/\s+\([a-z.]{1,6}\)$/, '') ||
       !/^\d{4}-\d{2}-\d{2}$/.test(peildatum) || !Number.isFinite(Date.parse(peildatum)) ||
       new Date(peildatum).toISOString().slice(0, 10) !== peildatum || peildatum < snapshot.peildatum || peildatum > today) {
     throw new Error('gemeentecode of peildatum sluit niet aan op de peiling');
@@ -121,7 +123,7 @@ async function checkRecord(path, record, snapshot, municipalities, today, repair
     if (key === policyKey) {
       try {
         const evidence = readPolicy(record, source, page.body, snapshot.jaarwisseling);
-        passage = evidenceExcerpt(evidence.passage, /(?:tenzij|geen gebruik|geen ontheffing|maximaal|ten hoogste)/i);
+        passage = evidenceExcerpt(evidence.passage, evidence.toelichting === policyTexts.conditional ? /\btenzij\b/i : policyAnchor);
         updated = { ...row, uitkomst: evidence.uitkomst, toelichting: evidence.toelichting };
       } catch (error) {
         if (!repair) throw error;
