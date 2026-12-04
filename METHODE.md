@@ -1,6 +1,6 @@
 # Onderzoeksmethode
 
-Dit onderzoek vergelijkt gemeentelijke meldroutes voor vuurwerkoverlast, het gebruik van meldingen en lokale maatregelen voor de jaarwisseling 2026/2027. De eerste peiling is van 4 december 2026 en omvat de zeven gemeenten van Gooi en Vechtstreek en Amersfoort. De kaart toont daarnaast de grenzen van de overige Nederlandse gemeenten, waarvan de gevonden bronnen nog moeten worden gecontroleerd.
+Dit onderzoek vergelijkt gemeentelijke meldroutes voor vuurwerkoverlast, het gebruik van meldingen en lokale maatregelen voor de jaarwisseling 2026/2027. De eerste peiling is van 4 december 2026. Het onderzoek begon met de zeven gemeenten van Gooi en Vechtstreek en Amersfoort. De landelijke controlelijst wordt in batches verwerkt. De kaart toont bij elke peiling welke gemeenten zijn onderzocht.
 
 ## Van bron naar bevinding
 

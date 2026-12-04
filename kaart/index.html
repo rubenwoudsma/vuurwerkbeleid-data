@@ -90,7 +90,8 @@
       in_onderzoek: 'In onderzoek', onbevestigde_berichtgeving: 'Berichtgeving', onbekend: 'Onbekend'
     };
     const colors = {
-      exemption: ['#126779', 'Geen ontheffingen'], digital: ['#126779', 'Online of via een app'],
+      exemption: ['#126779', 'Geen ontheffingen'], conditional: ['#73549c', 'Ontheffing onder voorwaarden'],
+      digital: ['#126779', 'Online of via een app'],
       phone: ['#bd6a35', 'Telefonische route'], active: ['#126779', 'Lokale inzet beschreven'],
       unknown: ['#f3d9a1', 'Onderzocht, nog onbekend'], unreviewed: ['#e1e6e5', 'Nog niet onderzocht']
     };
@@ -120,7 +121,11 @@
     function classification(code) {
       const rows = byMunicipality.get(code);
       if (!rows) return 'unreviewed';
-      if (theme.value === 'ontheffingen' && rows.some(row => row.uitkomst === 'geen_ontheffingen')) return 'exemption';
+      if (theme.value === 'ontheffingen') {
+        const outcome = rows.find(row => row.onderwerp === 'ontheffingen' && row.uitkomst)?.uitkomst;
+        if (outcome === 'geen_ontheffingen') return 'exemption';
+        if (outcome === 'onder_voorwaarden') return 'conditional';
+      }
       if (theme.value === 'meldroute') {
         const channels = rows.filter(row => row.onderwerp === 'vuurwerkoverlast' && row.status === 'bevestigd')
           .flatMap(row => row.kanalen ?? []);
@@ -218,7 +223,7 @@
       }
     }
     function showLegend() {
-      const keys = { ontheffingen: ['exemption'], meldroute: ['digital', 'phone'], toezicht: ['active'] };
+      const keys = { ontheffingen: ['exemption', 'conditional'], meldroute: ['digital', 'phone'], toezicht: ['active'] };
       const legend = document.querySelector('#legend');
       legend.replaceChildren();
       for (const key of [...keys[theme.value], 'unknown', 'unreviewed']) {

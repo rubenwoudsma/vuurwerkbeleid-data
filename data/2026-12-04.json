@@ -49,6 +49,56 @@
       "gemeentecode": "GM1696",
       "naam": "Wijdemeren",
       "groep": "gooi_en_vechtstreek"
+    },
+    {
+      "gemeentecode": "GM1680",
+      "naam": "Aa en Hunze",
+      "groep": "landelijk"
+    },
+    {
+      "gemeentecode": "GM0358",
+      "naam": "Aalsmeer",
+      "groep": "landelijk"
+    },
+    {
+      "gemeentecode": "GM0197",
+      "naam": "Aalten",
+      "groep": "landelijk"
+    },
+    {
+      "gemeentecode": "GM0059",
+      "naam": "Achtkarspelen",
+      "groep": "landelijk"
+    },
+    {
+      "gemeentecode": "GM0482",
+      "naam": "Alblasserdam",
+      "groep": "landelijk"
+    },
+    {
+      "gemeentecode": "GM0613",
+      "naam": "Albrandswaard",
+      "groep": "landelijk"
+    },
+    {
+      "gemeentecode": "GM0361",
+      "naam": "Alkmaar",
+      "groep": "landelijk"
+    },
+    {
+      "gemeentecode": "GM0141",
+      "naam": "Almelo",
+      "groep": "landelijk"
+    },
+    {
+      "gemeentecode": "GM0034",
+      "naam": "Almere",
+      "groep": "landelijk"
+    },
+    {
+      "gemeentecode": "GM0484",
+      "naam": "Alphen aan den Rijn",
+      "groep": "landelijk"
     }
   ],
   "bevindingen": [
@@ -715,9 +765,576 @@
         "wijdemeren_samen",
         "hilversum_wijdemeren_jaar"
       ]
+    },
+    {
+      "gemeentecode": "GM1680",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Lokale verenigingen en stichtingen konden een F2-ontheffing aanvragen. Uitgangspunt is één ontheffing per dorp, met ruimte voor een afwijking in grotere dorpen als de veiligheid dat toelaat.",
+      "bron_ids": [
+        "aa_hunze_ont",
+        "aa_hunze_aanvraag"
+      ],
+      "uitkomst": "onder_voorwaarden"
+    },
+    {
+      "gemeentecode": "GM1680",
+      "categorie": "maatregel",
+      "onderwerp": "carbidschieten",
+      "status": "bevestigd",
+      "toelichting": "Wie op oudejaarsdag wil carbidschieten, moet dit uiterlijk 17 december vooraf melden bij de gemeente.",
+      "bron_ids": [
+        "aa_hunze_carbid"
+      ]
+    },
+    {
+      "gemeentecode": "GM1680",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een specifieke meldroute voor vuurwerkoverlast in 2026/2027 kon ik niet bevestigen in de geraadpleegde gemeentelijke informatie.",
+      "bron_ids": [
+        "aa_hunze_ont",
+        "aa_hunze_aanvraag"
+      ]
+    },
+    {
+      "gemeentecode": "GM1680",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Hoe de gemeente vuurwerkoverlastmeldingen gebruikt voor de jaarwisseling, kon ik niet bevestigen.",
+      "bron_ids": [
+        "aa_hunze_ont",
+        "aa_hunze_aanvraag"
+      ]
+    },
+    {
+      "gemeentecode": "GM0358",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "bevestigd",
+      "toelichting": "De gemeente verwijst voor overlast achteraf naar haar meldformulier. Wie de veroorzakers ziet terwijl de overlast gaande is, wordt verwezen naar het formulier van de politie.",
+      "bron_ids": [
+        "aalsmeer_meld"
+      ],
+      "kanalen": [
+        "mor_online",
+        "politie_online"
+      ]
+    },
+    {
+      "gemeentecode": "GM0358",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Aalsmeer stelde maximaal twee F2-ontheffingen beschikbaar voor lokale verenigingen en stichtingen, verdeeld over twee aangewezen locaties. De aanvraagtermijn liep tot en met 23 oktober.",
+      "bron_ids": [
+        "aalsmeer_ont",
+        "aalsmeer_aanvraag"
+      ],
+      "uitkomst": "onder_voorwaarden"
+    },
+    {
+      "gemeentecode": "GM0358",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Hoe de gemeente vuurwerkoverlastmeldingen gebruikt voor de jaarwisseling, kon ik niet bevestigen.",
+      "bron_ids": [
+        "aalsmeer_meld"
+      ]
+    },
+    {
+      "gemeentecode": "GM0197",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Aalten verleent voor 2026/2027 geen F2-ontheffingen aan verenigingen en stichtingen. De gemeente meldt dezelfde afspraak voor de acht Achterhoekse gemeenten.",
+      "bron_ids": [
+        "aalten_ont",
+        "aalten_regio"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM0197",
+      "categorie": "maatregel",
+      "onderwerp": "carbidschieten",
+      "status": "bevestigd",
+      "toelichting": "Voor carbidschieten op oudejaarsdag geldt een voorafgaande meldplicht met lokale voorwaarden. De gemeente noemt 21 december als uiterste melddatum.",
+      "bron_ids": [
+        "aalten_carbid"
+      ]
+    },
+    {
+      "gemeentecode": "GM0197",
+      "categorie": "meldroute",
+      "onderwerp": "algemene_mor",
+      "status": "bevestigd",
+      "toelichting": "De gemeente verwijst naar haar melding woon- en leefomgeving.",
+      "bron_ids": [
+        "aalten_meld"
+      ]
+    },
+    {
+      "gemeentecode": "GM0197",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een specifieke meldroute voor vuurwerkoverlast in 2026/2027 kon ik niet bevestigen in de geraadpleegde gemeentelijke informatie.",
+      "bron_ids": [
+        "aalten_meld"
+      ]
+    },
+    {
+      "gemeentecode": "GM0197",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Hoe de gemeente vuurwerkoverlastmeldingen gebruikt voor de jaarwisseling, kon ik niet bevestigen.",
+      "bron_ids": [
+        "aalten_meld"
+      ]
+    },
+    {
+      "gemeentecode": "GM0059",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "bevestigd",
+      "toelichting": "Lokale verenigingen en stichtingen konden tot en met 31 oktober een ontheffing aanvragen. De gemeente beoordeelt iedere aanvraag afzonderlijk en stelt geen maximum aan het aantal ontheffingen.",
+      "bron_ids": [
+        "achtkarspelen_jaar"
+      ],
+      "uitkomst": "onder_voorwaarden"
+    },
+    {
+      "gemeentecode": "GM0059",
+      "categorie": "maatregel",
+      "onderwerp": "carbidschieten",
+      "status": "bevestigd",
+      "toelichting": "De gemeente beschrijft lokale voorwaarden voor carbidschieten en schrijft een voorafgaande melding bij de burgemeester voor.",
+      "bron_ids": [
+        "achtkarspelen_carbid"
+      ]
+    },
+    {
+      "gemeentecode": "GM0059",
+      "categorie": "meldroute",
+      "onderwerp": "algemene_mor",
+      "status": "bevestigd",
+      "toelichting": "De gemeente biedt een algemene melding wonen en leven.",
+      "bron_ids": [
+        "achtkarspelen_meld"
+      ]
+    },
+    {
+      "gemeentecode": "GM0059",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een specifieke meldroute voor vuurwerkoverlast in 2026/2027 kon ik niet bevestigen in de geraadpleegde gemeentelijke informatie.",
+      "bron_ids": [
+        "achtkarspelen_meld"
+      ]
+    },
+    {
+      "gemeentecode": "GM0059",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Hoe de gemeente vuurwerkoverlastmeldingen gebruikt voor de jaarwisseling, kon ik niet bevestigen.",
+      "bron_ids": [
+        "achtkarspelen_meld"
+      ]
+    },
+    {
+      "gemeentecode": "GM0482",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "De algemene overlastpagina noemt Fixi, maar vermeldt ook de oude regels voor het afsteken van vuurwerk. De actuele route voor 2026/2027 kon ik met de geraadpleegde bronnen niet bevestigen.",
+      "bron_ids": [
+        "alblasserdam_meld",
+        "alblasserdam_jaar"
+      ]
+    },
+    {
+      "gemeentecode": "GM0482",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "De algemene overlastpagina zegt dat meldingen meewegen bij de inzet van handhavers. De pagina vermeldt ook de oude afsteekregels. Of deze werkwijze voor 2026/2027 geldt, is niet bevestigd.",
+      "bron_ids": [
+        "alblasserdam_meld",
+        "alblasserdam_jaar"
+      ]
+    },
+    {
+      "gemeentecode": "GM0482",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "bevestigd",
+      "toelichting": "De actuele jaarwisselingspagina meldt dat verenigingen en stichtingen in Alblasserdam geen ontheffing kunnen aanvragen.",
+      "bron_ids": [
+        "alblasserdam_jaar"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM0613",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "bevestigd",
+      "toelichting": "De gemeentelijke vuurwerkpagina biedt een online meldformulier. Als de overlast gaande is en de veroorzakers zijn gezien, verwijst de gemeente ook naar de politie.",
+      "bron_ids": [
+        "albrandswaard_meld"
+      ],
+      "kanalen": [
+        "mor_online",
+        "politie_telefoon"
+      ]
+    },
+    {
+      "gemeentecode": "GM0613",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Albrandswaard verleent voor deze jaarwisseling geen F2-ontheffingen. De beleidsregel verwijst naar het gelijkluidende besluit van het bestuur van de Veiligheidsregio Rotterdam-Rijnmond.",
+      "bron_ids": [
+        "albrandswaard_ont"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM0613",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Hoe de gemeente vuurwerkoverlastmeldingen gebruikt voor de jaarwisseling, kon ik niet bevestigen.",
+      "bron_ids": [
+        "albrandswaard_meld"
+      ]
+    },
+    {
+      "gemeentecode": "GM0361",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "bevestigd",
+      "toelichting": "Vuurwerkoverlast kan via het gemeentelijke webformulier of telefonisch bij de gemeente worden gemeld. De gemeente noemt een vuurwerkoptie in het 24 uur per dag bereikbare belmenu.",
+      "bron_ids": [
+        "alkmaar_jaar"
+      ],
+      "kanalen": [
+        "mor_online",
+        "gemeente_telefoon"
+      ]
+    },
+    {
+      "gemeentecode": "GM0361",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "preventieve_inzet",
+      "status": "bevestigd",
+      "toelichting": "Meldingen geven handhavers en wijkagenten zicht op overlastlocaties en helpen hen overlast sneller aan te pakken.",
+      "bron_ids": [
+        "alkmaar_jaar"
+      ]
+    },
+    {
+      "gemeentecode": "GM0361",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Alkmaar verleent voor de jaarwisseling 2026/2027 geen F2-ontheffingen.",
+      "bron_ids": [
+        "alkmaar_ont"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM0361",
+      "categorie": "maatregel",
+      "onderwerp": "veiligheidsinzet",
+      "status": "bevestigd",
+      "toelichting": "De gemeente beschrijft zowel zichtbare als onopvallende handhaving door handhavers en wijkagenten.",
+      "bron_ids": [
+        "alkmaar_jaar"
+      ]
+    },
+    {
+      "gemeentecode": "GM0361",
+      "categorie": "maatregel",
+      "onderwerp": "publieksviering",
+      "status": "aangekondigd",
+      "toelichting": "Alkmaar kondigt vier eindejaarsshows op drie locaties aan, met in het centrum een vuurwerkshow rond middernacht.",
+      "bron_ids": [
+        "alkmaar_jaar"
+      ]
+    },
+    {
+      "gemeentecode": "GM0141",
+      "categorie": "meldroute",
+      "onderwerp": "algemene_mor",
+      "status": "bevestigd",
+      "toelichting": "Almelo heeft een gemeentelijk formulier voor overlast buiten, waaronder bijvoorbeeld vernielingen.",
+      "bron_ids": [
+        "almelo_meld"
+      ]
+    },
+    {
+      "gemeentecode": "GM0141",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De burgemeester verleent geen F2-ontheffingen. De onderbouwing beschrijft overleg met politie, Openbaar Ministerie, Veiligheidsregio Twente en de overige Twentse burgemeesters.",
+      "bron_ids": [
+        "almelo_ont"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM0141",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een specifieke meldroute voor vuurwerkoverlast in 2026/2027 kon ik niet bevestigen in de geraadpleegde gemeentelijke informatie.",
+      "bron_ids": [
+        "almelo_meld"
+      ]
+    },
+    {
+      "gemeentecode": "GM0141",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Hoe de gemeente vuurwerkoverlastmeldingen gebruikt voor de jaarwisseling, kon ik niet bevestigen.",
+      "bron_ids": [
+        "almelo_meld"
+      ]
+    },
+    {
+      "gemeentecode": "GM0034",
+      "categorie": "meldroute",
+      "onderwerp": "algemene_mor",
+      "status": "bevestigd",
+      "toelichting": "Almere gebruikt een eigen online formulier voor meldingen openbare ruimte. De gemeente vermeldt dat meldingen via BuitenBeter en Verbeterdebuurt daar niet aankomen.",
+      "bron_ids": [
+        "almere_meld"
+      ]
+    },
+    {
+      "gemeentecode": "GM0034",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Almere verleent voor de jaarwisseling 2026/2027 geen ontheffingen voor consumentenvuurwerk.",
+      "bron_ids": [
+        "almere_ont",
+        "almere_jaar"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM0034",
+      "categorie": "maatregel",
+      "onderwerp": "voorlichting",
+      "status": "bevestigd",
+      "toelichting": "De gemeente publiceert voorlichting voor ouders over het gesprek met kinderen over het vuurwerkverbod.",
+      "bron_ids": [
+        "almere_voorlichting"
+      ]
+    },
+    {
+      "gemeentecode": "GM0034",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een specifieke meldroute voor vuurwerkoverlast in 2026/2027 kon ik niet bevestigen in de geraadpleegde gemeentelijke informatie.",
+      "bron_ids": [
+        "almere_meld"
+      ]
+    },
+    {
+      "gemeentecode": "GM0034",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Hoe de gemeente vuurwerkoverlastmeldingen gebruikt voor de jaarwisseling, kon ik niet bevestigen.",
+      "bron_ids": [
+        "almere_meld"
+      ]
+    },
+    {
+      "gemeentecode": "GM0484",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "bevestigd",
+      "toelichting": "Bij overlast die voorbij is of waarvan de herkomst onbekend is, verwijst de gemeente naar haar meldformulier. Voor actuele overlast met bekende herkomst verwijst ze naar de politie.",
+      "bron_ids": [
+        "alphen_meld"
+      ],
+      "kanalen": [
+        "mor_online",
+        "politie_telefoon"
+      ]
+    },
+    {
+      "gemeentecode": "GM0484",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "preventieve_inzet",
+      "status": "bevestigd",
+      "toelichting": "De gemeente registreert meldingen om terugkerende overlastlocaties te herkennen en toekomstige overlast te helpen voorkomen.",
+      "bron_ids": [
+        "alphen_meld"
+      ]
+    },
+    {
+      "gemeentecode": "GM0484",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De burgemeester verleent voor 2026/2027 geen ontheffingen voor het afsteken van aangewezen F2-vuurwerk.",
+      "bron_ids": [
+        "alphen_ont"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM0484",
+      "categorie": "maatregel",
+      "onderwerp": "carbidschieten",
+      "status": "bevestigd",
+      "toelichting": "Carbidschieten is op oudejaarsdag toegestaan onder lokale voorwaarden. Een voorafgaande melding moet uiterlijk 20 december binnen zijn.",
+      "bron_ids": [
+        "alphen_carbid"
+      ]
     }
   ],
   "bronnen": {
+    "aa_hunze_aanvraag": {
+      "titel": "Aa en Hunze – Ontheffing vuurwerk afsteken",
+      "url": "https://www.aaenhunze.nl/Alle_onderwerpen/Vrije_tijd_en_cultuur/Alle_onderwerpen/Ontheffing_vuurwerk_afsteken"
+    },
+    "aa_hunze_carbid": {
+      "titel": "Aa en Hunze – Carbidschieten tijdens oud en nieuw",
+      "url": "https://www.aaenhunze.nl/Nieuws/2026/November/Carbidschieten_tijdens_Oud_en_Nieuw_Wat_u_moet_weten",
+      "publicatiedatum": "2026-11-16"
+    },
+    "aa_hunze_ont": {
+      "titel": "Beleidsregel ontheffingen vuurwerk Aa en Hunze",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-450410.html",
+      "publicatiedatum": "2026-09-28"
+    },
+    "aalsmeer_aanvraag": {
+      "titel": "Aalsmeer – Vuurwerkontheffing aanvragen",
+      "url": "https://www.aalsmeer.nl/vuurwerkontheffing-aanvragen"
+    },
+    "aalsmeer_meld": {
+      "titel": "Aalsmeer – Vuurwerk",
+      "url": "https://www.aalsmeer.nl/vuurwerk",
+      "publicatiedatum": "2026-11-10"
+    },
+    "aalsmeer_ont": {
+      "titel": "Beleidsregel veilige jaarwisseling Aalsmeer 2026-2027",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-469647.html",
+      "publicatiedatum": "2026-10-06"
+    },
+    "aalten_carbid": {
+      "titel": "Aalten – Carbidschieten",
+      "url": "https://www.aalten.nl/carbidschieten"
+    },
+    "aalten_meld": {
+      "titel": "Aalten – Meldingen, klachten en bezwaar maken",
+      "url": "https://www.aalten.nl/meldingen-klachten-en-bezwaar-maken"
+    },
+    "aalten_ont": {
+      "titel": "Beleidsregel ontheffing vuurwerkverbod gemeente Aalten",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-525920.html",
+      "publicatiedatum": "2026-11-11"
+    },
+    "aalten_regio": {
+      "titel": "Aalten – Achterhoekse gemeenten verlenen geen vuurwerkontheffingen",
+      "url": "https://www.aalten.nl/gemeenten-achterhoek-verlenen-komende-jaarwisseling-geen-vuurwerkontheffingen",
+      "publicatiedatum": "2026-09-23"
+    },
+    "achtkarspelen_carbid": {
+      "titel": "Achtkarspelen – Carbidschieten",
+      "url": "https://www.achtkarspelen.nl/carbidschieten"
+    },
+    "achtkarspelen_jaar": {
+      "titel": "Achtkarspelen – Vuurwerk en vuren",
+      "url": "https://www.achtkarspelen.nl/vuurwerk-en-vuren"
+    },
+    "achtkarspelen_meld": {
+      "titel": "Achtkarspelen – Melding doen",
+      "url": "https://www.achtkarspelen.nl/melding-doen"
+    },
+    "alblasserdam_jaar": {
+      "titel": "Alblasserdam – Jaarwisseling en vuurwerkverbod",
+      "url": "https://www.alblasserdam.nl/Inwoners/Alle_onderwerpen/Veiligheid/Jaarwisseling_en_vuurwerkverbod"
+    },
+    "alblasserdam_meld": {
+      "titel": "Alblasserdam – Overlast melden",
+      "url": "https://www.alblasserdam.nl/Inwoners/Alle_onderwerpen/Melden_bij_de_gemeente/Overlast_melden"
+    },
+    "albrandswaard_meld": {
+      "titel": "Albrandswaard – Vuurwerkverbod en vuurwerkoverlast melden",
+      "url": "https://www.albrandswaard.nl/onze-gemeente/veilig-leven-in-albrandswaard/vuurwerkverbod/"
+    },
+    "albrandswaard_ont": {
+      "titel": "Beleidsregel Veilige jaarwisseling Albrandswaard",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-417295.html",
+      "publicatiedatum": "2026-09-08"
+    },
+    "alkmaar_jaar": {
+      "titel": "Alkmaar – Jaarwisseling 2026/2027",
+      "url": "https://www.alkmaar.nl/vuurwerkvrij/"
+    },
+    "alkmaar_ont": {
+      "titel": "Beleidsregel veilige jaarwisseling Alkmaar",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-401137.html",
+      "publicatiedatum": "2026-08-27"
+    },
+    "almelo_meld": {
+      "titel": "Almelo – Overlast buiten melden",
+      "url": "https://www.almelo.nl/melden-aan-de-gemeente/overlast-buiten-melden"
+    },
+    "almelo_ont": {
+      "titel": "Beleidsregel veilige jaarwisseling gemeente Almelo 2026",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-434242.html",
+      "publicatiedatum": "2026-09-16"
+    },
+    "almere_jaar": {
+      "titel": "Almere – Jaarwisseling",
+      "url": "https://www.almere.nl/jaarwisseling"
+    },
+    "almere_meld": {
+      "titel": "Almere – Melding openbare ruimte",
+      "url": "https://www.almere.nl/wonen/beheer-en-onderhoud/melding-openbare-ruimte-mor"
+    },
+    "almere_ont": {
+      "titel": "Almere – Geen vuurwerkontheffingen tijdens jaarwisseling 2026-2027",
+      "url": "https://www.almere.nl/nieuws/nieuwsitem/almere-verleent-geen-vuurwerkontheffingen-tijdens-jaarwisseling-2026-2027",
+      "publicatiedatum": "2026-09-18"
+    },
+    "almere_voorlichting": {
+      "titel": "Almere – In gesprek met je kind over het vuurwerkverbod",
+      "url": "https://www.almere.nl/jaarwisseling/in-gesprek-met-je-kind-over-het-vuurwerkverbod"
+    },
+    "alphen_carbid": {
+      "titel": "Alphen aan den Rijn – Carbidschieten",
+      "url": "https://www.alphenaandenrijn.nl/Vergunningen_en_toestemming/Evenement_organiseren/Carbidschieten"
+    },
+    "alphen_meld": {
+      "titel": "Alphen aan den Rijn – Vuurwerkoverlast melden",
+      "url": "https://www.alphenaandenrijn.nl/Feestdagen_en_jaarwisseling/Gevaarlijk_vuurwerk_melden"
+    },
+    "alphen_ont": {
+      "titel": "Beleidsregel veilige jaarwisseling Alphen aan den Rijn",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-447834.html",
+      "publicatiedatum": "2026-09-24"
+    },
     "amersfoort_jaar": {
       "titel": "Amersfoort – Jaarwisseling",
       "url": "https://www.amersfoort.nl/jaarwisseling"
