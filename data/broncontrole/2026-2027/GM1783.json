@@ -1,0 +1,49 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM1783",
+    "naam": "Westland",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM1783",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "bevestigd",
+      "toelichting": "De bron noemt politietelefoon als meldroute voor vuurwerkoverlast.",
+      "kanalen": [
+        "politie_telefoon"
+      ],
+      "bron_ids": [
+        "broncontrole_gm1783_9056b1bd5f40"
+      ]
+    },
+    {
+      "gemeentecode": "GM1783",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM1783",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "onbekend",
+      "toelichting": "Het beleid voor F2-ontheffingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm1783_9056b1bd5f40": {
+      "titel": "Meldingen",
+      "url": "https://www.gemeentewestland.nl/in-de-gemeente/veiligheid/jaarwisseling/meldingen-jaarwisseling",
+      "publicatiedatum": "2026-11-25",
+      "passages": [
+        "Overlast door vuurwerk: bel de politie via 0900 – 8844 (Verwijst naar een telefoonnummer) of doe een melding via politie.nl/aangifte-of-melding-doen (Verwijst naar een"
+      ]
+    }
+  }
+}
