@@ -1,0 +1,60 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0770",
+    "naam": "Eersel",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0770",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "bevestigd",
+      "toelichting": "De bron noemt politietelefoon als meldroute voor vuurwerkoverlast.",
+      "kanalen": [
+        "politie_telefoon"
+      ],
+      "bron_ids": [
+        "broncontrole_gm0770_9003791dfdfa"
+      ]
+    },
+    {
+      "gemeentecode": "GM0770",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0770",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De beleidsregel vermeldt dat de burgemeester geen vuurwerkontheffingen verleent.",
+      "uitkomst": "geen_ontheffingen",
+      "bron_ids": [
+        "broncontrole_gm0770_a1cfc725d51f"
+      ]
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0770_9003791dfdfa": {
+      "titel": "Vuurwerk afsteken",
+      "url": "https://www.eersel.nl/vuurwerk-afsteken",
+      "publicatiedatum": "2026-10-12",
+      "passages": [
+        "Als je overlast ervaart van het afsteken van vuurwerk of ziet dat door of met vuurwerk vernielingen worden aangericht, kun je dit gedurende"
+      ]
+    },
+    "broncontrole_gm0770_a1cfc725d51f": {
+      "titel": "Beleidsregel nulbeleid vuurwerkontheffingen jaarwisseling 2026/2027 gemeente Eersel",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-505698.html",
+      "publicatiedatum": "2026-10-29",
+      "passages": [
+        "1. De burgemeester maakt voor de jaarwisseling 2026/2027 geen gebruik van de bevoegdheid om ontheffingen te verlenen voor het bezit en het tot"
+      ]
+    }
+  }
+}

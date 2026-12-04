@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0232",
+    "naam": "Epe",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0232",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0232",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0232",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De beleidsregel vermeldt dat de burgemeester geen vuurwerkontheffingen verleent.",
+      "uitkomst": "geen_ontheffingen",
+      "bron_ids": [
+        "broncontrole_gm0232_aa16b1b01901"
+      ]
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0232_aa16b1b01901": {
+      "titel": "Beleidsregel Wet veilige jaarwisseling gemeente Epe 2026",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-421763.html",
+      "publicatiedatum": "2026-09-09",
+      "passages": [
+        "De burgemeester van de gemeente Epe zal voorafgaand aan de jaarwisseling van 2026-2027 geen ontheffing als bedoeld in artikel 9.2.2.1a, vierde lid, van"
+      ]
+    }
+  }
+}

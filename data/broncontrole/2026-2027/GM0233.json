@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0233",
+    "naam": "Ermelo",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0233",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0233",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0233",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De beleidsregel vermeldt dat de burgemeester geen vuurwerkontheffingen verleent.",
+      "uitkomst": "geen_ontheffingen",
+      "bron_ids": [
+        "broncontrole_gm0233_e73a34f3d799"
+      ]
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0233_e73a34f3d799": {
+      "titel": "Beleidsregel veilige jaarwisseling Ermelo 2026-2027",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-433390.html",
+      "publicatiedatum": "2026-09-16",
+      "passages": [
+        "De burgemeester van Ermelo zal voorafgaand aan de jaarwisseling van 2026-2027 geen ontheffing als bedoeld in artikel 9.2.2.1a, vierde lid, van de Wet"
+      ]
+    }
+  }
+}
