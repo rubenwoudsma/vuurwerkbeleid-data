@@ -1,0 +1,49 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0770",
+    "naam": "Eersel",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0770",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "bevestigd",
+      "toelichting": "De bron noemt politietelefoon als meldroute voor vuurwerkoverlast.",
+      "kanalen": [
+        "politie_telefoon"
+      ],
+      "bron_ids": [
+        "broncontrole_gm0770_9003791dfdfa"
+      ]
+    },
+    {
+      "gemeentecode": "GM0770",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0770",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "onbekend",
+      "toelichting": "Het beleid voor F2-ontheffingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0770_9003791dfdfa": {
+      "titel": "Vuurwerk afsteken",
+      "url": "https://www.eersel.nl/vuurwerk-afsteken",
+      "publicatiedatum": "2026-10-12",
+      "passages": [
+        "Als je overlast ervaart van het afsteken van vuurwerk of ziet dat door of met vuurwerk vernielingen worden aangericht, kun je dit gedurende"
+      ]
+    }
+  }
+}
