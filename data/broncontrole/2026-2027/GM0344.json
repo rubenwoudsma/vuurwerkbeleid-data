@@ -1,0 +1,56 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0344",
+    "naam": "Utrecht",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0344",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "bevestigd",
+      "toelichting": "Utrecht verwijst voor vuurwerkoverlast naar het gemeentelijke online formulier of 14 030.",
+      "bron_ids": [
+        "broncontrole_gm0344_234b3147032e"
+      ],
+      "kanalen": [
+        "mor_online",
+        "gemeente_telefoon"
+      ]
+    },
+    {
+      "gemeentecode": "GM0344",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "preventieve_inzet",
+      "status": "bevestigd",
+      "toelichting": "De gemeente brengt overlast in beeld. Handhavers gebruiken meldingen samen met andere signalen en politie-informatie om hun inzet te richten.",
+      "bron_ids": [
+        "broncontrole_gm0344_234b3147032e"
+      ]
+    },
+    {
+      "gemeentecode": "GM0344",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Utrecht heeft besloten geen ontheffingen te verstrekken aan verenigingen of stichtingen.",
+      "bron_ids": [
+        "broncontrole_gm0344_234b3147032e"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0344_234b3147032e": {
+      "titel": "Vuurwerkverbod en jaarwisseling",
+      "url": "https://www.utrecht.nl/wonen-en-leven/veiligheid/vuurwerkverbod-en-jaarwisseling",
+      "passages": [
+        "14 030 bij overlast",
+        "gaan de handhavers de stad in",
+        "geen ontheffingen mogelijk zijn voor verenigingen"
+      ]
+    }
+  }
+}

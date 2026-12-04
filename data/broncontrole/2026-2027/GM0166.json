@@ -1,0 +1,54 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0166",
+    "naam": "Kampen",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0166",
+      "categorie": "maatregel",
+      "onderwerp": "carbidschieten",
+      "status": "besloten",
+      "toelichting": "Het college heeft in het aanwijzingsbesluit carbidschietlocaties voor de jaarwisseling 2026/2027 aangewezen.",
+      "bron_ids": [
+        "broncontrole_gm0166_066aec879490"
+      ]
+    },
+    {
+      "gemeentecode": "GM0166",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0166",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0166",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "onbekend",
+      "toelichting": "Het beleid voor F2-ontheffingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0166_066aec879490": {
+      "titel": "Aanwijzingsbesluit carbidschietlocaties jaarwisseling gemeente Kampen 2026-2027",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-474684.html",
+      "publicatiedatum": "2026-10-13",
+      "passages": [
+        "Artikel 2 Aanwijzing locaties jaarwisseling"
+      ]
+    }
+  }
+}

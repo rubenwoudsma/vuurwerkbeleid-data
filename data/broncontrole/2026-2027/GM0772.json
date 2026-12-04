@@ -1,0 +1,53 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0772",
+    "naam": "Eindhoven",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0772",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "bevestigd",
+      "toelichting": "Vuurwerkoverlast kan via het gemeentelijke meldpunt, tijdens kantooruren ook via 14 040. Buiten kantooruren verwijst de gemeente naar 0900 8844.",
+      "bron_ids": [
+        "broncontrole_gm0772_f03e596f819d"
+      ],
+      "kanalen": [
+        "gemeente_formulier",
+        "gemeente_telefoon",
+        "politie_telefoon"
+      ]
+    },
+    {
+      "gemeentecode": "GM0772",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "preventieve_inzet",
+      "status": "bevestigd",
+      "toelichting": "Eindhoven registreert hoeveel meldingen binnenkomen en waar. Handhaving en toezichthouders gebruiken dat voor hun surveillance.",
+      "bron_ids": [
+        "broncontrole_gm0772_f03e596f819d"
+      ]
+    },
+    {
+      "gemeentecode": "GM0772",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "onbekend",
+      "toelichting": "Het beleid voor F2-ontheffingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0772_f03e596f819d": {
+      "titel": "Jaarwisseling 2026/2027",
+      "url": "https://www.eindhoven.nl/bestuur-en-beleid/jaarwisseling-20262027",
+      "passages": [
+        "Telefonisch via 14 040",
+        "op welke overlastlocaties ze moeten surveilleren"
+      ]
+    }
+  }
+}

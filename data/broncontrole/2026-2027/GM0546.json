@@ -1,0 +1,57 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0546",
+    "naam": "Leiden",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0546",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "bevestigd",
+      "toelichting": "Bij terugkerende overlast vraagt Leiden inwoners te melden bij de gemeente, via Zo Gemeld of online. Bij een actueel incident met een bekende locatie verwijst Leiden naar de politie.",
+      "bron_ids": [
+        "broncontrole_gm0546_35d83c70a315"
+      ],
+      "kanalen": [
+        "zo_gemeld",
+        "gemeente_formulier",
+        "politie_telefoon"
+      ]
+    },
+    {
+      "gemeentecode": "GM0546",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "preventieve_inzet",
+      "status": "bevestigd",
+      "toelichting": "Leiden registreert meldingen. Boa’s letten extra op plekken waar inwoners vaker overlast melden.",
+      "bron_ids": [
+        "broncontrole_gm0546_35d83c70a315"
+      ]
+    },
+    {
+      "gemeentecode": "GM0546",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De burgemeester van Leiden verleent geen F2-ontheffingen aan verenigingen of stichtingen.",
+      "bron_ids": [
+        "broncontrole_gm0546_35d83c70a315"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0546_35d83c70a315": {
+      "titel": "Jaarwisseling",
+      "url": "https://gemeente.leiden.nl/jaarwisseling/",
+      "passages": [
+        "Doe de melding via de Zo Gemeld-App",
+        "alle meldingen worden geregistreerd",
+        "De burgemeester van Leiden heeft besloten om geen ontheffingen"
+      ]
+    }
+  }
+}
