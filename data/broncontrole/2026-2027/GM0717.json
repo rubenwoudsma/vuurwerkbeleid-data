@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0717",
+    "naam": "Veere",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0717",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0717",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Veere behandelt F2-ontheffingen onder voorwaarden. Per jaarwisseling kan maximaal één vuurwerkshow per kern een ontheffing krijgen.",
+      "bron_ids": [
+        "broncontrole_gm0717_9236696b63ef"
+      ],
+      "uitkomst": "onder_voorwaarden"
+    },
+    {
+      "gemeentecode": "GM0717",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0717_9236696b63ef": {
+      "titel": "Beleidsregels voor het verlenen van ontheffingen voor het afsteken van vuurwerk tijdens de jaarwisseling gemeente Veere 2026",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-485098.html",
+      "publicatiedatum": "2026-10-16",
+      "passages": [
+        "4. De burgemeester verleent per jaarwisseling voor maximaal één vuurwerkshow per kern een ontheffing."
+      ]
+    }
+  }
+}

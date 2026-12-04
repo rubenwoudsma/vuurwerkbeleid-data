@@ -1,0 +1,50 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0664",
+    "naam": "Goes",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0664",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0664",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "onbekend",
+      "toelichting": "Het beleid voor F2-ontheffingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0664",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "bevestigd",
+      "toelichting": "Vuurwerkoverlast kan via Fixi of telefonisch bij Handhaving Leefbaarheid worden gemeld. Bij actuele overlast en zicht op de veroorzakers noemt de gemeente de politie.",
+      "bron_ids": [
+        "broncontrole_gm0664_44f197b5a898"
+      ],
+      "kanalen": [
+        "fixi",
+        "gemeente_telefoon",
+        "politie_telefoon"
+      ]
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0664_44f197b5a898": {
+      "titel": "Vuurwerkverbod voor veilige jaarwisseling",
+      "url": "https://www.goes.nl/vuurwerkverbod-voor-veilige-jaarwisseling",
+      "passages": [
+        "deze manier kan de gemeente reageren op een melding. Daarnaast kan vuurwerkoverlast gemeld worden via onze meldingsapplicatie Fixi."
+      ]
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0569",
+    "naam": "Nieuwkoop",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0569",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0569",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Nieuwkoop behandelt F2-ontheffingen onder voorwaarden. Per kalenderjaar kan maximaal één vuurwerkshow per dorpskern een ontheffing krijgen.",
+      "bron_ids": [
+        "broncontrole_gm0569_d29f907a988f"
+      ],
+      "uitkomst": "onder_voorwaarden"
+    },
+    {
+      "gemeentecode": "GM0569",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0569_d29f907a988f": {
+      "titel": "Beleidsregels voor het verlenen van ontheffingen voor het afsteken van vuurwerk tijdens de jaarwisseling",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-374348.html",
+      "publicatiedatum": "2026-08-06",
+      "passages": [
+        "4. De burgemeester verleent per kalenderjaar voor maximaal één Vuurwerkshow per dorpskern een ontheffing."
+      ]
+    }
+  }
+}

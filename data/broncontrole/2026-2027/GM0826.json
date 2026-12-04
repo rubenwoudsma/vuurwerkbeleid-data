@@ -29,9 +29,15 @@
       "gemeentecode": "GM0826",
       "categorie": "meldroute",
       "onderwerp": "vuurwerkoverlast",
-      "status": "onbekend",
-      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
-      "bron_ids": []
+      "status": "bevestigd",
+      "toelichting": "Oosterhout vraagt inwoners vuurwerkoverlast via het Meldpunt Openbare Ruimte te melden. Dat kan via BuitenBeter of via het online formulier.",
+      "bron_ids": [
+        "broncontrole_gm0826_e042511b2737"
+      ],
+      "kanalen": [
+        "buitenbeter",
+        "gemeente_formulier"
+      ]
     }
   ],
   "bronnen": {
@@ -41,6 +47,13 @@
       "publicatiedatum": "2026-11-30",
       "passages": [
         "De burgemeester van Oosterhout verleent voor de jaarwisseling 2026–2027 geen ontheffingen als bedoeld in artikel 9.2.2.1a, vierde lid, van de Wet milieubeheer."
+      ]
+    },
+    "broncontrole_gm0826_e042511b2737": {
+      "titel": "Overlast (illegaal) vuurwerk",
+      "url": "https://www.oosterhout.nl/melding-klacht-en-bezwaar/melden-bij-de-gemeente/melden-overlast/overlast-illegaal-vuurwerk",
+      "passages": [
+        "Meldpunt Openbare Ruimte, 24 uur per dag gratis en snel digitaal melden via de BuitenBeter app, op uw smartphone of online via onderstaande"
       ]
     }
   }

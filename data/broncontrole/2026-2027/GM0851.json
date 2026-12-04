@@ -1,0 +1,51 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0851",
+    "naam": "Steenbergen",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0851",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "bevestigd",
+      "toelichting": "De meldingen helpen de gemeente vaststellen waar vuurwerkoverlast plaatsvindt en de aanpak rond de jaarwisseling daarop afstemmen.",
+      "bron_ids": [
+        "broncontrole_gm0851_5254de268be1"
+      ]
+    },
+    {
+      "gemeentecode": "GM0851",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "onbekend",
+      "toelichting": "Het beleid voor F2-ontheffingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0851",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "bevestigd",
+      "toelichting": "Steenbergen vraagt inwoners vuurwerkoverlast tussen 16 november en 31 december via WhatsApp of sms bij het Meldpunt Jaarwisseling te melden.",
+      "bron_ids": [
+        "broncontrole_gm0851_5254de268be1"
+      ],
+      "kanalen": [
+        "gemeente_whatsapp"
+      ]
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0851_5254de268be1": {
+      "titel": "gemeente Steenbergen | Vuurwerkverbod",
+      "url": "https://www.gemeente-steenbergen.nl/veiligheid/uitgelicht/vuurwerkverbod",
+      "passages": [
+        "melden via WhatsApp of sms",
+        "onze aanpak voor jaarwisseling aanscherpen"
+      ]
+    }
+  }
+}

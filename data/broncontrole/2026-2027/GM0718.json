@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0718",
+    "naam": "Vlissingen",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0718",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0718",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Vlissingen verleent voor de jaarwisseling 2026/2027 geen F2-ontheffingen. De beleidsregel bevat een algemene hardheidsclausule.",
+      "bron_ids": [
+        "broncontrole_gm0718_c7ff5c5798f1"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM0718",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0718_c7ff5c5798f1": {
+      "titel": "Beleidsregels ontheffing vuurwerkverbod Wet Veilige Jaarwisseling Vlissingen 2026",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-522439.html",
+      "publicatiedatum": "2026-11-09",
+      "passages": [
+        "De burgemeester van Vlissingen verleent voorafgaand aan de jaarwisseling van 2026–2027 geen ontheffingen als bedoeld in artikel 9.2.2.1a, vierde lid, van de Wet"
+      ]
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM1978",
+    "naam": "Molenlanden",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM1978",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM1978",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Molenlanden behandelt F2-ontheffingen onder voorwaarden. Per kalenderjaar kan maximaal één vuurwerkshow per kern een ontheffing krijgen.",
+      "bron_ids": [
+        "broncontrole_gm1978_a0528dae65fd"
+      ],
+      "uitkomst": "onder_voorwaarden"
+    },
+    {
+      "gemeentecode": "GM1978",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm1978_a0528dae65fd": {
+      "titel": "Beleidsregels voor het verlenen van ontheffingen voor het afsteken van vuurwerk tijdens de jaarwisseling gemeente Molenlanden 2026",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-425181.html",
+      "publicatiedatum": "2026-09-10",
+      "passages": [
+        "4. De burgemeester verleent per kalenderjaar voor maximaal één Vuurwerkshow per kern een ontheffing."
+      ]
+    }
+  }
+}

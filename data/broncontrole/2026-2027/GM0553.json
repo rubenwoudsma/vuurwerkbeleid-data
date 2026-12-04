@@ -1,0 +1,48 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0553",
+    "naam": "Lisse",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0553",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0553",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "onbekend",
+      "toelichting": "Het beleid voor F2-ontheffingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0553",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "bevestigd",
+      "toelichting": "De gemeente verwijst voor meldingen van vuurwerkgebruik en overlast zonder spoed naar de politie via 0900-8844.",
+      "bron_ids": [
+        "broncontrole_gm0553_6e356b3e6db7"
+      ],
+      "kanalen": [
+        "politie_telefoon"
+      ]
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0553_6e356b3e6db7": {
+      "titel": "Jaarwisseling",
+      "url": "https://lisse.nl/diensten-en-informatie/zorg-ondersteuning/veiligheid/jaarwisseling/",
+      "passages": [
+        "gevaarlijke situatie belt u altijd 112. Voor niet spoedseisende situaties kunt u contact opnemen met de politie via 0900 – 8844."
+      ]
+    }
+  }
+}

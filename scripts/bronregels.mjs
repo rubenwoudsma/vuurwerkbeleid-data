@@ -1,4 +1,4 @@
-export const fireworks = /vuurwerk(?:\s*overlast|.{0,30}\boverlast)|overlast.{0,35}vuurwerk/i;
+export const fireworks = /vuurwerk\)?(?:\s*overlast|.{0,30}\boverlast)|overlast.{0,35}vuurwerk/i;
 export const channelRules = new Map([
   ['buitenbeter', ['BuitenBeter', /buiten\s*beter/i]],
   ['fixi', ['Fixi', /\bfixi\b/i]],
@@ -15,23 +15,25 @@ export const policyTexts = {
   conditional: 'De beleidsregel laat F2-ontheffingen toe als aan de lokale voorwaarden is voldaan.',
 };
 
-const instruction = /\b(?:meld(?:en|t)?|doe (?:een|uw|je) melding|geef.{0,36}door)\b/i;
+const instruction = /\b(?:meld(?:en|t)?|doe (?:een|uw|je) melding|geef.{0,36}door|doorgeven|neem.{0,25}contact op|contact opnemen|bel)\b/i;
 const denied = /\b(?:niet bedoeld|geen melding|niet melden|niet bij .{0,28}meld)\b/i;
 const trade = /(?:opslag|handel|verkoop|inleveren) van (?:illegaal |verboden )?vuurwerk|vuurwerk.{0,24}\b(?:opslaan|verhandelen|inleveren)\b/i;
 
 export function routeEvidence(lines, channel) {
   const [, pattern] = channelRules.get(channel);
   return lines.find(line => {
-    if (!fireworks.test(line) || denied.test(line)) return false;
+    if (!fireworks.test(line)) return false;
     const clauses = line.split(/(?<=[.!?;])\s+/);
     return clauses.some((part, index) => {
       if (!pattern.test(part) || (channel === 'politie_telefoon' && !/\bpolitie\b/i.test(part)) ||
           (channel !== 'politie_telefoon' && channel === 'gemeente_formulier' && /\b(?:formul\w* (?:van|bij) de politie|politieformulier)\b/i.test(part))) return false;
-      const start = clauses[index - 1] ?? '';
+      const context = clauses.slice(Math.max(0, index - 2), index).join(' ');
       return !trade.test(part) && !denied.test(part) &&
         ((fireworks.test(part) && instruction.test(part)) ||
-          (fireworks.test(start) && !trade.test(start) && (instruction.test(start) || /\bmeld (?:dit|het)\b/i.test(part)) &&
-            /\b(?:meld|gebruik|bel|via|kan dit|kunt u dit|kun je dit)\b/i.test(part)));
+          (fireworks.test(context) && !trade.test(context) &&
+            !/\b(?:schade|vernieling\w*) (?:ook )?melden\b/i.test(part) &&
+            (instruction.test(part) || (instruction.test(context) && /\bgebruik\b/i.test(part))) &&
+            /\b(?:dit|dan|deze|uw melding|de overlast|de gemeente|via|bij de politie)\b/i.test(part)));
     });
   });
 }
@@ -51,13 +53,15 @@ export function policyEvidence(lines) {
     /\b(?:F2|vuurwerk|ontbranding)\b/i.test(line));
   if (exception) return { uitkomst: 'onder_voorwaarden', toelichting: policyTexts.conditional, passage: exception };
   const ceiling = lines.find(line =>
-    /\b(?:maximaal|ten hoogste)\b.{0,35}\b(?:één|een|twee|drie|vier|[1-9])\b.{0,30}\b(?:vuurwerkactiviteit(?:en)?|ontheffing(?:en)?)\b/i.test(line));
+    /\b(?:maximaal|ten hoogste)\s+(?:één|een|twee|drie|vier|[1-9])\s+(?:vuurwerkactiviteit(?:en)?|ontheffing(?:en)?)\b/i.test(line) ||
+    /\bde burgemeester verleent\b.{0,45}\bmaximaal (?:één|een) vuurwerkshow per (?:dorps)?kern een ontheffing\b/i.test(line));
   const none = lines.find(line =>
-    /\bde burgemeester\b.{0,110}\b(?:verleent|zal)\b.{0,100}\bgeen\b.{0,35}\bontheffing(?:en)?\b/i.test(line) ||
-    /\bde burgemeester\b.{0,100}\bmaakt\b.{0,100}\bgeen gebruik\b.{0,70}\b(?:ontheff\w*|bevoegdheid)\b/i.test(line));
+    !/\bgeen ontheffing(?:en)?\s+(?:indien|als (?!bedoeld\b))/i.test(line) &&
+    (/\bde burgemeester\b.{0,110}\b(?:verleent|zal)\b.{0,100}\bgeen\b.{0,35}\bontheffing(?:en)?\b/i.test(line) ||
+      /\bde burgemeester\b.{0,100}\bmaakt\b.{0,100}\bgeen gebruik\b.{0,70}\b(?:ontheff\w*|bevoegdheid)\b/i.test(line)));
   const qualified = lines.some(line => /\b(?:tenzij|in beginsel|afwijking)\b/i.test(line) &&
     /\b(?:geen (?:F2[- ]?)?ontheff\w*|geen gebruik van de ontheffingsbevoegdheid)\b/i.test(line) &&
-    !/Algemene wet bestuursrecht|artikel 4:84/i.test(line));
+    !/Algemene wet bestuursrecht|artikel 4:84|tenzij deze beleidsregels ingetrokken of gewijzigd|\bgemeenten in de regio\b/i.test(line));
   if (qualified || (none && ceiling)) return null;
   if (ceiling) return { uitkomst: 'onder_voorwaarden', toelichting: policyTexts.maximum, passage: ceiling };
   if (none) return { uitkomst: 'geen_ontheffingen', toelichting: policyTexts.none, passage: none };

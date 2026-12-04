@@ -8,19 +8,6 @@
   "bevindingen": [
     {
       "gemeentecode": "GM0512",
-      "categorie": "meldroute",
-      "onderwerp": "vuurwerkoverlast",
-      "status": "bevestigd",
-      "toelichting": "De bron noemt Fixi als meldroute voor vuurwerkoverlast.",
-      "kanalen": [
-        "fixi"
-      ],
-      "bron_ids": [
-        "broncontrole_gm0512_979f0817c2dd"
-      ]
-    },
-    {
-      "gemeentecode": "GM0512",
       "categorie": "gebruik_meldingen",
       "onderwerp": "vuurwerkoverlast",
       "status": "onbekend",
@@ -31,9 +18,25 @@
       "gemeentecode": "GM0512",
       "categorie": "maatregel",
       "onderwerp": "ontheffingen",
-      "status": "onbekend",
-      "toelichting": "Het beleid voor F2-ontheffingen bleef open.",
-      "bron_ids": []
+      "status": "besloten",
+      "toelichting": "De burgemeester van Gorinchem verleent voor de jaarwisseling 2026/2027 geen F2-ontheffingen.",
+      "bron_ids": [
+        "broncontrole_gm0512_d3ffee8bf9f5"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM0512",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "bevestigd",
+      "toelichting": "De bron noemt Fixi als meldroute voor vuurwerkoverlast.",
+      "kanalen": [
+        "fixi"
+      ],
+      "bron_ids": [
+        "broncontrole_gm0512_979f0817c2dd"
+      ]
     }
   ],
   "bronnen": {
@@ -42,6 +45,14 @@
       "url": "https://www.gorinchem.nl/direct-regelen/wonen-verhuizen-verbouwen/veiligheid/landelijk-vuurwerkverbod/",
       "passages": [
         "Vuurwerkoverlast in Gorinchem melden via Fixi"
+      ]
+    },
+    "broncontrole_gm0512_d3ffee8bf9f5": {
+      "titel": "Beleidsregel Veilige jaarwisseling Gorinchem 2026-2027",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-516093.html",
+      "publicatiedatum": "2026-11-05",
+      "passages": [
+        "De burgemeester van Gorinchem zal voorafgaand aan de jaarwisseling 2026-2027 geen ontheffing als bedoeld artikel 9.2.2.1a, vierde lid, van de Wet milieubeheer verlenen."
       ]
     }
   }
