@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0415",
+    "naam": "Landsmeer",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0415",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0415",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0415",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De beleidsregel vermeldt dat de burgemeester geen vuurwerkontheffingen verleent.",
+      "uitkomst": "geen_ontheffingen",
+      "bron_ids": [
+        "broncontrole_gm0415_a79b4e207dd3"
+      ]
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0415_a79b4e207dd3": {
+      "titel": "Beleidsregel veilige jaarwisseling Landsmeer 2026-2027",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-464465.html",
+      "publicatiedatum": "2026-10-02",
+      "passages": [
+        "De burgemeester van Landsmeer verleent voor de jaarwisseling 2026-2027 geen ontheffingen als bedoeld in artikel 9.2.2.1a, vierde lid, van de Wet milieubeheer. Aanvragen"
+      ]
+    }
+  }
+}
