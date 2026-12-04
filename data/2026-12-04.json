@@ -149,6 +149,56 @@
       "gemeentecode": "GM0888",
       "naam": "Beek",
       "groep": "landelijk"
+    },
+    {
+      "gemeentecode": "GM1954",
+      "naam": "Beekdaelen",
+      "groep": "landelijk"
+    },
+    {
+      "gemeentecode": "GM0889",
+      "naam": "Beesel",
+      "groep": "landelijk"
+    },
+    {
+      "gemeentecode": "GM1945",
+      "naam": "Berg en Dal",
+      "groep": "landelijk"
+    },
+    {
+      "gemeentecode": "GM1724",
+      "naam": "Bergeijk",
+      "groep": "landelijk"
+    },
+    {
+      "gemeentecode": "GM0893",
+      "naam": "Bergen (L)",
+      "groep": "landelijk"
+    },
+    {
+      "gemeentecode": "GM0373",
+      "naam": "Bergen (NH)",
+      "groep": "landelijk"
+    },
+    {
+      "gemeentecode": "GM0748",
+      "naam": "Bergen op Zoom",
+      "groep": "landelijk"
+    },
+    {
+      "gemeentecode": "GM1859",
+      "naam": "Berkelland",
+      "groep": "landelijk"
+    },
+    {
+      "gemeentecode": "GM1721",
+      "naam": "Bernheze",
+      "groep": "landelijk"
+    },
+    {
+      "gemeentecode": "GM0753",
+      "naam": "Best",
+      "groep": "landelijk"
     }
   ],
   "bevindingen": [
@@ -1718,6 +1768,493 @@
       "bron_ids": [
         "beek_vuurwerk"
       ]
+    },
+    {
+      "gemeentecode": "GM1954",
+      "categorie": "meldroute",
+      "onderwerp": "algemene_mor",
+      "status": "bevestigd",
+      "toelichting": "Beekdaelen gebruikt Fixi voor algemene meldingen in de openbare ruimte. De app toont de voortgang van een melding.",
+      "bron_ids": [
+        "beekdaelen_mor"
+      ]
+    },
+    {
+      "gemeentecode": "GM1954",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "De Fixi-pagina bevestigt een algemene meldroute. Een specifieke route voor vuurwerkoverlast kon ik voor 2026/2027 niet vaststellen.",
+      "bron_ids": [
+        "beekdaelen_mor"
+      ]
+    },
+    {
+      "gemeentecode": "GM1954",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van vuurwerkoverlastmeldingen voor toezicht of handhaving is niet bevestigd.",
+      "bron_ids": [
+        "beekdaelen_mor"
+      ]
+    },
+    {
+      "gemeentecode": "GM1954",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "onbekend",
+      "toelichting": "Gericht zoeken in het Gemeenteblad en op de gemeentelijke website leverde geen inhoudelijke bevestiging op van het ontheffingenbeleid voor deze jaarwisseling.",
+      "bron_ids": [
+        "beekdaelen_mor"
+      ]
+    },
+    {
+      "gemeentecode": "GM0889",
+      "categorie": "meldroute",
+      "onderwerp": "algemene_mor",
+      "status": "bevestigd",
+      "toelichting": "De gemeente biedt een algemeen online formulier voor de openbare ruimte en structurele overlast op straat.",
+      "bron_ids": [
+        "beesel_mor"
+      ]
+    },
+    {
+      "gemeentecode": "GM0889",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het bericht uit december 2025 noemt e-mail en Instagram van de boa’s. Een actuele bevestiging van die specifieke route voor 2026/2027 ontbreekt.",
+      "bron_ids": [
+        "beesel_mor",
+        "beesel_meld_2025"
+      ]
+    },
+    {
+      "gemeentecode": "GM0889",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "De geraadpleegde bronnen geven geen actuele bevestiging van de verwerking of inzet op basis van vuurwerksignalen.",
+      "bron_ids": [
+        "beesel_mor",
+        "beesel_meld_2025"
+      ]
+    },
+    {
+      "gemeentecode": "GM0889",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De burgemeester verleent voor 2026/2027 geen ontheffingen voor het afsteken van F2-vuurwerk door verenigingen en stichtingen.",
+      "bron_ids": [
+        "beesel_ont"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM1945",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "bevestigd",
+      "toelichting": "Bij overlast achteraf verwijst Berg en Dal naar het gemeentelijke Meldpunt Buitenruimte. Bij actuele overlast verwijst de gemeente naar de politie.",
+      "bron_ids": [
+        "bergendal_overlast"
+      ],
+      "kanalen": [
+        "mor_online",
+        "politie_telefoon"
+      ]
+    },
+    {
+      "gemeentecode": "GM1945",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "preventieve_inzet",
+      "status": "bevestigd",
+      "toelichting": "De gemeente brengt meldingen in kaart. Handhavers gaan vaker langs op plekken met veel meldingen en kijken met onder meer jongerenwerk naar mogelijke maatregelen.",
+      "bron_ids": [
+        "bergendal_overlast"
+      ]
+    },
+    {
+      "gemeentecode": "GM1945",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkopslag_of_handel",
+      "status": "bevestigd",
+      "toelichting": "Voor informatie over illegale opslag, handel of vervoer verwijst de gemeente naar Meld Misdaad Anoniem.",
+      "bron_ids": [
+        "bergendal_opslag"
+      ]
+    },
+    {
+      "gemeentecode": "GM1945",
+      "categorie": "maatregel",
+      "onderwerp": "carbidschieten",
+      "status": "bevestigd",
+      "toelichting": "Voor carbidschieten op oudejaarsdag is een afzonderlijke gemeentelijke ontheffing nodig.",
+      "bron_ids": [
+        "bergendal_carbid"
+      ]
+    },
+    {
+      "gemeentecode": "GM1945",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "onbekend",
+      "toelichting": "Een lokaal besluit over ontheffingen voor F2-vuurwerk in 2026/2027 kon ik niet bevestigen. De ontheffing voor carbidschieten betreft een andere activiteit.",
+      "bron_ids": [
+        "bergendal_carbid",
+        "bergendal_overlast"
+      ]
+    },
+    {
+      "gemeentecode": "GM1724",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "bevestigd",
+      "toelichting": "Bergeijk noemt de gemeentelijke Meld- en Herstelroute voor vuurwerkoverlast of vuurwerkvandalisme en verwijst ook naar de politie.",
+      "bron_ids": [
+        "bergeijk_meld"
+      ],
+      "kanalen": [
+        "mor_online",
+        "politie_telefoon",
+        "politie_online"
+      ]
+    },
+    {
+      "gemeentecode": "GM1724",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "De informatie over de meldroute en de regionale samenwerking geeft geen uitsluitsel over hoe Bergeijk vuurwerkoverlastmeldingen verwerkt.",
+      "bron_ids": [
+        "bergeijk_meld",
+        "bergeijk_regio"
+      ]
+    },
+    {
+      "gemeentecode": "GM1724",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Bergeijk verleent deze jaarwisseling geen F2-ontheffingen. De gemeente meldt dezelfde afspraak voor zeven Kempengemeenten, waaronder Best.",
+      "bron_ids": [
+        "bergeijk_ont",
+        "bergeijk_regio"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM1724",
+      "categorie": "maatregel",
+      "onderwerp": "regionale_afstemming",
+      "status": "bevestigd",
+      "toelichting": "Bergeijk meldt regionale afspraken met gemeenten, politie en Openbaar Ministerie over toezicht, handhaving en inzet van hulpdiensten.",
+      "bron_ids": [
+        "bergeijk_regio"
+      ]
+    },
+    {
+      "gemeentecode": "GM0893",
+      "categorie": "meldroute",
+      "onderwerp": "algemene_mor",
+      "status": "bevestigd",
+      "toelichting": "De gemeente gebruikt BuitenBeter voor algemene meldingen openbare ruimte en voor meldingen over handhaving.",
+      "bron_ids": [
+        "bergen_l_mor"
+      ]
+    },
+    {
+      "gemeentecode": "GM0893",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "De specifieke vuurwerkpagina noemt 2025/2026. De algemene route via BuitenBeter is bevestigd, maar een actuele specifieke verwijzing voor 2026/2027 ontbreekt.",
+      "bron_ids": [
+        "bergen_l_vuurwerk_2025",
+        "bergen_l_mor"
+      ]
+    },
+    {
+      "gemeentecode": "GM0893",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "algemene_afhandeling",
+      "status": "bevestigd",
+      "toelichting": "Boa’s nemen algemene handhavingssignalen mee in hun preventieve toezichtroutes. De verklaring geldt voor algemene meldingen.",
+      "bron_ids": [
+        "bergen_l_mor"
+      ]
+    },
+    {
+      "gemeentecode": "GM0893",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een actuele bevestiging dat die verwerking voor deze jaarwisseling ook specifiek voor vuurwerksignalen geldt, ontbreekt.",
+      "bron_ids": [
+        "bergen_l_vuurwerk_2025",
+        "bergen_l_mor"
+      ]
+    },
+    {
+      "gemeentecode": "GM0893",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Bergen (L) verleent voor 2026/2027 geen F2-ontheffingen, na afstemming met Mook en Middelaar, Gennep, Venray, politie en Openbaar Ministerie.",
+      "bron_ids": [
+        "bergen_l_ont"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM0373",
+      "categorie": "meldroute",
+      "onderwerp": "algemene_mor",
+      "status": "bevestigd",
+      "toelichting": "Bergen (NH) gebruikt Fixi voor algemene meldingen openbare ruimte en toont de voortgang in de app.",
+      "bron_ids": [
+        "bergen_nh_mor"
+      ]
+    },
+    {
+      "gemeentecode": "GM0373",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Voor deze jaarwisseling kon ik geen bevestigde specifieke vuurwerkmeldroute vinden in de geraadpleegde pagina’s.",
+      "bron_ids": [
+        "bergen_nh_jaar",
+        "bergen_nh_mor"
+      ]
+    },
+    {
+      "gemeentecode": "GM0373",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "De geraadpleegde bronnen beschrijven geen specifieke verwerking van vuurwerkoverlastmeldingen.",
+      "bron_ids": [
+        "bergen_nh_mor",
+        "bergen_nh_jaar"
+      ]
+    },
+    {
+      "gemeentecode": "GM0373",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "bevestigd",
+      "toelichting": "Bergen (NH) verleent geen F2-ontheffingen. Bergen, Castricum en Heiloo hebben hierover dezelfde lijn bekendgemaakt.",
+      "bron_ids": [
+        "bergen_nh_jaar",
+        "bergen_nh_regio"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM0373",
+      "categorie": "maatregel",
+      "onderwerp": "cameratoezicht",
+      "status": "besloten",
+      "toelichting": "De burgemeester heeft tijdelijk cameratoezicht rond de jaarwisseling in Egmond aan Zee formeel aangewezen.",
+      "bron_ids": [
+        "bergen_nh_camera"
+      ]
+    },
+    {
+      "gemeentecode": "GM0748",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "bevestigd",
+      "toelichting": "Het tijdelijke Meldpunt Jaarwisseling neemt van 17 oktober 2026 tot en met 2 januari 2027 via WhatsApp meldingen over overlast rond de jaarwisseling aan. Buiten de openingstijden verwijst de gemeente naar de politie.",
+      "bron_ids": [
+        "bergen_zoom_jaar",
+        "bergen_zoom_meldpunt"
+      ],
+      "kanalen": [
+        "gemeente_whatsapp",
+        "politie_telefoon"
+      ]
+    },
+    {
+      "gemeentecode": "GM0748",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "preventieve_inzet",
+      "status": "bevestigd",
+      "toelichting": "Meldingen komen rechtstreeks bij gemeentelijke handhaving binnen. Handhaving beoordeelt of inzet op locatie nodig en mogelijk is en kan nadere informatie opvragen.",
+      "bron_ids": [
+        "bergen_zoom_meldpunt"
+      ]
+    },
+    {
+      "gemeentecode": "GM0748",
+      "categorie": "maatregel",
+      "onderwerp": "schoolcontroles",
+      "status": "uitgevoerd",
+      "toelichting": "Op 24 september zijn in het kader van de jaarwisselingsaanpak vuurwerkcontroles uitgevoerd op drie middelbare scholen.",
+      "bron_ids": [
+        "bergen_zoom_controle"
+      ]
+    },
+    {
+      "gemeentecode": "GM0748",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "onbekend",
+      "toelichting": "De gemeentelijke vuurwerkpagina beschrijft de landelijke mogelijkheid voor een ontheffing. De lokale keuze voor Bergen op Zoom kon ik niet bevestigen.",
+      "bron_ids": [
+        "bergen_zoom_jaar"
+      ]
+    },
+    {
+      "gemeentecode": "GM1859",
+      "categorie": "meldroute",
+      "onderwerp": "algemene_mor",
+      "status": "bevestigd",
+      "toelichting": "Berkelland biedt een algemene melding woonomgeving.",
+      "bron_ids": [
+        "berkelland_mor"
+      ]
+    },
+    {
+      "gemeentecode": "GM1859",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkopslag_of_handel",
+      "status": "bevestigd",
+      "toelichting": "Voor vermoedens van illegale opslag of handel verwijst de gemeente naar de politie of Meld Misdaad Anoniem.",
+      "bron_ids": [
+        "berkelland_opslag"
+      ]
+    },
+    {
+      "gemeentecode": "GM1859",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "De gemeente noemt een route voor opslag en handel. Een specifieke route voor overlast bij het afsteken van vuurwerk is niet bevestigd.",
+      "bron_ids": [
+        "berkelland_opslag",
+        "berkelland_mor"
+      ]
+    },
+    {
+      "gemeentecode": "GM1859",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "De geraadpleegde bronnen geven geen uitsluitsel over het gebruik van meldingen over het afsteken van vuurwerk.",
+      "bron_ids": [
+        "berkelland_opslag",
+        "berkelland_mor"
+      ]
+    },
+    {
+      "gemeentecode": "GM1859",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Berkelland verleent deze jaarwisseling geen F2-ontheffingen. Dit is onderdeel van de gezamenlijke lijn van acht Achterhoekse gemeenten.",
+      "bron_ids": [
+        "berkelland_ont",
+        "berkelland_regio"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM1859",
+      "categorie": "maatregel",
+      "onderwerp": "voorlichting",
+      "status": "bevestigd",
+      "toelichting": "De gemeente brengt een campagne van Meld Misdaad Anoniem over illegale vuurwerkopslag en -handel onder de aandacht.",
+      "bron_ids": [
+        "berkelland_opslag"
+      ]
+    },
+    {
+      "gemeentecode": "GM1721",
+      "categorie": "meldroute",
+      "onderwerp": "algemene_mor",
+      "status": "bevestigd",
+      "toelichting": "Bernheze heeft een algemeen webformulier en gebruikt Zo Gemeld voor meldingen openbare ruimte.",
+      "bron_ids": [
+        "bernheze_mor"
+      ]
+    },
+    {
+      "gemeentecode": "GM1721",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "De bronnen bevestigen geen speciale vuurwerkmeldroute voor deze jaarwisseling.",
+      "bron_ids": [
+        "bernheze_mor",
+        "bernheze_jaar"
+      ]
+    },
+    {
+      "gemeentecode": "GM1721",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Uit de geraadpleegde bronnen volgt geen specifieke verwerking van vuurwerkoverlastmeldingen.",
+      "bron_ids": [
+        "bernheze_mor",
+        "bernheze_jaar"
+      ]
+    },
+    {
+      "gemeentecode": "GM1721",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "bevestigd",
+      "toelichting": "Volgens gemeentelijke berichtgeving heeft de burgemeester besloten om voor 2026/2027 geen F2-ontheffingen te verlenen. Bernheze verwijst naar de regionale lijn binnen de veiligheidsregio.",
+      "bron_ids": [
+        "bernheze_jaar"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM0753",
+      "categorie": "meldroute",
+      "onderwerp": "algemene_mor",
+      "status": "bevestigd",
+      "toelichting": "Best gebruikt Fixi voor algemene meldingen openbare ruimte, waaronder geluidsoverlast.",
+      "bron_ids": [
+        "best_meld"
+      ]
+    },
+    {
+      "gemeentecode": "GM0753",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "De algemene Fixi-pagina noemt geluidsoverlast. Een bevestigde route voor vuurwerkoverlast specifiek kon ik niet vinden.",
+      "bron_ids": [
+        "best_meld"
+      ]
+    },
+    {
+      "gemeentecode": "GM0753",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een specifieke verwerking van vuurwerkoverlastmeldingen is niet bevestigd.",
+      "bron_ids": [
+        "best_meld"
+      ]
+    },
+    {
+      "gemeentecode": "GM0753",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Best verleent voor 2026/2027 geen F2-ontheffingen. Best is ook genoemd in de gezamenlijk gepubliceerde lijn van de Kempengemeenten.",
+      "bron_ids": [
+        "best_ont",
+        "bergeijk_regio"
+      ],
+      "uitkomst": "geen_ontheffingen"
     }
   ],
   "bronnen": {
@@ -1961,6 +2498,133 @@
     "beek_vuurwerk": {
       "titel": "Beek – Vuurwerk kopen en afsteken",
       "url": "https://www.gemeentebeek.nl/vuurwerk-kopen-en-afsteken"
+    },
+    "beekdaelen_mor": {
+      "titel": "Beekdaelen – Melding openbare ruimte",
+      "url": "https://www.beekdaelen.nl/melding-openbare-ruimte"
+    },
+    "beesel_meld_2025": {
+      "titel": "Beesel – Het einde van het jaar is in zicht, meld vuurwerkoverlast",
+      "url": "https://www.beesel.nl/nieuws/2025/12/24/het-einde-van-het-jaar-is-in-zicht-meld-vuurwerkoverlast",
+      "publicatiedatum": "2025-12-24"
+    },
+    "beesel_mor": {
+      "titel": "Beesel – Melding openbare ruimte en overlast",
+      "url": "https://www.beesel.nl/inwoners/meldingen/melding-openbare-ruimte-en-overlast"
+    },
+    "beesel_ont": {
+      "titel": "Beleidsregel veilige jaarwisseling Beesel",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-413127.html",
+      "publicatiedatum": "2026-09-03"
+    },
+    "bergeijk_meld": {
+      "titel": "Bergeijk – Vuurwerk afsteken",
+      "url": "https://www.bergeijk.nl/vuurwerk-afsteken"
+    },
+    "bergeijk_ont": {
+      "titel": "Beleidsregel nulbeleid vuurwerkontheffingen 2026/2027 Bergeijk",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-536126.html",
+      "publicatiedatum": "2026-11-17"
+    },
+    "bergeijk_regio": {
+      "titel": "Bergeijk – Geen uitzonderingen op vuurwerkverbod tijdens jaarwisseling 2026-2027",
+      "url": "https://www.bergeijk.nl/geen-uitzonderingen-op-vuurwerkverbod-tijdens-jaarwisseling-2026-2027",
+      "publicatiedatum": "2026-10-28"
+    },
+    "bergen_l_mor": {
+      "titel": "Bergen (L) – Melding openbare ruimte",
+      "url": "https://www.bergen.nl/buitenbeter"
+    },
+    "bergen_l_ont": {
+      "titel": "Beleidsregel Wet veilige jaarwisseling 2026-2027 Mook en Middelaar, Gennep, Bergen en Venray",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-498858.html",
+      "publicatiedatum": "2026-10-27"
+    },
+    "bergen_l_vuurwerk_2025": {
+      "titel": "Bergen (L) – Vuurwerk en carbidschieten jaarwisseling 2025–2026",
+      "url": "https://www.bergen.nl/vuurwerk"
+    },
+    "bergen_nh_camera": {
+      "titel": "Besluit cameratoezicht jaarwisseling 2026/2027 Bergen (NH)",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-524473.html",
+      "publicatiedatum": "2026-11-12"
+    },
+    "bergen_nh_jaar": {
+      "titel": "Bergen (NH) – Vuurwerkverbod jaarwisseling",
+      "url": "https://www.bergen-nh.nl/over-de-gemeente/vuurwerkverbod-jaarwisseling"
+    },
+    "bergen_nh_mor": {
+      "titel": "Bergen (NH) – Melding openbare ruimte",
+      "url": "https://www.bergen-nh.nl/aanvragen-en-regelen/melding-openbare-ruimte"
+    },
+    "bergen_nh_regio": {
+      "titel": "Bergen (NH) – Geen vuurwerkontheffingen in Bergen, Castricum en Heiloo",
+      "url": "https://www.bergen-nh.nl/nieuws/geen-vuurwerkontheffingen-in-bergen-castricum-en-heiloo",
+      "publicatiedatum": "2026-10-07"
+    },
+    "bergen_zoom_controle": {
+      "titel": "Bergen op Zoom – Vuurwerkcontroles uitgevoerd op middelbare scholen",
+      "url": "https://www.bergenopzoom.nl/vuurwerkcontroles-uitgevoerd-op-middelbare-scholen",
+      "publicatiedatum": "2026-09-29"
+    },
+    "bergen_zoom_jaar": {
+      "titel": "Bergen op Zoom – Vuurwerk",
+      "url": "https://www.bergenopzoom.nl/vuurwerk"
+    },
+    "bergen_zoom_meldpunt": {
+      "titel": "Bergen op Zoom – Meldpunt jaarwisseling helpt bij snelle aanpak van overlast",
+      "url": "https://www.bergenopzoom.nl/meldpunt-jaarwisseling-helpt-bij-snelle-aanpak-van-overlast",
+      "publicatiedatum": "2026-10-16"
+    },
+    "bergendal_carbid": {
+      "titel": "Berg en Dal – Carbidschieten",
+      "url": "https://www.bergendal.nl/carbidschieten"
+    },
+    "bergendal_opslag": {
+      "titel": "Berg en Dal – Meldingen helpen bij aanpak illegaal vuurwerk",
+      "url": "https://www.bergendal.nl/meldingen-helpen-bij-aanpak-illegaal-vuurwerk",
+      "publicatiedatum": "2026-11-18"
+    },
+    "bergendal_overlast": {
+      "titel": "Berg en Dal – Overlast van vuurwerk",
+      "url": "https://www.bergendal.nl/overlast-van-vuurwerk"
+    },
+    "berkelland_mor": {
+      "titel": "Berkelland – Overlast, klachten en bezwaar",
+      "url": "https://www.gemeenteberkelland.nl/direct-regelen/overlast-klachten-en-bezwaar/"
+    },
+    "berkelland_ont": {
+      "titel": "Berkelland – Beleidsregel ontheffing vuurwerkverbod Wet veilige jaarwisseling",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-503453.html",
+      "publicatiedatum": "2026-10-29"
+    },
+    "berkelland_opslag": {
+      "titel": "Berkelland – Samen alert op illegaal vuurwerk",
+      "url": "https://www.gemeenteberkelland.nl/actueel/samen-alert-op-illegaal-vuurwerk/",
+      "publicatiedatum": "2026-11-11"
+    },
+    "berkelland_regio": {
+      "titel": "Berkelland – Achterhoekse gemeenten verlenen geen vuurwerkontheffingen",
+      "url": "https://www.gemeenteberkelland.nl/actueel/gemeenten-achterhoek-verlenen-komende-jaarwisseling-geen-vuurwerkontheffingen/",
+      "publicatiedatum": "2026-09-23"
+    },
+    "bernheze_jaar": {
+      "titel": "Bernheze – Vuurwerk tijdens de jaarwisseling 2026-2027",
+      "url": "https://www.bernheze.org/nieuws/2026/11/21/vuurwerk-tijdens-de-jaarwisseling-2026-2027",
+      "publicatiedatum": "2026-11-21"
+    },
+    "bernheze_mor": {
+      "titel": "Bernheze – Melding openbare ruimte",
+      "url": "https://www.bernheze.org/contact/meldingen-en-klachten/melding-woon-of-leefomgeving/"
+    },
+    "best_meld": {
+      "titel": "Best – Meldingen en klachten",
+      "url": "https://www.gemeentebest.nl/meldingen-en-klachten"
+    },
+    "best_ont": {
+      "titel": "Beleidsregel nulbeleid vuurwerkontheffingen 2026/2027 gemeente Best",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-535770.html",
+      "publicatiedatum": "2026-11-18"
     },
     "blaricum_meld": {
       "titel": "Blaricum – Melding openbare ruimte",

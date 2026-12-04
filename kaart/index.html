@@ -130,7 +130,7 @@
       if (theme.value === 'meldroute') {
         const channels = rows.filter(row => row.onderwerp === 'vuurwerkoverlast' && row.status === 'bevestigd')
           .flatMap(row => row.kanalen ?? []);
-        if (channels.some(channel => ['mor_online', 'gemeente_formulier', 'buitenbeter', 'zo_gemeld', 'fixi'].includes(channel))) return 'digital';
+        if (channels.some(channel => ['mor_online', 'gemeente_formulier', 'buitenbeter', 'zo_gemeld', 'fixi', 'gemeente_whatsapp'].includes(channel))) return 'digital';
         if (channels.includes('gemeente_telefoon')) return 'phone';
         if (channels.some(channel => ['politie_online', 'politie_telefoon'].includes(channel))) return 'police';
       }

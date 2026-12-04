@@ -6,7 +6,7 @@ Deze onderzoeksrepo legt vast hoe gemeenten vuurwerkoverlast laten melden, wat z
 
 ## Eerste inventarisatie
 
-[Open de dataset](data/2026-12-04.json) voor de jaarwisseling 2026/2027, met peildatum **4 december 2026**. De eerste controle omvatte de zeven gemeenten van Gooi en Vechtstreek en Amersfoort. Daarna zijn twee batches van tien gemeenten uit de landelijke controlelijst toegevoegd. Wijdemeren telt op deze peildatum als zelfstandige gemeente en gaat op 1 januari 2027 op in Hilversum. [Regio Gooi en Vechtstreek](https://www.regiogv.nl/over-ons/organisatie/) · [Gemeente Hilversum](https://hilversum.nl/verkiezingen/gemeenteraadsverkiezing-2026)
+[Open de dataset](data/2026-12-04.json) voor de jaarwisseling 2026/2027, met peildatum **4 december 2026**. De eerste controle omvatte de zeven gemeenten van Gooi en Vechtstreek en Amersfoort. Daarna zijn gecontroleerde batches uit de landelijke controlelijst toegevoegd. Wijdemeren telt op deze peildatum als zelfstandige gemeente en gaat op 1 januari 2027 op in Hilversum. [Regio Gooi en Vechtstreek](https://www.regiogv.nl/over-ons/organisatie/) · [Gemeente Hilversum](https://hilversum.nl/verkiezingen/gemeenteraadsverkiezing-2026)
 
 Hier staat wat in de geraadpleegde openbare informatie kon worden vastgesteld. De bronnen geven per gemeente een verschillend beeld van wat openbaar is. Bij algemene meldroutes en algemene afhandeling staat expliciet aangegeven waarop de bevinding betrekking heeft. Vuurwerkschade en vuurwerkoverlast hebben elk een eigen onderwerp. De politie beschrijft de landelijke route voor actuele overlast en spoed. [Politie](https://www.politie.nl/informatie/hoe-kan-ik-vuurwerk-melden.html)
 
@@ -15,6 +15,7 @@ Hier staat wat in de geraadpleegde openbare informatie kon worden vastgesteld. D
 - `gemeenten` bevat de gemeentecode, naam en rol in deze peiling. De codes zijn afkomstig uit [TOOI, Register gemeenten compleet, versie 5](https://identifier.overheid.nl/tooi/set/rwc_gemeenten_compleet/5) en staan als `GM` plus vier cijfers in de dataset.
 - `bevindingen` bevat per gemeente een regel per observatie, met categorie (`meldroute`, `gebruik_meldingen` of `maatregel`), onderwerp, status, toelichting en verwijzingen naar bronnen.
 - Waar van toepassing gebruiken bevindingen `kanalen` voor bevestigde meldroutes en `uitkomst` voor het ontheffingenbesluit. Die velden sturen de kaartlagen.
+- De kaart rekent gemeentelijke webformulieren, meldapps en WhatsApp tot digitale gemeentelijke meldroutes. In de toelichting per gemeente staat het specifieke kanaal.
 - De kaart toont bij ontheffingen het beleid van de gemeente. `onder_voorwaarden` betekent dat de gemeente aanvragen beoordeelt. Een verleende ontheffing vraagt een aparte bron.
 - `bronnen` bevat de bronverwijzingen met titel, URL en waar vastgesteld de publicatiedatum. Bij beperkt raadpleegbare bronnen staat welke informatie beschikbaar was. `contextbron_ids` verwijst naar de bronnen voor de afbakening, codes, herindeling en landelijke meldroute.
 - `bevestigd` staat voor een expliciete vermelding in een geraadpleegde bron. De maatregelstatussen `in_onderzoek`, `aangekondigd` en `besloten` geven aan hoever een maatregel volgens de bron was gevorderd. Voeg `uitgevoerd` toe zodra uitvoering uit een bron blijkt.
