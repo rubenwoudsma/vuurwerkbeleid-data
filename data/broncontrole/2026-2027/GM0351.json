@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0351",
+    "naam": "Woudenberg",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0351",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0351",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0351",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De beleidsregel vermeldt dat de burgemeester geen vuurwerkontheffingen verleent.",
+      "uitkomst": "geen_ontheffingen",
+      "bron_ids": [
+        "broncontrole_gm0351_b1f5fb487e82"
+      ]
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0351_b1f5fb487e82": {
+      "titel": "Beleidsregel geen gebruik ontheffingsbevoegdheid vuurwerkverbod Wet veilige jaarwisseling gemeente Woudenberg",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-484030.html",
+      "publicatiedatum": "2026-10-20",
+      "passages": [
+        "1. De burgemeester maakt geen gebruik van de bevoegdheid om ontheffing te verlenen voor het tot ontbranding brengen van aangewezen vuurwerk tijdens de"
+      ]
+    }
+  }
+}
