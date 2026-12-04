@@ -1,0 +1,54 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM1705",
+    "naam": "Lingewaard",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM1705",
+      "categorie": "maatregel",
+      "onderwerp": "carbidschieten",
+      "status": "besloten",
+      "toelichting": "Lingewaard heeft ontheffingen gepubliceerd voor carbidschieten op oudejaarsdag 2026.",
+      "bron_ids": [
+        "broncontrole_gm1705_eadb6d7783c9"
+      ]
+    },
+    {
+      "gemeentecode": "GM1705",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM1705",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM1705",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "onbekend",
+      "toelichting": "Het beleid voor F2-ontheffingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm1705_eadb6d7783c9": {
+      "titel": "Ontheffing voor het carbidschieten op 31 december 2026 aan Heuvelsestraat 11 te Bemmel",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-535997.html",
+      "publicatiedatum": "2026-11-18",
+      "passages": [
+        "Verleende ontheffingen carbidschieten 31 december 2026"
+      ]
+    }
+  }
+}

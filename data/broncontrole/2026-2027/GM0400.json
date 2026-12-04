@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0400",
+    "naam": "Den Helder",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0400",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Den Helder neemt voor 2026/2027 geen aanvragen aan voor ontheffingen om als groep of organisatie vuurwerk af te steken.",
+      "bron_ids": [
+        "broncontrole_gm0400_c843038f4849"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM0400",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0400",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0400_c843038f4849": {
+      "titel": "Vuurwerkverbod vanaf de jaarwisseling 2026/2027",
+      "url": "https://www.denhelder.nl/Onderwerpen/Wonen_en_omgeving/Vuurwerkverbod_vanaf_de_jaarwisseling_2026_2027?utm_source=Rx.Front&utm_medium=redirect&utm_campaign=vuurwerk",
+      "publicatiedatum": "2026-10-28",
+      "passages": [
+        "Tijdens de jaarwisseling 2026/2027 is het nog niet mogelijk om als groep of organisatie"
+      ]
+    }
+  }
+}

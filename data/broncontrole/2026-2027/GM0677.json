@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0677",
+    "naam": "Hulst",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0677",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De burgemeester van Hulst heeft besloten voor de komende jaarwisseling geen ontheffingen voor het afsteken van vuurwerk te verlenen.",
+      "bron_ids": [
+        "broncontrole_gm0677_89dd8595f7a8"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM0677",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0677",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0677_89dd8595f7a8": {
+      "titel": "Geen ontheffingen voor vuurwerk tijdens komende jaarwisseling",
+      "url": "https://www.gemeentehulst.nl/de_Gemeente/Nieuws/Archief:gkBPBGbGSZKo_-t0L1UG0Q/Zeeuwse_burgemeesters_verlenen_geen_ontheffingen_voor_vuurwerk",
+      "publicatiedatum": "2026-07-14",
+      "passages": [
+        "om voor de komende jaarwisseling geen ontheffingen te verlenen"
+      ]
+    }
+  }
+}

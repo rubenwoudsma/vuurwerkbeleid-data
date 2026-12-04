@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0928",
+    "naam": "Kerkrade",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0928",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Kerkrade verleent geen ontheffingen voor het afsteken van vuurwerk.",
+      "bron_ids": [
+        "broncontrole_gm0928_ad9e2bccc828"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM0928",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0928",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0928_ad9e2bccc828": {
+      "titel": "Vuurwerkverbod en jaarwisseling",
+      "url": "https://www.kerkrade.nl/vuurwerkverbod-en-jaarwisseling",
+      "publicatiedatum": "2026-10-09",
+      "passages": [
+        "De gemeente Kerkrade verleent geen ontheffingen"
+      ]
+    }
+  }
+}

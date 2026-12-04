@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0935",
+    "naam": "Maastricht",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0935",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Maastricht stelt voor vuurwerkontheffingen een nulbeleid vast.",
+      "bron_ids": [
+        "broncontrole_gm0935_18c0ac06f847"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM0935",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0935",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0935_18c0ac06f847": {
+      "titel": "Beleidsregel voor ontheffingverlening vuurwerkverbod gemeente Maastricht",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-536006.html",
+      "publicatiedatum": "2026-11-19",
+      "passages": [
+        "Vast te stellen een nulbeleid voor de ontheffingverlening"
+      ]
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0638",
+    "naam": "Zoeterwoude",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0638",
+      "categorie": "maatregel",
+      "onderwerp": "publieksviering",
+      "status": "aangekondigd",
+      "toelichting": "Zoeterwoude kondigt een professionele vuurwerkshow aan als afsluiting van het jubileumjaar.",
+      "bron_ids": [
+        "broncontrole_gm0638_6cae62dae960"
+      ]
+    },
+    {
+      "gemeentecode": "GM0638",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0638",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0638",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "onbekend",
+      "toelichting": "Het beleid voor F2-ontheffingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0638_6cae62dae960": {
+      "titel": "Vier samen een veilige en feestelijke jaarwisseling - Gemeente Zoeterwoude",
+      "url": "https://www.zoeterwoude.nl/inwoners/actueel/nieuwsoverzicht/artikel/jaarwisseling",
+      "publicatiedatum": "2026-12-02",
+      "passages": [
+        "Professionele vuurwerkshow om 00.00 uur"
+      ]
+    }
+  }
+}

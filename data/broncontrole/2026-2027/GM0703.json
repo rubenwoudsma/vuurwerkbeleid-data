@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0703",
+    "naam": "Reimerswaal",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0703",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De burgemeester van Reimerswaal verleent voor de komende jaarwisseling geen ontheffingen voor het afsteken van vuurwerk.",
+      "bron_ids": [
+        "broncontrole_gm0703_c9cff231b1cb"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM0703",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0703",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0703_c9cff231b1cb": {
+      "titel": "Zeeuwse burgemeesters verlenen geen ontheffingen voor vuurwerk",
+      "url": "https://www.reimerswaal.nl/zeeuwse-burgemeesters-verlenen-geen-ontheffingen-voor-vuurwerk",
+      "publicatiedatum": "2026-07-14",
+      "passages": [
+        "Onze burgemeester heeft besloten, evenals het overgrote deel van de Zeeuwse burgemeesters"
+      ]
+    }
+  }
+}

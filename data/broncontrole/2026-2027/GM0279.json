@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0279",
+    "naam": "Scherpenzeel",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0279",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Scherpenzeel verleent voor de jaarwisseling 2026/2027 geen F2-ontheffingen aan verenigingen of stichtingen.",
+      "bron_ids": [
+        "broncontrole_gm0279_ce8062532546"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM0279",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0279",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0279_ce8062532546": {
+      "titel": "Jaarwisseling",
+      "url": "https://www.scherpenzeel.nl/jaarwisseling",
+      "publicatiedatum": "2026-12-02",
+      "passages": [
+        "Gemeente Scherpenzeel verleent voor de jaarwisseling van 2026/2027 geen ontheffingen"
+      ]
+    }
+  }
+}

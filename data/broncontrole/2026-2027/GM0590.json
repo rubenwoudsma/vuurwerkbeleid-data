@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0590",
+    "naam": "Papendrecht",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0590",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Papendrecht verleent voor de komende jaarwisseling geen ontheffingen voor vuurwerkshows door verenigingen of stichtingen.",
+      "bron_ids": [
+        "broncontrole_gm0590_5cbdf150b0f4"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM0590",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0590",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0590_5cbdf150b0f4": {
+      "titel": "Geen ontheffingen voor vuurwerkshows door verenigingen en stichtingen in Papendrecht",
+      "url": "https://www.papendrecht.nl/Nieuws/Nieuwsberichten/Geen_ontheffingen_voor_vuurwerkshows_door_verenigingen_en_stichtingen_in_Papendrecht",
+      "publicatiedatum": "2026-10-15",
+      "passages": [
+        "Geen ontheffingen voor vuurwerkshows door verenigingen en stichtingen in Papendrecht"
+      ]
+    }
+  }
+}

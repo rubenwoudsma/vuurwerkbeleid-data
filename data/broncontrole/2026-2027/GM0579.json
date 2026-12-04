@@ -1,0 +1,54 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0579",
+    "naam": "Oegstgeest",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0579",
+      "categorie": "maatregel",
+      "onderwerp": "inleveractie",
+      "status": "aangekondigd",
+      "toelichting": "Oegstgeest verwees inwoners naar de inleveractie voor vuurwerk.",
+      "bron_ids": [
+        "broncontrole_gm0579_1a1db695d4ef"
+      ]
+    },
+    {
+      "gemeentecode": "GM0579",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0579",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0579",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "onbekend",
+      "toelichting": "Het beleid voor F2-ontheffingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0579_1a1db695d4ef": {
+      "titel": "Vuurwerk over? Lever het veilig en straffeloos in",
+      "url": "https://www.oegstgeest.nl/inwoners/actueel/nieuwsoverzicht/artikel/vuurwerk-over-lever-het-veilig-en-straffeloos-in",
+      "publicatiedatum": "2026-09-15",
+      "passages": [
+        "Op woensdag 30 september kunt u dit veilig, anoniem en straffeloos inleveren"
+      ]
+    }
+  }
+}

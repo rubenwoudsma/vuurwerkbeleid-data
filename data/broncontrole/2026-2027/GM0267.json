@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0267",
+    "naam": "Nijkerk",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0267",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Nijkerk verleent voor de jaarwisseling 2026/2027 geen ontheffingen voor het afsteken van vuurwerk.",
+      "bron_ids": [
+        "broncontrole_gm0267_16de4a8d3149"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM0267",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0267",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0267_16de4a8d3149": {
+      "titel": "Uitwerking van de wet veilige jaarwisseling, carbidschieten blijft mogelijk",
+      "url": "https://www.nijkerk.eu/uitwerking-van-de-wet-veilige-jaarwisseling-carbidschieten-blijft-mogelijk",
+      "publicatiedatum": "2026-09-15",
+      "passages": [
+        "Geen ontheffingen voor 2026 - 2027"
+      ]
+    }
+  }
+}

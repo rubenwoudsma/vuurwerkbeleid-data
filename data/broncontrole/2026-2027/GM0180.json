@@ -1,0 +1,54 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0180",
+    "naam": "Staphorst",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0180",
+      "categorie": "maatregel",
+      "onderwerp": "carbidschieten",
+      "status": "bevestigd",
+      "toelichting": "Staphorst staat carbidschieten op 31 december toe tussen 10.00 en 17.00 uur onder gemeentelijke voorwaarden.",
+      "bron_ids": [
+        "broncontrole_gm0180_a5c7c0e6e3e2"
+      ]
+    },
+    {
+      "gemeentecode": "GM0180",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0180",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0180",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "onbekend",
+      "toelichting": "Het beleid voor F2-ontheffingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0180_a5c7c0e6e3e2": {
+      "titel": "Jaarwisseling",
+      "url": "https://www.staphorst.nl/jaarwisseling",
+      "publicatiedatum": "2026-11-23",
+      "passages": [
+        "Dat mag op 31 december tussen 10.00 en 17.00 uur"
+      ]
+    }
+  }
+}

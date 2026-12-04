@@ -1,0 +1,46 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM1911",
+    "naam": "Hollands Kroon",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM1911",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Hollands Kroon verleent geen ontheffingen aan verenigingen of stichtingen voor vuurwerkshows tijdens de jaarwisseling.",
+      "bron_ids": [
+        "broncontrole_gm1911_69f9e73a217e"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM1911",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM1911",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm1911_69f9e73a217e": {
+      "titel": "Geen vuurwerk meer tijdens jaarwisseling",
+      "url": "https://www.hollandskroon.nl/direct-regelen/overlast-klacht-en-melding/veiligheid/geen-vuurwerk-meer-tijdens-jaarwisseling/",
+      "passages": [
+        "In onze gemeente behoort dat niet tot de mogelijkheden"
+      ]
+    }
+  }
+}

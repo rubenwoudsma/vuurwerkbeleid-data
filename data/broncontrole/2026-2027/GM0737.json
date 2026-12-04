@@ -1,0 +1,54 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0737",
+    "naam": "Tytsjerksteradiel",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0737",
+      "categorie": "maatregel",
+      "onderwerp": "subsidie_jaarwisseling",
+      "status": "besloten",
+      "toelichting": "De gemeenteraad van Tytsjerksteradiel heeft besloten verenigingen en stichtingen te ondersteunen bij veiligheidsmaatregelen voor vuurwerkactiviteiten.",
+      "bron_ids": [
+        "broncontrole_gm0737_f52724fc0776"
+      ]
+    },
+    {
+      "gemeentecode": "GM0737",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0737",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0737",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "onbekend",
+      "toelichting": "Het beleid voor F2-ontheffingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0737_f52724fc0776": {
+      "titel": "Vuurwerk en jaarwisseling",
+      "url": "https://www.t-diel.nl/vuurwerk-en-jaarwisseling",
+      "publicatiedatum": "2026-10-06",
+      "passages": [
+        "De gemeenteraad heeft op 3 september 2026 besloten"
+      ]
+    }
+  }
+}

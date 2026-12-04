@@ -1,0 +1,49 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM1883",
+    "naam": "Sittard-Geleen",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM1883",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Sittard-Geleen verleent geen ontheffingen, in afstemming met Beek en Stein.",
+      "bron_ids": [
+        "broncontrole_gm1883_9e5f0a331575"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM1883",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "preventieve_inzet",
+      "status": "bevestigd",
+      "toelichting": "Sittard-Geleen gebruikt meldingen om overlastlocaties te vinden. Handhavers en politie kunnen die meenemen in hun controles.",
+      "bron_ids": [
+        "broncontrole_gm1883_9e5f0a331575"
+      ]
+    },
+    {
+      "gemeentecode": "GM1883",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm1883_9e5f0a331575": {
+      "titel": "Vuurwerk: regels en overlast melden",
+      "url": "https://sittard-geleen.nl/onderwerpen/regelen/melding-of-klacht/melden-vuurwerkoverlast/",
+      "passages": [
+        "Daarom geven Sittard-Geleen, Beek en Stein geen ontheffingen",
+        "Handhavers en politie kunnen hier rekening mee houden bij hun controles."
+      ]
+    }
+  }
+}

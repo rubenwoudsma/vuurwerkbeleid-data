@@ -1,0 +1,46 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0971",
+    "naam": "Stein",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0971",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Stein verleent geen ontheffingen, volgens de gezamenlijke lijn met Sittard-Geleen en Beek.",
+      "bron_ids": [
+        "broncontrole_gm0971_9e5f0a331575"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM0971",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0971",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0971_9e5f0a331575": {
+      "titel": "Vuurwerk: regels en overlast melden",
+      "url": "https://sittard-geleen.nl/onderwerpen/regelen/melding-of-klacht/melden-vuurwerkoverlast/",
+      "passages": [
+        "Daarom geven Sittard-Geleen, Beek en Stein geen ontheffingen"
+      ]
+    }
+  }
+}

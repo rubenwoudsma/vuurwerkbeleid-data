@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0301",
+    "naam": "Zutphen",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0301",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Verenigingen en stichtingen kunnen in Zutphen geen ontheffing krijgen voor het afsteken van vuurwerk tijdens de jaarwisseling.",
+      "bron_ids": [
+        "broncontrole_gm0301_dee480edc7ef"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM0301",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0301",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0301_dee480edc7ef": {
+      "titel": "Vuurwerk",
+      "url": "https://zutphen.nl/veiligheid/vuurwerk",
+      "publicatiedatum": "2026-10-19",
+      "passages": [
+        "Verenigingen en stichtingen kunnen geen ontheffing krijgen"
+      ]
+    }
+  }
+}

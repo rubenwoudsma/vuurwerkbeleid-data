@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0072",
+    "naam": "Harlingen",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0072",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Harlingen heeft aangekondigd dat de gemeente tijdens de jaarwisseling geen vuurwerkontheffingen verleent.",
+      "bron_ids": [
+        "broncontrole_gm0072_94a0bc4d3386"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM0072",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0072",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0072_94a0bc4d3386": {
+      "titel": "Geen vuurwerkontheffingen in gemeente Harlingen",
+      "url": "https://www.harlingen.nl/geen-vuurwerkontheffingen-in-gemeente-harlingen",
+      "publicatiedatum": "2026-09-30",
+      "passages": [
+        "In de gemeente Harlingen wordt geen gebruikgemaakt van deze mogelijkheid"
+      ]
+    }
+  }
+}

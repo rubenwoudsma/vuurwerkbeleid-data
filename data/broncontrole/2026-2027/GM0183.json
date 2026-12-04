@@ -1,0 +1,46 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0183",
+    "naam": "Tubbergen",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0183",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Verenigingen en stichtingen kunnen in Tubbergen geen ontheffing krijgen voor een vuurwerkshow tijdens de jaarwisseling.",
+      "bron_ids": [
+        "broncontrole_gm0183_894d93061f2a"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM0183",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0183",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0183_894d93061f2a": {
+      "titel": "Carbidschieten en vuurwerk",
+      "url": "https://www.tubbergen.nl/carbidschieten-en-vuurwerk",
+      "passages": [
+        "In Tubbergen behoort dat niet tot de mogelijkheden"
+      ]
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0273",
+    "naam": "Putten",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0273",
+      "categorie": "maatregel",
+      "onderwerp": "carbidschieten",
+      "status": "bevestigd",
+      "toelichting": "Putten biedt voor carbidschieten op 31 december 2026 een gemeentelijke meldroute. Carbidschieten mag alleen buiten de bebouwde kom.",
+      "bron_ids": [
+        "broncontrole_gm0273_22552ef98ea1"
+      ]
+    },
+    {
+      "gemeentecode": "GM0273",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0273",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0273",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "onbekend",
+      "toelichting": "Het beleid voor F2-ontheffingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0273_22552ef98ea1": {
+      "titel": "Carbidschieten op 31 december 2026",
+      "url": "https://www.putten.nl/Seizoensgebonden/Feestdagen_en_jaarwisseling/Carbidschieten_op_31_december_2026",
+      "passages": [
+        "Carbidschieten mag alleen buiten de bebouwde kom"
+      ]
+    }
+  }
+}

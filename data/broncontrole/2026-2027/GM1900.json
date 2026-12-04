@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM1900",
+    "naam": "Súdwest-Fryslân",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM1900",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Súdwest-Fryslân bood een aanvraagroute voor georganiseerd vuurwerk onder voorwaarden. Aanvragen moesten uiterlijk 1 november 2026 binnen zijn.",
+      "bron_ids": [
+        "broncontrole_gm1900_966847d7a58a"
+      ],
+      "uitkomst": "onder_voorwaarden"
+    },
+    {
+      "gemeentecode": "GM1900",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM1900",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm1900_966847d7a58a": {
+      "titel": "Vuurwerk afsteken",
+      "url": "https://sudwestfryslan.nl/onderwerp/vuurwerk-afsteken/",
+      "publicatiedatum": "2026-10-02",
+      "passages": [
+        "een ontheffing aanvragen kan tot uiterlijk 1 november 2026"
+      ]
+    }
+  }
+}

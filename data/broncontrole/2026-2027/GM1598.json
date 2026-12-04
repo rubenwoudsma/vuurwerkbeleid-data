@@ -1,0 +1,50 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM1598",
+    "naam": "Koggenland",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM1598",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "bevestigd",
+      "toelichting": "Koggenland verwijst bij oudere overlast of een onduidelijke afsteeklocatie naar het gemeentelijk meldsysteem. Bij actuele overlast en zicht op de veroorzakers noemt de gemeente het politieformulier.",
+      "bron_ids": [
+        "broncontrole_gm1598_0a6cad4d7dcc"
+      ],
+      "kanalen": [
+        "gemeente_formulier",
+        "politie_online"
+      ]
+    },
+    {
+      "gemeentecode": "GM1598",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM1598",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "onbekend",
+      "toelichting": "Het beleid voor F2-ontheffingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm1598_0a6cad4d7dcc": {
+      "titel": "Vuurwerk afsteken",
+      "url": "https://www.koggenland.nl/vuurwerk-afsteken",
+      "publicatiedatum": "2026-09-01",
+      "passages": [
+        "Meld de overlast dan niet bij de politie maar bij ons"
+      ]
+    }
+  }
+}

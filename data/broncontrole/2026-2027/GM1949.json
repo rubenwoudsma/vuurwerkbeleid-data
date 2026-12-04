@@ -1,0 +1,46 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM1949",
+    "naam": "Waadhoeke",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM1949",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Waadhoeke verleent voor de jaarwisseling 2026/2027 geen ontheffingen voor georganiseerd vuurwerk.",
+      "bron_ids": [
+        "broncontrole_gm1949_baa4f0ad8866"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM1949",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM1949",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm1949_baa4f0ad8866": {
+      "titel": "Geen ontheffingen vuurwerk tijdens jaarwisseling",
+      "url": "https://www.waadhoeke.nl/nieuwsbericht/geen-ontheffingen-voor-vuurwerk-tijdens-jaarwisseling",
+      "passages": [
+        "om voor de komende jaarwisseling in Waadhoeke geen ontheffingen te verlenen"
+      ]
+    }
+  }
+}

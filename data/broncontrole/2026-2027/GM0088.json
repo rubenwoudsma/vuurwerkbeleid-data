@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0088",
+    "naam": "Schiermonnikoog",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0088",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De burgemeester van Schiermonnikoog gebruikt de ontheffingsmogelijkheid voor georganiseerd vuurwerk deze jaarwisseling niet.",
+      "bron_ids": [
+        "broncontrole_gm0088_1654415ab542"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM0088",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0088",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0088_1654415ab542": {
+      "titel": "Vuurwerk op Schiermonnikoog",
+      "url": "https://www.schiermonnikoog.nl/vuurwerk-op-schiermonnikoog",
+      "publicatiedatum": "2026-10-26",
+      "passages": [
+        "de burgemeester besloten geen gebruik te maken van deze bevoegdheid"
+      ]
+    }
+  }
+}

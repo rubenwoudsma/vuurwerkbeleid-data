@@ -1,0 +1,63 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0687",
+    "naam": "Middelburg",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0687",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De gemeente Middelburg verleent geen ontheffingen voor georganiseerde vuurwerkactiviteiten tijdens de jaarwisseling.",
+      "bron_ids": [
+        "broncontrole_gm0687_00da5cd408f4"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM0687",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "bevestigd",
+      "toelichting": "Middelburg neemt vuurwerkmeldingen tijdens kantooruren telefonisch aan. Het meldpunt loopt van 1 december 2026 tot en met 1 januari 2027.",
+      "bron_ids": [
+        "broncontrole_gm0687_4a951bd17561"
+      ],
+      "kanalen": [
+        "gemeente_telefoon"
+      ]
+    },
+    {
+      "gemeentecode": "GM0687",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "bevestigd",
+      "toelichting": "Handhaving geeft vuurwerkmeldingen in de genoemde periode voorrang en koppelt de bevindingen waar mogelijk terug.",
+      "bron_ids": [
+        "broncontrole_gm0687_4a951bd17561"
+      ]
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0687_00da5cd408f4": {
+      "titel": "Vuurwerk tijdens jaarwisseling",
+      "url": "https://www.middelburg.nl/vuurwerk-tijdens-jaarwisseling",
+      "publicatiedatum": "2026-12-03",
+      "passages": [
+        "Binnen de gemeente worden daarom geen ontheffingen verleend"
+      ]
+    },
+    "broncontrole_gm0687_4a951bd17561": {
+      "titel": "Meldpunt vuurwerkoverlast",
+      "url": "https://www.middelburg.nl/meldpunt-vuurwerkoverlast",
+      "publicatiedatum": "2026-02-02",
+      "passages": [
+        "U kunt tijdens kantooruren telefonisch meldingen van vuurwerkoverlast",
+        "Handhaving behandelt meldingen van vuurwerkoverlast in deze periode met prioriteit"
+      ]
+    }
+  }
+}

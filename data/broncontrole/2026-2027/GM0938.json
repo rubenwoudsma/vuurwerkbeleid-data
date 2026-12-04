@@ -1,0 +1,46 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0938",
+    "naam": "Meerssen",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0938",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Meerssen heeft met de andere Zuid-Limburgse gemeenten besloten geen ontheffingen te geven.",
+      "bron_ids": [
+        "broncontrole_gm0938_f2ac57a1af28"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM0938",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0938",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0938_f2ac57a1af28": {
+      "titel": "Vuurwerk afsteken",
+      "url": "https://www.meerssen.nl/vuurwerk-afsteken",
+      "passages": [
+        "De gemeente Meerssen heeft samen met alle gemeenten in Zuid-Limburg besloten"
+      ]
+    }
+  }
+}
