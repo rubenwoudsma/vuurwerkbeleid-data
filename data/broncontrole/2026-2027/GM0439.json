@@ -8,19 +8,6 @@
   "bevindingen": [
     {
       "gemeentecode": "GM0439",
-      "categorie": "meldroute",
-      "onderwerp": "vuurwerkoverlast",
-      "status": "bevestigd",
-      "toelichting": "De bron noemt Zo Gemeld als meldroute voor vuurwerkoverlast.",
-      "kanalen": [
-        "zo_gemeld"
-      ],
-      "bron_ids": [
-        "broncontrole_gm0439_e5635b4fd2b2"
-      ]
-    },
-    {
-      "gemeentecode": "GM0439",
       "categorie": "gebruik_meldingen",
       "onderwerp": "vuurwerkoverlast",
       "status": "onbekend",
@@ -37,16 +24,17 @@
       "bron_ids": [
         "broncontrole_gm0439_1f1bb9e2d349"
       ]
+    },
+    {
+      "gemeentecode": "GM0439",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
     }
   ],
   "bronnen": {
-    "broncontrole_gm0439_e5635b4fd2b2": {
-      "titel": "Veiligheid voorop bij integrale controle op vuurwerk en explosieven",
-      "url": "https://purmerend.nl/nieuws/veiligheid-voorop-bij-integrale-controle-op-vuurwerk-en-explosieven",
-      "passages": [
-        "Last van vuurwerk of andere overlast? Geef dit direct door via de app Zo Gemeld. Deze melding komt rechtstreeks bij de handhavers terecht."
-      ]
-    },
     "broncontrole_gm0439_1f1bb9e2d349": {
       "titel": "Beleidsregel veilige jaarwisseling Purmerend 2026-2027",
       "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-492138.html",
