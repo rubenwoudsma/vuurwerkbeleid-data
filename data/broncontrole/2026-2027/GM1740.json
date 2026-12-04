@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM1740",
+    "naam": "Neder-Betuwe",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM1740",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM1740",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM1740",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De beleidsregel vermeldt dat de burgemeester geen vuurwerkontheffingen verleent.",
+      "uitkomst": "geen_ontheffingen",
+      "bron_ids": [
+        "broncontrole_gm1740_6466f1fc8d95"
+      ]
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm1740_6466f1fc8d95": {
+      "titel": "Beleidsregel veilige jaarwisseling Neder-Betuwe",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-494670.html",
+      "publicatiedatum": "2026-10-26",
+      "passages": [
+        "1. De burgemeester verleent geen ontheffing als bedoeld in artikel 9.2.2.1a, vierde lid, van de Wet milieubeheer voor het tot ontbranding brengen van"
+      ]
+    }
+  }
+}
