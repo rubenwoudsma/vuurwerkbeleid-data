@@ -4,6 +4,8 @@ Deze onderzoeksrepo legt vast hoe gemeenten vuurwerkoverlast laten melden, wat z
 
 [Bekijk de kaart](https://rubenwoudsma.github.io/vuurwerkbeleid-data/) · [Lees de onderzoeksmethode](METHODE.md)
 
+De [onderzoeksstand](https://rubenwoudsma.github.io/vuurwerkbeleid-data/stand.html) toont welke gemeenten nog geen gepubliceerde bevinding hebben en welke onderwerpen per gemeente openstaan. Bij elke publicatie werkt GitHub dit overzicht bij.
+
 ## Eerste inventarisatie
 
 De [actuele dataset](https://rubenwoudsma.github.io/vuurwerkbeleid-data/dataset.json) bevat de jaarwisseling 2026/2027, met de goedgekeurde aanvullingen op de [eerste peiling van 4 december 2026](data/2026-12-04.json). De eerste controle omvatte de zeven gemeenten van Gooi en Vechtstreek en Amersfoort. Daarna zijn gecontroleerde batches uit de landelijke controlelijst toegevoegd. Wijdemeren telt op deze peildatum als zelfstandige gemeente en gaat op 1 januari 2027 op in Hilversum. [Regio Gooi en Vechtstreek](https://www.regiogv.nl/over-ons/organisatie/) · [Gemeente Hilversum](https://hilversum.nl/verkiezingen/gemeenteraadsverkiezing-2026)

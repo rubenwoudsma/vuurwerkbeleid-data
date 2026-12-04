@@ -8,8 +8,12 @@ on:
       - 'kaart/**'
       - 'scripts/lees-peiling.mjs'
       - 'scripts/maak-kaart.mjs'
+      - 'scripts/maak-onderzoeksstand.mjs'
       - '.github/workflows/kaart-publiceren.yml'
   workflow_dispatch:
+  schedule:
+    - cron: '37 13 7 12 *'
+      timezone: Europe/Amsterdam
 
 permissions:
   contents: read
@@ -23,24 +27,38 @@ jobs:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    outputs:
+      bouw: ${{ steps.publicatiedag.outputs.bouw }}
     steps:
+      - name: Geplande peiling voor 7 december 2026
+        id: publicatiedag
+        run: |
+          if [[ "$GITHUB_EVENT_NAME" != schedule || "$(TZ=Europe/Amsterdam date +%F)" == 2026-12-07 ]]; then
+            echo 'bouw=true' >> "$GITHUB_OUTPUT"
+          fi
       - uses: actions/checkout@v6
+        if: steps.publicatiedag.outputs.bouw == 'true'
         with:
           persist-credentials: false
       - uses: actions/setup-node@v6
+        if: steps.publicatiedag.outputs.bouw == 'true'
         with:
           node-version: '24'
       - name: Kaart bouwen uit de samengevoegde dataset
+        if: steps.publicatiedag.outputs.bouw == 'true'
         run: |
           node --use-system-ca scripts/maak-kaart.mjs
           mkdir site
           cp harvest/kaart-*.html site/index.html
           node --input-type=module -e "import { readSnapshot } from './scripts/lees-peiling.mjs'; console.log(JSON.stringify(await readSnapshot(), null, 2))" > site/dataset.json
+          node scripts/maak-onderzoeksstand.mjs site
       - uses: actions/upload-pages-artifact@v4
+        if: steps.publicatiedag.outputs.bouw == 'true'
         with:
           path: site
   publiceer:
     needs: bouw
+    if: needs.bouw.outputs.bouw == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
