@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM1700",
+    "naam": "Twenterand",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM1700",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM1700",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM1700",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De beleidsregel vermeldt dat de burgemeester geen vuurwerkontheffingen verleent.",
+      "uitkomst": "geen_ontheffingen",
+      "bron_ids": [
+        "broncontrole_gm1700_f7702bdd7ba0"
+      ]
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm1700_f7702bdd7ba0": {
+      "titel": "Beleidsregel veilige jaarwisseling gemeente Twenterand 2026",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-476204.html",
+      "publicatiedatum": "2026-10-13",
+      "passages": [
+        "De burgemeester zal geen ontheffing, als bedoeld in artikel 9.2.2.1a, vierde lid, van de Wet milieubeheer verlenen. Nu geen gebruik wordt gemaakt van"
+      ]
+    }
+  }
+}
