@@ -1,0 +1,45 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0523",
+    "naam": "Hardinxveld-Giessendam",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0523",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0523",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "bevestigd",
+      "toelichting": "De gemeente beschrijft dat meldingen helpen om toezicht of handhaving te richten.",
+      "bron_ids": [
+        "broncontrole_gm0523_62bd5ad9eff3"
+      ]
+    },
+    {
+      "gemeentecode": "GM0523",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "onbekend",
+      "toelichting": "Het beleid voor F2-ontheffingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0523_62bd5ad9eff3": {
+      "titel": "Jaarwisseling en vuurwerk",
+      "url": "https://www.hardinxveld-giessendam.nl/Wonen_en_omgeving/Handig/Vuurwerk",
+      "passages": [
+        "Meldingen via Fixi helpen de gemeente om overlastlocaties in beeld te krijgen. Boa's gebruiken meldingen om locaties met overlast in beeld te krijgen"
+      ]
+    }
+  }
+}
