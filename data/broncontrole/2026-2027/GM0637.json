@@ -1,0 +1,65 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0637",
+    "naam": "Zoetermeer",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0637",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Het besluit bepaalt dat Zoetermeer voor 2026/2027 geen ontheffingen verleent voor vervoer en afsteken van vuurwerk.",
+      "bron_ids": [
+        "broncontrole_gm0637_29d3e41871e2"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM0637",
+      "categorie": "maatregel",
+      "onderwerp": "inleveractie",
+      "status": "uitgevoerd",
+      "toelichting": "Zoetermeer meldt dat bij de landelijke inleverdag in de gemeente 191,5 kilo vuurwerk en noodsignalen is ingeleverd.",
+      "bron_ids": [
+        "broncontrole_gm0637_a672069c26d0"
+      ]
+    },
+    {
+      "gemeentecode": "GM0637",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0637",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0637_29d3e41871e2": {
+      "titel": "Besluit tot het niet verlenen van een ontheffing voor het vervoeren en afsteken van vuurwerk tijdens de jaarwisseling 2026-2027",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-477757.html",
+      "publicatiedatum": "2026-10-15",
+      "passages": [
+        "Voor de jaarwisseling 2026-2027 geen ontheffingen"
+      ]
+    },
+    "broncontrole_gm0637_a672069c26d0": {
+      "titel": "Zoetermeerders leveren 191,5 kilo vuurwerk in",
+      "url": "https://www.zoetermeer.nl/zoetermeerders-leveren-1915-kilo-vuurwerk-in",
+      "publicatiedatum": "2026-10-08",
+      "passages": [
+        "inwoners totaal 191,5 kilo vuurwerk ingeleverd"
+      ]
+    }
+  }
+}

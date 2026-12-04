@@ -1,0 +1,58 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0310",
+    "naam": "De Bilt",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0310",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De Bilt verleent geen F2-ontheffingen aan verenigingen en stichtingen voor de jaarwisseling 2026/2027.",
+      "bron_ids": [
+        "broncontrole_gm0310_b3eaa97feedc"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM0310",
+      "categorie": "maatregel",
+      "onderwerp": "subsidie_jaarwisseling",
+      "status": "aangekondigd",
+      "toelichting": "Inwoners kunnen een bijdrage aanvragen voor buurtactiviteiten op oudejaarsdag.",
+      "bron_ids": [
+        "broncontrole_gm0310_b3eaa97feedc"
+      ]
+    },
+    {
+      "gemeentecode": "GM0310",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0310",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0310_b3eaa97feedc": {
+      "titel": "Geen vuurwerk tijdens jaarwisseling, wel ruimte voor buurtactiviteiten",
+      "url": "https://www.debilt.nl/nieuwsoverzicht/geen-vuurwerk-tijdens-jaarwisseling-wel-ruimte-voor-buurtactiviteiten",
+      "publicatiedatum": "2026-07-17",
+      "passages": [
+        "Gemeente De Bilt verleent ook geen ontheffingen",
+        "een bijdrage aanvragen voor buurtactiviteiten"
+      ]
+    }
+  }
+}

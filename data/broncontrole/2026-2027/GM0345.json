@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0345",
+    "naam": "Veenendaal",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0345",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Veenendaal verleent voor 2026/2027 geen ontheffingen voor siervuurwerk.",
+      "bron_ids": [
+        "broncontrole_gm0345_cc551b3660af"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM0345",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0345",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0345_cc551b3660af": {
+      "titel": "Vanaf jaarwisseling 2026/2027 geldt een vuurwerkverbod",
+      "url": "https://www.veenendaal.nl/nieuws/vanaf-jaarwisseling-2026/2027-geldt-een-vuurwerkverbod",
+      "publicatiedatum": "2026-09-02",
+      "passages": [
+        "gemeente Veenendaal niet mee aan aanvragen"
+      ]
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM1658",
+    "naam": "Heeze-Leende",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM1658",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De burgemeester volgt het gezamenlijke besluit van de Dommelstroomgemeenten om voor 2026/2027 geen F2-ontheffingen te verlenen.",
+      "bron_ids": [
+        "broncontrole_gm1658_ffd108fc7067"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM1658",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM1658",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm1658_ffd108fc7067": {
+      "titel": "Besluit van de Dommelstroomgemeenten",
+      "url": "https://www.cranendonck.nl/wet-veilige-jaarwisseling-dommelstroom-gemeenten",
+      "publicatiedatum": "2026-08-01",
+      "passages": [
+        "hebben besloten om voor de jaarwisseling"
+      ]
+    }
+  }
+}

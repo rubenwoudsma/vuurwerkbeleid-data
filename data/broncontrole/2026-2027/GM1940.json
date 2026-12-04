@@ -1,0 +1,46 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM1940",
+    "naam": "De Fryske Marren",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM1940",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De Fryske Marren behandelt aanvragen voor georganiseerde F2-activiteiten onder voorwaarden. Alleen verenigingen en stichtingen kwamen in aanmerking. De aanvraagtermijn liep tot en met 31 oktober 2026.",
+      "bron_ids": [
+        "broncontrole_gm1940_ef256aa8199a"
+      ],
+      "uitkomst": "onder_voorwaarden"
+    },
+    {
+      "gemeentecode": "GM1940",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM1940",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm1940_ef256aa8199a": {
+      "titel": "Ontheffing afsteken categorie F2-vuurwerk",
+      "url": "https://www.defryskemarren.nl/direct-regelen/vergunningen-toestemming/vergunningen-en-toestemming/vuurwerk-afsteken/",
+      "passages": [
+        "Alleen een vereniging of stichting kan een aanvraag indienen"
+      ]
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM1991",
+    "naam": "Maashorst",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM1991",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De gemeente heeft samen met Boekel en de andere gemeente in de Driehoek Maas & Leijgraaf besloten geen F2-ontheffingen te verlenen voor 2026/2027.",
+      "bron_ids": [
+        "broncontrole_gm1991_d4562b99f17c"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM1991",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM1991",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm1991_d4562b99f17c": {
+      "titel": "Gezamenlijk besluit Boekel, Maashorst en Land van Cuijk",
+      "url": "https://www.boekel.nl/in-de-gemeente/nieuws/2026/10/14/geen-ontheffingen-vuurwerkverbod-in-gemeente-boekel",
+      "publicatiedatum": "2026-10-14",
+      "passages": [
+        "gezamenlijk besloten geen ontheffingen"
+      ]
+    }
+  }
+}

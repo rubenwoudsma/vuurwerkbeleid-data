@@ -1,0 +1,60 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0599",
+    "naam": "Rotterdam",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0599",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "bevestigd",
+      "toelichting": "Vuurwerkoverlast kan via MeldR, het gemeentelijke webformulier, het servicenummer 14 010 of de politie worden gemeld.",
+      "bron_ids": [
+        "broncontrole_gm0599_89efae8d622b"
+      ],
+      "kanalen": [
+        "mor_online",
+        "gemeente_telefoon",
+        "politie_telefoon"
+      ]
+    },
+    {
+      "gemeentecode": "GM0599",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Rotterdam verstrekt geen ontheffingen aan verenigingen voor het afsteken van vuurwerk.",
+      "bron_ids": [
+        "broncontrole_gm0599_f5f0654d6100"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM0599",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0599_89efae8d622b": {
+      "titel": "Jaarwisseling",
+      "url": "https://www.rotterdam.nl/jaarwisseling",
+      "passages": [
+        "U vindt het onderwerp 'Vuurwerkoverlast'"
+      ]
+    },
+    "broncontrole_gm0599_f5f0654d6100": {
+      "titel": "Vuurwerkverbod",
+      "url": "https://www.rotterdam.nl/vuurwerkverbod",
+      "passages": [
+        "Rotterdam verstrekt geen ontheffingen"
+      ]
+    }
+  }
+}

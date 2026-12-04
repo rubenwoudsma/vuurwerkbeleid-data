@@ -1,0 +1,66 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0518",
+    "naam": "Den Haag",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0518",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Den Haag verleent voor de jaarwisseling geen vuurwerkontheffingen.",
+      "bron_ids": [
+        "broncontrole_gm0518_9524a835dbe1",
+        "broncontrole_gm0518_d2b800b3be00"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM0518",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkschade",
+      "status": "bevestigd",
+      "toelichting": "De gemeente vraagt schademeldingen over de openbare ruimte online door te geven. Bij acute zaken of het zien van vernieling adviseert zij 112.",
+      "bron_ids": [
+        "broncontrole_gm0518_9524a835dbe1"
+      ],
+      "kanalen": [
+        "mor_online"
+      ]
+    },
+    {
+      "gemeentecode": "GM0518",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0518",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0518_9524a835dbe1": {
+      "titel": "Vuurwerk: nieuwe regels en overlast melden",
+      "url": "https://www.denhaag.nl/nl/veiligheid/jaarwisseling-vieren-in-den-haag/vuurwerk-regels-en-melden-overlast/",
+      "passages": [
+        "verleent de gemeente geen ontheffingen",
+        "als er zaken in de openbare ruimte kapot zijn"
+      ]
+    },
+    "broncontrole_gm0518_d2b800b3be00": {
+      "titel": "Jaarwisseling vieren in Den Haag",
+      "url": "https://www.denhaag.nl/nl/veiligheid/jaarwisseling-vieren-in-den-haag/",
+      "publicatiedatum": "2026-11-16"
+    }
+  }
+}

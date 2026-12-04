@@ -1,0 +1,46 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0503",
+    "naam": "Delft",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0503",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Voor de jaarwisseling 2026/2027 verleent Delft geen vuurwerkontheffingen.",
+      "bron_ids": [
+        "broncontrole_gm0503_3bc97a2a5d6b"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM0503",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0503",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0503_3bc97a2a5d6b": {
+      "titel": "Jaarwisseling",
+      "url": "https://www.delft.nl/jaarwisseling",
+      "passages": [
+        "De gemeente Delft heeft besloten geen ontheffingen"
+      ]
+    }
+  }
+}

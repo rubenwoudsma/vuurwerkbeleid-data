@@ -1,0 +1,64 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM1970",
+    "naam": "Noardeast-Fryslân",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM1970",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Plaatselijke verenigingen en stichtingen kunnen een F2-ontheffing aanvragen. De burgemeester beoordeelt de wettelijke voorwaarden en de veiligheid.",
+      "bron_ids": [
+        "broncontrole_gm1970_3a8108b26b58"
+      ],
+      "uitkomst": "onder_voorwaarden"
+    },
+    {
+      "gemeentecode": "GM1970",
+      "categorie": "maatregel",
+      "onderwerp": "verleende_ontheffingen",
+      "status": "besloten",
+      "toelichting": "Het Gemeenteblad bevestigt minstens één verleende ontheffing, in Easternijtsjerk.",
+      "bron_ids": [
+        "broncontrole_gm1970_c97ad0ec22d9"
+      ]
+    },
+    {
+      "gemeentecode": "GM1970",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM1970",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm1970_3a8108b26b58": {
+      "titel": "Jaarwisseling en vuurwerk",
+      "url": "https://www.noardeast-fryslan.nl/jaarwisseling-en-vuurwerk",
+      "passages": [
+        "lokale verenigingen en stichtingen een ontheffing aanvragen"
+      ]
+    },
+    "broncontrole_gm1970_c97ad0ec22d9": {
+      "titel": "Verleende vuurwerkontheffing Easternijtsjerk",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-557029.html",
+      "publicatiedatum": "2026-12-02",
+      "passages": [
+        "De ontheffing is verleend op 24-11-2026"
+      ]
+    }
+  }
+}
