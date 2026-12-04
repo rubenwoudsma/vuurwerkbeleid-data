@@ -1,0 +1,45 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0762",
+    "naam": "Deurne",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0762",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "preventieve_inzet",
+      "status": "bevestigd",
+      "toelichting": "De gemeente stuurt meldingen naar de boa. Boa’s en politie gebruiken ze om locaties met vuurwerkoverlast in beeld te brengen.",
+      "bron_ids": [
+        "broncontrole_gm0762_1cd7876a7d31"
+      ]
+    },
+    {
+      "gemeentecode": "GM0762",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0762",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "onbekend",
+      "toelichting": "Het beleid voor F2-ontheffingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0762_1cd7876a7d31": {
+      "titel": "Vuurwerkoverlast",
+      "url": "https://www.deurne.nl/vuurwerkoverlast",
+      "passages": [
+        "Uw melding geven wij door aan de buitengewoon opsporingsambtenaar"
+      ]
+    }
+  }
+}

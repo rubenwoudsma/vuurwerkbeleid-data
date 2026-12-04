@@ -53,12 +53,14 @@ export function policyEvidence(lines) {
     /\b(?:F2|vuurwerk|ontbranding)\b/i.test(line));
   if (exception) return { uitkomst: 'onder_voorwaarden', toelichting: policyTexts.conditional, passage: exception };
   const ceiling = lines.find(line =>
-    /\b(?:maximaal|ten hoogste)\s+(?:één|een|twee|drie|vier|[1-9])\s+(?:vuurwerkactiviteit(?:en)?|ontheffing(?:en)?)\b/i.test(line) ||
+    /\b(?:maximaal|ten hoogste)\s+(?:één|een|twee|drie|vier|[1-9])\s+(?:vuurwerkactiviteit(?:en)?|(?:vuurwerk)?ontheffing(?:en)?)\b/i.test(line) ||
     /\bde burgemeester verleent\b.{0,45}\bmaximaal (?:één|een) vuurwerkshow per (?:dorps)?kern een ontheffing\b/i.test(line));
   const none = lines.find(line =>
     !/\bgeen ontheffing(?:en)?\s+(?:indien|als (?!bedoeld\b))/i.test(line) &&
     (/\bde burgemeester\b.{0,110}\b(?:verleent|zal)\b.{0,100}\bgeen\b.{0,35}\bontheffing(?:en)?\b/i.test(line) ||
-      /\bde burgemeester\b.{0,100}\bmaakt\b.{0,100}\bgeen gebruik\b.{0,70}\b(?:ontheff\w*|bevoegdheid)\b/i.test(line)));
+      /\bde burgemeester\b.{0,100}\bmaakt\b.{0,100}\bgeen gebruik\b.{0,120}\b(?:ontheff\w*|bevoegdheid)\b/i.test(line) ||
+      /^(?:\d+\.\s*)?ik verleen geen ontheffingen als bedoeld\b.{0,210}\bF2\b/i.test(line) ||
+      /^(?:\d+\.\s*)?voor de jaarwisseling 20\d{2}\s*[-–/]\s*20\d{2} geen ontheffingen op het vuurwerkverbod te verlenen[.;]?$/i.test(line)));
   const qualified = lines.some(line => /\b(?:tenzij|in beginsel|afwijking)\b/i.test(line) &&
     /\b(?:geen (?:F2[- ]?)?ontheff\w*|geen gebruik van de ontheffingsbevoegdheid)\b/i.test(line) &&
     !/Algemene wet bestuursrecht|artikel 4:84|tenzij deze beleidsregels ingetrokken of gewijzigd|\bgemeenten in de regio\b/i.test(line));
@@ -74,3 +76,5 @@ export function evidenceExcerpt(line, anchor) {
   const start = match ? Math.max(0, line.slice(0, match.index).trim().split(/\s+/).length - 12) : 0;
   return words.slice(start, start + 23).join(' ');
 }
+
+export const isPolicyTitle = title => /^(?:(?:rectificatie:\s*)?beleidsregel.*(?:vuurwerk|veilige jaarwisseling)|besluit tot het niet verlenen van (?:een |vuurwerk)?ontheffing.*vuurwerk.*jaarwisseling)/i.test(title);

@@ -1,0 +1,49 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0150",
+    "naam": "Deventer",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0150",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "bevestigd",
+      "toelichting": "Deventer neemt vuurwerkoverlast aan via het meldpunt openbare ruimte. De gemeente verwijst ook naar het algemene politienummer.",
+      "bron_ids": [
+        "broncontrole_gm0150_18b94d251b3f"
+      ],
+      "kanalen": [
+        "mor_online",
+        "politie_telefoon"
+      ]
+    },
+    {
+      "gemeentecode": "GM0150",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0150",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "onbekend",
+      "toelichting": "Het beleid voor F2-ontheffingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0150_18b94d251b3f": {
+      "titel": "Vuurwerkoverlast melden",
+      "url": "https://www.deventer.nl/meldpunt-openbare-ruimte/vuurwerkoverlast-melden",
+      "passages": [
+        "Maak een melding van overlast via het meldpunt openbare ruimte"
+      ]
+    }
+  }
+}

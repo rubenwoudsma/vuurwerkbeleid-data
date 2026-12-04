@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0532",
+    "naam": "Stede Broec",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0532",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Stede Broec verleent geen F2-ontheffingen aan verenigingen en stichtingen. De beleidsregel bevat een algemene hardheidsclausule.",
+      "bron_ids": [
+        "broncontrole_gm0532_719a9037f526"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM0532",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0532",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0532_719a9037f526": {
+      "titel": "Beleidsregel Wet veilige jaarwisseling gemeente Stede Broec",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-549339.html",
+      "publicatiedatum": "2026-11-26",
+      "passages": [
+        "De burgemeester maakt geen gebruik van de mogelijkheid"
+      ]
+    }
+  }
+}

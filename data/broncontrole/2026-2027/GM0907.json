@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0907",
+    "naam": "Gennep",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0907",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Gennep heeft met Mook en Middelaar, Bergen en Venray besloten voor 2026/2027 geen ontheffingen te verlenen.",
+      "bron_ids": [
+        "broncontrole_gm0907_d6b862947efb"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM0907",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0907",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0907_d6b862947efb": {
+      "titel": "Beleidsregel Wet veilige jaarwisseling 2026-2027 Mook en Middelaar, Gennep, Bergen en Venray",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-479228.html",
+      "publicatiedatum": "2026-10-15",
+      "passages": [
+        "besloten hebben om geen ontheffingen te verlenen"
+      ]
+    }
+  }
+}

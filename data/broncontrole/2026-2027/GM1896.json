@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM1896",
+    "naam": "Zwartewaterland",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM1896",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De burgemeester verleent voor 2026/2027 geen F2-ontheffingen.",
+      "bron_ids": [
+        "broncontrole_gm1896_a8cff5c8f60e"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM1896",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM1896",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm1896_a8cff5c8f60e": {
+      "titel": "Beleidsregel veilige jaarwisseling Zwartewaterland",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-456785.html",
+      "publicatiedatum": "2026-09-30",
+      "passages": [
+        "geen gebruik te maken van de wettelijke bevoegdheid"
+      ]
+    }
+  }
+}

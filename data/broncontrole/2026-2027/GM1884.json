@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM1884",
+    "naam": "Kaag en Braassem",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM1884",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De burgemeester behandelt aanvragen onder voorwaarden. Per dorpskern geldt een maximum van één ontheffing per kalenderjaar.",
+      "bron_ids": [
+        "broncontrole_gm1884_fdcd82eca6db"
+      ],
+      "uitkomst": "onder_voorwaarden"
+    },
+    {
+      "gemeentecode": "GM1884",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM1884",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm1884_fdcd82eca6db": {
+      "titel": "Beleidsregels voor het verlenen van ontheffingen voor het afsteken van vuurwerk tijdens de jaarwisseling",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-457094.html",
+      "publicatiedatum": "2026-10-01",
+      "passages": [
+        "per kalenderjaar maximaal één ontheffing per dorpskern"
+      ]
+    }
+  }
+}

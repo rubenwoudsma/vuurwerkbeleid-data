@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0158",
+    "naam": "Haaksbergen",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0158",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Haaksbergen verleent geen F2-ontheffingen aan verenigingen en stichtingen. De beleidsregel bevat een algemene hardheidsclausule.",
+      "bron_ids": [
+        "broncontrole_gm0158_85911037284c"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM0158",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0158",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0158_85911037284c": {
+      "titel": "Beleidsregel veilige jaarwisseling Haaksbergen",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-559237.html",
+      "publicatiedatum": "2026-12-03",
+      "passages": [
+        "De burgemeester maakt geen gebruik van de mogelijkheid"
+      ]
+    }
+  }
+}

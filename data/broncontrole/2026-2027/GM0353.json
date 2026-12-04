@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0353",
+    "naam": "IJsselstein",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0353",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De burgemeester verleent volgens de beleidsregel geen F2-ontheffingen tijdens de jaarwisseling.",
+      "bron_ids": [
+        "broncontrole_gm0353_5a203cba1040"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM0353",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0353",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0353_5a203cba1040": {
+      "titel": "Beleidsregel veilige jaarwisseling gemeente IJsselstein 2026",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-426171.html",
+      "publicatiedatum": "2026-09-10",
+      "passages": [
+        "Ik verleen geen ontheffingen"
+      ]
+    }
+  }
+}

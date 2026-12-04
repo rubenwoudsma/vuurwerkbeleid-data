@@ -4,7 +4,7 @@ import { resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { download, sourceText } from './harvest.mjs';
 import { readSnapshot } from './lees-peiling.mjs';
-import { channelRules, evidenceExcerpt, policyEvidence, policyTexts, reportingUseEvidence, reportingUseText, routeEvidence } from './bronregels.mjs';
+import { channelRules, evidenceExcerpt, isPolicyTitle, policyEvidence, policyTexts, reportingUseEvidence, reportingUseText, routeEvidence } from './bronregels.mjs';
 
 const categories = [
   ['meldroute', 'vuurwerkoverlast', 'Een concrete meldroute voor vuurwerkoverlast bleef open.'],
@@ -43,7 +43,7 @@ export function extract(candidate, page, season, checkedOn) {
     if (use) add(1, use, reportingUseText, {}, /(?:toezicht|handhaving|surveillance)/i);
   }
   // Een vergunning voor een evenement of een uitzondering in een algemene wettekst is geen lokaal besluit.
-  if (url.hostname === official && date && /beleidsregel.*(?:vuurwerk|veilige jaarwisseling)/i.test(candidate.titel)) {
+  if (url.hostname === official && date && isPolicyTitle(candidate.titel)) {
     const policy = policyEvidence(lines);
     if (policy) add(2, policy.passage, policy.toelichting, { uitkomst: policy.uitkomst },
       policy.toelichting === policyTexts.conditional ? /\btenzij\b/i : /(?:geen gebruik|geen ontheffing|maximaal|ten hoogste)/i);

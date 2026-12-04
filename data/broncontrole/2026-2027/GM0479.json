@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0479",
+    "naam": "Zaanstad",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0479",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De burgemeester gebruikt de ontheffingsbevoegdheid voor de jaarwisseling 2026/2027 niet.",
+      "bron_ids": [
+        "broncontrole_gm0479_3522523c0dcf"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM0479",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0479",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0479_3522523c0dcf": {
+      "titel": "Beleidsregel ontheffingsbevoegdheid Wet veilige jaarwisseling gemeente Zaanstad 2026",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-547876.html",
+      "publicatiedatum": "2026-11-25",
+      "passages": [
+        "maakt geen gebruik van de mogelijkheid"
+      ]
+    }
+  }
+}
