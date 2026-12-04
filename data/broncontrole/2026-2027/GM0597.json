@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0597",
+    "naam": "Ridderkerk",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0597",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0597",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0597",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De beleidsregel vermeldt dat de burgemeester geen vuurwerkontheffingen verleent.",
+      "uitkomst": "geen_ontheffingen",
+      "bron_ids": [
+        "broncontrole_gm0597_7700219c20bc"
+      ]
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0597_7700219c20bc": {
+      "titel": "Beleidsregel veilige jaarwisseling Ridderkerk 2026",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-369633.html",
+      "publicatiedatum": "2026-08-04",
+      "passages": [
+        "De burgemeester van Ridderkerk zal voorafgaand aan de jaarwisseling 2026-2027 geen ontheffing als bedoeld in artikel 9.2.2.1a, vierde lid, van de Wet milieubeheer"
+      ]
+    }
+  }
+}
