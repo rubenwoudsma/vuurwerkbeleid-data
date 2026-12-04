@@ -1,0 +1,59 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0160",
+    "naam": "Hardenberg",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0160",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "bevestigd",
+      "toelichting": "De bron noemt politietelefoon als meldroute voor vuurwerkoverlast.",
+      "kanalen": [
+        "politie_telefoon"
+      ],
+      "bron_ids": [
+        "broncontrole_gm0160_22b0f6176f3f"
+      ]
+    },
+    {
+      "gemeentecode": "GM0160",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0160",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De beleidsregel vermeldt dat de burgemeester geen vuurwerkontheffingen verleent.",
+      "uitkomst": "geen_ontheffingen",
+      "bron_ids": [
+        "broncontrole_gm0160_5add6cbcae3a"
+      ]
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0160_22b0f6176f3f": {
+      "titel": "Jaarwisseling",
+      "url": "https://www.hardenberg.nl/veiligheid/jaarwisseling",
+      "passages": [
+        "Overlast door vuurwerk, veroorzakers bekend Meld dit bij de politie via politie.nl/vuurwerk of bel 0900 8844 (geen spoed, wel politie)"
+      ]
+    },
+    "broncontrole_gm0160_5add6cbcae3a": {
+      "titel": "Beleidsregel Veilige jaarwisseling gemeente Hardenberg 2026-2027",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-458888.html",
+      "publicatiedatum": "2026-10-01",
+      "passages": [
+        "De burgemeester van Hardenberg zal voor de jaarwisseling van 2026-2027 geen ontheffing als bedoeld in artikel 9.2.2.1a, vierde lid, van de Wet milieubeheer"
+      ]
+    }
+  }
+}
