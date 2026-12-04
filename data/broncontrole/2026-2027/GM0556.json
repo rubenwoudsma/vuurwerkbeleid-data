@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0556",
+    "naam": "Maassluis",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0556",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0556",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0556",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De beleidsregel vermeldt dat de burgemeester geen vuurwerkontheffingen verleent.",
+      "uitkomst": "geen_ontheffingen",
+      "bron_ids": [
+        "broncontrole_gm0556_f886708d532d"
+      ]
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0556_f886708d532d": {
+      "titel": "Beleidsregel Veilige jaarwisseling Maassluis",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-481136.html",
+      "publicatiedatum": "2026-10-15",
+      "passages": [
+        "De burgemeester verleent voorafgaand aan de jaarwisseling 2026-2027 geen ontheffingen als bedoeld in artikel 9.2.2.1a, vierde lid, van de Wet milieubeheer. Dit betekent"
+      ]
+    }
+  }
+}

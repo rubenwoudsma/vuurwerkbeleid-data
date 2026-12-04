@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM1640",
+    "naam": "Leudal",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM1640",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM1640",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM1640",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De beleidsregel vermeldt dat de burgemeester geen vuurwerkontheffingen verleent.",
+      "uitkomst": "geen_ontheffingen",
+      "bron_ids": [
+        "broncontrole_gm1640_063a7e0e02ed"
+      ]
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm1640_063a7e0e02ed": {
+      "titel": "Beleidsregel ontheffingen vuurwerkverbod Wet veilige jaarwisseling gemeente Leudal",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-509070.html",
+      "publicatiedatum": "2026-11-03",
+      "passages": [
+        "De burgemeester van Leudal zal voorafgaand aan de jaarwisseling van 2026-2027 geen ontheffing als bedoeld in artikel 9.2.2.1 a, vierde lid, van de"
+      ]
+    }
+  }
+}

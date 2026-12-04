@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0995",
+    "naam": "Lelystad",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0995",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0995",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0995",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De beleidsregel vermeldt dat de burgemeester geen vuurwerkontheffingen verleent.",
+      "uitkomst": "geen_ontheffingen",
+      "bron_ids": [
+        "broncontrole_gm0995_c7f4ca5b2fd1"
+      ]
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0995_c7f4ca5b2fd1": {
+      "titel": "Beleidsregel veilige jaarwisseling Lelystad",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-475329.html",
+      "publicatiedatum": "2026-10-13",
+      "passages": [
+        "De burgemeester maakt geen gebruik van de bevoegdheid om ontheffing te verlenen als bedoeld in artikel 9.2.2.1a, vierde lid, van de Wet milieubeheer."
+      ]
+    }
+  }
+}
