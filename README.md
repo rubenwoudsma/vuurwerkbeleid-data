@@ -46,7 +46,7 @@ Maak uit een landelijke zoekronde een controlelijst met de verwijzingen per geme
 node scripts/maak-controlelijst.mjs harvest/2026-12-04T11-51-44-502Z.json
 ```
 
-In [automation/bronnen-verzamelen.yml](automation/bronnen-verzamelen.yml) staat een workflow voor een handmatig gestarte landelijke zoekronde. Plaats het bestand onder `.github/workflows/` om de knop **Run workflow** in GitHub Actions beschikbaar te maken. De workflow maakt twee downloadbare bestanden met de zoekresultaten en de bijgewerkte controlelijst. De broncontrole en het verwerken van bevindingen in de dataset volgen de [onderzoeksmethode](METHODE.md).
+Start een landelijke zoekronde via [GitHub Actions → Bronnen verzamelen](https://github.com/rubenwoudsma/vuurwerkbeleid-data/actions/workflows/bronnen-verzamelen.yml) met **Run workflow**. Na de run kun je de zoekresultaten en controlelijst downloaden onder **Artifacts**. De broncontrole en het verwerken van bevindingen in de dataset volgen de [onderzoeksmethode](METHODE.md).
 
 ## Uitbreiden naar een landelijke kaart
 
