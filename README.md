@@ -2,6 +2,8 @@
 
 Deze onderzoeksrepo legt vast hoe gemeenten vuurwerkoverlast laten melden, wat zij met die meldingen doen en welke lokale maatregelen zij rond de jaarwisseling publiceren.
 
+[Bekijk de kaart](https://rubenwoudsma.github.io/vuurwerkbeleid-data/) · [Lees de onderzoeksmethode](METHODE.md)
+
 ## Eerste inventarisatie
 
 [Open de dataset](data/2026-12-04.json) voor de jaarwisseling 2026/2027, met peildatum **4 december 2026**. De inventarisatie omvat Blaricum, Eemnes, Gooise Meren, Hilversum, Huizen, Laren en Wijdemeren, plus Amersfoort als vergelijking. Wijdemeren telt op deze peildatum als zelfstandige gemeente en gaat op 1 januari 2027 op in Hilversum. [Regio Gooi en Vechtstreek](https://www.regiogv.nl/over-ons/organisatie/) · [Gemeente Hilversum](https://hilversum.nl/verkiezingen/gemeenteraadsverkiezing-2026)
@@ -37,6 +39,12 @@ Elke run schrijft een nieuw JSON-bestand met tijdstempel onder `harvest/`. Daari
 
 Met `node --test --test-isolation=none scripts/harvest.test.mjs` controleer je de verwerking van voorbeeldpagina’s en zoekresultaten zonder internetverbinding.
 
+Maak uit een landelijke zoekronde een controlelijst met de verwijzingen per gemeente. Gebruik het bestand voor de volgende batch van de broncontrole.
+
+```powershell
+node scripts/maak-controlelijst.mjs harvest/2026-12-04T11-51-44-502Z.json
+```
+
 ## Uitbreiden naar een landelijke kaart
 
 Neem voor iedere peildatum de dan geldige gemeenten uit TOOI. Zoek per gemeente naar de vuurwerk- of jaarwisselingspagina, het meldformulier en besluiten in het Gemeenteblad. Controleer de gevonden bronnen en leg per bevinding vast wat ze ondersteunen. Sla een nieuwe peiling op als `data/JJJJ-MM-DD.json`, zodat eerdere waarnemingen terug te vinden blijven. [TOOI](https://identifier.overheid.nl/tooi/set/rwc_gemeenten_compleet/5) · [Gemeenteblad](https://www.officielebekendmakingen.nl/gemeenteblad)
@@ -51,4 +59,4 @@ Open `harvest/kaart-2026-12-04.html` in een browser. Het bestand bevat de datase
 
 Het script koppelt op gemeentecode aan de CBS-gemeentelaag via PDOK en vereenvoudigt de landgeometrie voor weergave. Wijdemeren blijft als zelfstandige gemeente zichtbaar op deze peildatum. Geef optioneel een ander databestand mee om een volgende peiling te gebruiken. [CBS Wijk- en buurtkaart 2026](https://www.cbs.nl/nl-nl/dossier/nederland-regionaal/geografische-data/wijk-en-buurtkaart-2026) · [PDOK-webservice](https://www.pdok.nl/ogc-webservices/-/article/cbs-wijken-en-buurten)
 
-Voor publicatie kan dezelfde repo de gecontroleerde data, onderzoeksmethode en statische kaart leveren, naar het voorbeeld van de Digitale Ketenkaart. Het kaartbestand kan als startpagina op GitHub Pages dienen en vanuit een blogartikel worden gelinkt. Het onderscheid tussen landelijk bronnen verzamelen en alleen gecontroleerde gemeenten op de kaart inkleuren hoort ook in de publicatiemethode. [Digitale Ketenkaart](https://github.com/rubenwoudsma/digitale-ketenkaart) · [Huizen Woningsplitsing Analyzer](https://github.com/rubenwoudsma/Huizen-Woning-Splitser-Analyzer)
+GitHub Pages gebruikt `docs/index.html` op de branch `main`. Bouw na een onderzoeksupdate de juiste peiling, controleer de kaart en kopieer het nieuwe HTML-bestand naar `docs/index.html`. Een push van die versie naar `main` publiceert de kaart op dezelfde URL.
