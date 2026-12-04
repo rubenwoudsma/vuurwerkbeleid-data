@@ -1,0 +1,57 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0766",
+    "naam": "Dongen",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "categorie": "meldroute",
+      "onderwerp": "handhavingsverzoek",
+      "status": "bevestigd",
+      "kanalen": [
+        "gemeente_formulier"
+      ],
+      "toelichting": "Dongen noemt vuurwerkoverlast als voorbeeld bij een formeel handhavingsverzoek over een APV-overtreding. Dit online verzoek staat open voor rechtstreeks belanghebbenden. Op het verzoek volgt een besluit.",
+      "gemeentecode": "GM0766",
+      "bron_ids": [
+        "broncontrole_gm0766_168f15a7d674"
+      ]
+    },
+    {
+      "gemeentecode": "GM0766",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0766",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0766",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "onbekend",
+      "toelichting": "Het beleid voor F2-ontheffingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0766_168f15a7d674": {
+      "titel": "Dongen · Handhavingsverzoek indienen",
+      "url": "https://www.dongen.nl/melding-doen/melden-veiligheid/handhavingsverzoek-indienen",
+      "passages": [
+        "Algemene Plaatselijke Verordening (APV)-overtredingen (bijvoorbeeld parkeer- of vuurwerkoverlast)",
+        "Op een handhavingsverzoek volgt een officieel besluit"
+      ]
+    }
+  }
+}

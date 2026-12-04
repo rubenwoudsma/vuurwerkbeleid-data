@@ -1,0 +1,53 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0603",
+    "naam": "Rijswijk",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "categorie": "maatregel",
+      "onderwerp": "schadepreventie",
+      "status": "aangekondigd",
+      "toelichting": "Rijswijk kondigt aan afvalbakken voor de jaarwisseling te legen en op verschillende locaties tijdelijk af te sluiten of weg te halen om vuurwerkschade te beperken.",
+      "gemeentecode": "GM0603",
+      "bron_ids": [
+        "broncontrole_gm0603_23383d865d3c"
+      ]
+    },
+    {
+      "gemeentecode": "GM0603",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0603",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0603",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "onbekend",
+      "toelichting": "Het beleid voor F2-ontheffingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0603_23383d865d3c": {
+      "titel": "Rijswijk · Afsluitingen rondom de jaarwisseling",
+      "url": "https://www.rijswijk.nl/afsluitingen-rondom-de-jaarwisseling",
+      "passages": [
+        "Op een aantal locaties worden afvalbakken tijdelijk verwijderd om schade tijdens de jaarwisseling te beperken."
+      ]
+    }
+  }
+}

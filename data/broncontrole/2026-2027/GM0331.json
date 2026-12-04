@@ -1,0 +1,54 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0331",
+    "naam": "Lopik",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Montfoort publiceert dat de Utrechtse burgemeesters dezelfde keuze hebben gemaakt om voor de jaarwisseling 2026/2027 geen F2-ontheffingen te geven. Lopik valt binnen die groep.",
+      "uitkomst": "geen_ontheffingen",
+      "gemeentecode": "GM0331",
+      "bron_ids": [
+        "broncontrole_gm0331_2e2d521f6fbb",
+        "broncontrole_gm0331_226986610b58"
+      ]
+    },
+    {
+      "gemeentecode": "GM0331",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0331",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0331_2e2d521f6fbb": {
+      "titel": "Montfoort · Wet veilige jaarwisseling",
+      "url": "https://www.montfoort.nl/Alle_onderwerpen/Veiligheid/Wet_veilige_jaarwisseling",
+      "passages": [
+        "De burgemeester heeft besloten om geen ontheffingen te geven. De burgemeesters van de provincie Utrecht hebben dezelfde keuze gemaakt."
+      ]
+    },
+    "broncontrole_gm0331_226986610b58": {
+      "titel": "Wet veiligheidsregio’s · Bijlage bij artikel 8",
+      "url": "https://wetten.overheid.nl/BWBR0027466/2026-06-12",
+      "passages": [
+        "Amersfoort, Baarn, De Bilt, Bunnik, Bunschoten, Eemnes, Houten, IJsselstein, Leusden, Lopik, Montfoort, Nieuwegein, Oudewater, Renswoude, Rhenen"
+      ]
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0302",
+    "naam": "Nunspeet",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "bevestigd",
+      "toelichting": "Nunspeet neemt vuurwerkoverlast aan via de gemeentelijke BuitenBeter-meldroute voor overlast in de omgeving.",
+      "kanalen": [
+        "buitenbeter"
+      ],
+      "gemeentecode": "GM0302",
+      "bron_ids": [
+        "broncontrole_gm0302_886754521f11"
+      ]
+    },
+    {
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "bevestigd",
+      "toelichting": "Nunspeet kan inwoners bij deze meldroute adviseren wat ze kunnen doen.",
+      "gemeentecode": "GM0302",
+      "bron_ids": [
+        "broncontrole_gm0302_886754521f11"
+      ]
+    },
+    {
+      "gemeentecode": "GM0302",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "onbekend",
+      "toelichting": "Het beleid voor F2-ontheffingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0302_886754521f11": {
+      "titel": "Overlast in uw omgeving",
+      "url": "https://www.nunspeet.nl/iets-melden-bij-de-gemeente/overlast/overlast-in-uw-omgeving",
+      "passages": [
+        "Denk hierbij aan geluids- of stankoverlast, vuurwerkoverlast, en overlast door hondenpoep of paardenpoep.",
+        "Wij kunnen u adviseren wat te doen."
+      ]
+    }
+  }
+}

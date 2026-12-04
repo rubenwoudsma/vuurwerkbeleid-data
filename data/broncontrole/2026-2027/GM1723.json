@@ -1,0 +1,52 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM1723",
+    "naam": "Alphen-Chaam",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "bevestigd",
+      "toelichting": "De gemeente noemt vuurwerkoverlast als meldcategorie. Inwoners kunnen die doorgeven via de BuitenBeter-app of het online BuitenBeter-formulier.",
+      "kanalen": [
+        "buitenbeter"
+      ],
+      "gemeentecode": "GM1723",
+      "bron_ids": [
+        "broncontrole_gm1723_51d26d76786e"
+      ]
+    },
+    {
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "bevestigd",
+      "toelichting": "Voor deze meldroute geeft de gemeente aan dat ernstige problemen snel worden opgepakt en minder dringende meldingen worden ingepland. De bron noemt geen aparte werkwijze voor vuurwerkoverlast.",
+      "gemeentecode": "GM1723",
+      "bron_ids": [
+        "broncontrole_gm1723_51d26d76786e"
+      ]
+    },
+    {
+      "gemeentecode": "GM1723",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "onbekend",
+      "toelichting": "Het beleid voor F2-ontheffingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm1723_51d26d76786e": {
+      "titel": "Melding doorgeven",
+      "url": "https://www.alphen-chaam.nl/melding",
+      "passages": [
+        "Overlast vuurwerk",
+        "BuitenBeter-app",
+        "Ernstige problemen lossen we snel op. Minder dringende meldingen plannen we in."
+      ]
+    }
+  }
+}

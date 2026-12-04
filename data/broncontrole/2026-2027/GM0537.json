@@ -1,0 +1,64 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0537",
+    "naam": "Katwijk",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "bevestigd",
+      "toelichting": "Katwijk verwijst bij vuurwerkoverlast naar het gemeentelijke formulier voor meldingen buitenruimte. Dat loopt via Fixi.",
+      "kanalen": [
+        "fixi"
+      ],
+      "gemeentecode": "GM0537",
+      "bron_ids": [
+        "broncontrole_gm0537_62726d74d34b",
+        "broncontrole_gm0537_5562d457f3f2"
+      ]
+    },
+    {
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "bevestigd",
+      "toelichting": "De gemeente verwerkt meldingen in Fixi. De melder krijgt bericht over eventuele vervolgstappen.",
+      "gemeentecode": "GM0537",
+      "bron_ids": [
+        "broncontrole_gm0537_62726d74d34b",
+        "broncontrole_gm0537_5562d457f3f2"
+      ]
+    },
+    {
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Verenigingen en stichtingen met lokale binding konden onder voorwaarden tot en met 1 oktober 2026 een F2-ontheffing aanvragen. Dit bevestigt de mogelijkheid onder voorwaarden.",
+      "uitkomst": "onder_voorwaarden",
+      "gemeentecode": "GM0537",
+      "bron_ids": [
+        "broncontrole_gm0537_62726d74d34b"
+      ]
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0537_62726d74d34b": {
+      "titel": "Katwijk · Vuurwerk",
+      "url": "https://extra.katwijk.nl/wonen-verkeer-en-leefomgeving/openbare-orde-en-veiligheid/vuurwerk",
+      "passages": [
+        "Mocht u toch overlast ondervinden van vuurwerk kunt u dat melden.",
+        "De gemeente kan onder voorwaarden een ontheffing verlenen voor het afsteken van F2-vuurwerk tijdens de jaarwisseling."
+      ]
+    },
+    "broncontrole_gm0537_5562d457f3f2": {
+      "titel": "Katwijk · Meldingen buitenruimte",
+      "url": "https://www.katwijk.nl/meldingen-buitenruimte",
+      "passages": [
+        "Meldingen buitenruimte worden verwerkt via de web app Fixi.",
+        "Nadat u een melding heeft gedaan, krijgt u van ons bericht over de eventuele vervolgstappen."
+      ]
+    }
+  }
+}

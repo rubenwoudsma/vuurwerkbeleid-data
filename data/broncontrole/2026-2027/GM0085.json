@@ -1,0 +1,46 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0085",
+    "naam": "Ooststellingwerf",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Ooststellingwerf verleent voor de jaarwisseling 2026/2027 geen F2-ontheffingen.",
+      "uitkomst": "geen_ontheffingen",
+      "gemeentecode": "GM0085",
+      "bron_ids": [
+        "broncontrole_gm0085_0cde7cb4231e"
+      ]
+    },
+    {
+      "gemeentecode": "GM0085",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0085",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0085_0cde7cb4231e": {
+      "titel": "Geen ontheffingen voor vuurwerk tijdens jaarwisseling 2026-2027",
+      "url": "https://www.ooststellingwerf.nl/geen-ontheffingen-voor-vuurwerk-tijdens-jaarwisseling-2026-2027",
+      "passages": [
+        "Waarom verlenen we geen ontheffingen?"
+      ]
+    }
+  }
+}
