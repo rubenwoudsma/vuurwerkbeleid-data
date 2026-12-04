@@ -1,0 +1,49 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0222",
+    "naam": "Doetinchem",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0222",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "bevestigd",
+      "toelichting": "De bron noemt politietelefoon als meldroute voor vuurwerkoverlast.",
+      "kanalen": [
+        "politie_telefoon"
+      ],
+      "bron_ids": [
+        "broncontrole_gm0222_0ec051195d05"
+      ]
+    },
+    {
+      "gemeentecode": "GM0222",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0222",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "onbekend",
+      "toelichting": "Het beleid voor F2-ontheffingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0222_0ec051195d05": {
+      "titel": "Vuurwerk en carbid",
+      "url": "https://www.doetinchem.nl/vuurwerk-en-carbid",
+      "publicatiedatum": "2026-09-24",
+      "passages": [
+        "Wilt u overlast door (verboden) vuurwerk melden? Bel de politie via 0900-8844 ."
+      ]
+    }
+  }
+}
