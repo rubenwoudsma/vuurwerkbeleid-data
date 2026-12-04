@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0275",
+    "naam": "Rheden",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0275",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0275",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0275",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De beleidsregel vermeldt dat de burgemeester geen vuurwerkontheffingen verleent.",
+      "uitkomst": "geen_ontheffingen",
+      "bron_ids": [
+        "broncontrole_gm0275_f067aee13d1d"
+      ]
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0275_f067aee13d1d": {
+      "titel": "Beleidsregel veilige jaarwisseling gemeente Rheden",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-477845.html",
+      "publicatiedatum": "2026-10-09",
+      "passages": [
+        "De burgemeester van Rheden zal voorafgaand aan de jaarwisseling geen ontheffing als bedoeld in artikel 9.2.2.1a, vierde lid, van de Wet milieubeheer verlenen."
+      ]
+    }
+  }
+}

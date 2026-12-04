@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM1667",
+    "naam": "Reusel-De Mierden",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM1667",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM1667",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM1667",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De beleidsregel vermeldt dat de burgemeester geen vuurwerkontheffingen verleent.",
+      "uitkomst": "geen_ontheffingen",
+      "bron_ids": [
+        "broncontrole_gm1667_186f5a8c10b4"
+      ]
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm1667_186f5a8c10b4": {
+      "titel": "Beleidsregel nulbeleid vuurwerkontheffingen jaarwisseling 2026/2027 gemeente Reusel-De Mierden",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-522149.html",
+      "publicatiedatum": "2026-11-10",
+      "passages": [
+        "1. De burgemeester maakt voor de jaarwisseling 2026/2027 geen gebruik van de bevoegdheid om ontheffingen te verlenen voor het bezit en het tot"
+      ]
+    }
+  }
+}

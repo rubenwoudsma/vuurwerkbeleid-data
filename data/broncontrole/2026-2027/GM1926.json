@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM1926",
+    "naam": "Pijnacker-Nootdorp",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM1926",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM1926",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM1926",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De beleidsregel vermeldt dat de burgemeester geen vuurwerkontheffingen verleent.",
+      "uitkomst": "geen_ontheffingen",
+      "bron_ids": [
+        "broncontrole_gm1926_0d8ca5976e7e"
+      ]
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm1926_0d8ca5976e7e": {
+      "titel": "Beleidsregel Wet veilige jaarwisseling Pijnacker-Nootdorp 2026 – 2027",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-529531.html",
+      "publicatiedatum": "2026-11-16",
+      "passages": [
+        "1. De burgemeester verleent voor de jaarwisseling 2026-2027 geen ontheffingen als bedoeld in artikel 9.2.2.1a, vierde lid, van de Wet milieubeheer."
+      ]
+    }
+  }
+}
