@@ -1,0 +1,57 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0626",
+    "naam": "Voorschoten",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Voorschoten verleent verenigingen en stichtingen deze jaarwisseling geen F2-ontheffingen.",
+      "uitkomst": "geen_ontheffingen",
+      "gemeentecode": "GM0626",
+      "bron_ids": [
+        "broncontrole_gm0626_7d8aaeccacad"
+      ]
+    },
+    {
+      "categorie": "maatregel",
+      "onderwerp": "publieksviering",
+      "status": "aangekondigd",
+      "toelichting": "Voorschoten kondigt een centrale professionele vuurwerkshow aan op het terrein van voetbalvereniging Voorschoten ’97.",
+      "gemeentecode": "GM0626",
+      "bron_ids": [
+        "broncontrole_gm0626_7d8aaeccacad"
+      ]
+    },
+    {
+      "gemeentecode": "GM0626",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0626",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0626_7d8aaeccacad": {
+      "titel": "Jaarwisseling zonder consumentenvuurwerk, met centrale vuurwerkshow",
+      "url": "https://www.voorschoten.nl/jaarwisseling-zonder-consumentenvuurwerk-met-centrale-vuurwerkshow",
+      "passages": [
+        "Er worden geen ontheffingen verleend aan verenigingen en stichtingen voor het afsteken van consumentenvuurwerk.",
+        "Voor de jaarwisseling 2026-2027 organiseert gemeente Voorschoten een centrale, professioneel verzorgde vuurwerkshow."
+      ]
+    }
+  }
+}

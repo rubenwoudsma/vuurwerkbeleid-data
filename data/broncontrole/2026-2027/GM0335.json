@@ -1,0 +1,63 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0335",
+    "naam": "Montfoort",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "bevestigd",
+      "toelichting": "Montfoort neemt vuurwerkoverlastmeldingen aan via het gemeentelijke e-mailadres vuurwerkoverlast@montfoort.nl.",
+      "kanalen": [
+        "gemeente_email"
+      ],
+      "gemeentecode": "GM0335",
+      "bron_ids": [
+        "broncontrole_gm0335_ac5f11d9ec89"
+      ]
+    },
+    {
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "bevestigd",
+      "toelichting": "Montfoort gebruikt de informatie om overlast en gevaar in kaart te brengen en ter ondersteuning van opsporing. Een melding leidt volgens de gemeente niet altijd direct tot actie.",
+      "gemeentecode": "GM0335",
+      "bron_ids": [
+        "broncontrole_gm0335_ac5f11d9ec89"
+      ]
+    },
+    {
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De burgemeester geeft voor deze jaarwisseling geen F2-ontheffingen aan verenigingen en stichtingen.",
+      "uitkomst": "geen_ontheffingen",
+      "gemeentecode": "GM0335",
+      "bron_ids": [
+        "broncontrole_gm0335_2e2d521f6fbb"
+      ]
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0335_ac5f11d9ec89": {
+      "titel": "Vuurwerkmeldpunt gemeente",
+      "url": "https://www.montfoort.nl/Alle_onderwerpen/Nieuws/Nieuwsarchief/Nieuwsberichten_2026/Vuurwerkmeldpunt_gemeente",
+      "passages": [
+        "Last van vuurwerk? Meld het direct via vuurwerkoverlast@montfoort.nl.",
+        "Dit mailadres gebruiken we om overlast en gevaar beter in kaart te brengen.",
+        "De informatie helpt ons bij de opsporing."
+      ],
+      "gewijzigd_op": "2026-11-18"
+    },
+    "broncontrole_gm0335_2e2d521f6fbb": {
+      "titel": "Montfoort · Wet veilige jaarwisseling",
+      "url": "https://www.montfoort.nl/Alle_onderwerpen/Veiligheid/Wet_veilige_jaarwisseling",
+      "passages": [
+        "De burgemeester heeft besloten om geen ontheffingen te geven. De burgemeesters van de provincie Utrecht hebben dezelfde keuze gemaakt."
+      ]
+    }
+  }
+}

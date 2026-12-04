@@ -1,0 +1,50 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0873",
+    "naam": "Woensdrecht",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "bevestigd",
+      "toelichting": "Woensdrecht verwijst naar het gemeentelijke online meldingensysteem. Als de overlast gaande is en de melder heeft gezien wie afsteekt, verwijst de gemeente naar 0900-8844 van de politie. Bij direct gevaar belt de melder 112.",
+      "kanalen": [
+        "mor_online",
+        "politie_telefoon"
+      ],
+      "gemeentecode": "GM0873",
+      "bron_ids": [
+        "broncontrole_gm0873_d27df33b06a7"
+      ]
+    },
+    {
+      "gemeentecode": "GM0873",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0873",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "onbekend",
+      "toelichting": "Het beleid voor F2-ontheffingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0873_d27df33b06a7": {
+      "titel": "Woensdrecht · Vuurwerk",
+      "url": "https://www.woensdrecht.nl/vuurwerk",
+      "passages": [
+        "Heeft u overlast door vuurwerk? Dan kunt u dit melden bij de gemeente via ons meldingensysteem",
+        "Is de vuurwerkoverlast op dat moment aan de gang en heeft u gezien wie het vuurwerk afsteekt? Bel dan de politie"
+      ]
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM1924",
+    "naam": "Goeree-Overflakkee",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "categorie": "maatregel",
+      "onderwerp": "meldcampagne_illegaal_vuurwerk",
+      "status": "bevestigd",
+      "toelichting": "De gemeente en Meld Misdaad Anoniem zijn een campagne gestart tegen illegale handel, opslag en vervoer van vuurwerk. Voor die signalen verwijzen ze naar de politie en Meld Misdaad Anoniem.",
+      "gemeentecode": "GM1924",
+      "bron_ids": [
+        "broncontrole_gm1924_4b50da91e875"
+      ]
+    },
+    {
+      "gemeentecode": "GM1924",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM1924",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM1924",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "onbekend",
+      "toelichting": "Het beleid voor F2-ontheffingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm1924_4b50da91e875": {
+      "titel": "Campagne Goeree-Overflakkee tegen handel en opslag van vuurwerk",
+      "url": "https://www.goeree-overflakkee.nl/campagne-goeree-overflakkee-tegen-handel-en-opslag-van-vuurwerk",
+      "passages": [
+        "een campagne gestart tegen de illegale handel, opslag en het vervoer van vuurwerk",
+        "Bij een verdachte situatie kunnen inwoners contact opnemen met de politie via 0900-8844.",
+        "Meld Misdaad Anoniem is niet bedoeld voor het melden van vuurwerkoverlast."
+      ]
+    }
+  }
+}
