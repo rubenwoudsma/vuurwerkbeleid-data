@@ -1,0 +1,46 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0879",
+    "naam": "Zundert",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De Zundertse Bode meldt dat burgemeester Joyce Vermue voor 2026/2027 geen F2-ontheffingen verleent aan verenigingen of stichtingen.",
+      "uitkomst": "geen_ontheffingen",
+      "gemeentecode": "GM0879",
+      "bron_ids": [
+        "broncontrole_gm0879_a83ea777f67a"
+      ]
+    },
+    {
+      "gemeentecode": "GM0879",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0879",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0879_a83ea777f67a": {
+      "titel": "Zundertse Bode · Zundert verleent geen ontheffingen vuurwerkverbod",
+      "url": "https://www.internetbode.nl/zundert/482118/zundert-verleent-geen-ontheffingen-vuurwerkverbod",
+      "passages": [
+        "Burgemeester Joyce Vermue verleent geen ontheffingen aan verenigingen of stichtingen op het landelijke vuurwerkverbod."
+      ]
+    }
+  }
+}

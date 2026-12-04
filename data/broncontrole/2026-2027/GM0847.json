@@ -1,0 +1,57 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0847",
+    "naam": "Someren",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "categorie": "meldroute",
+      "onderwerp": "buurtpreventie",
+      "status": "bevestigd",
+      "toelichting": "Someren noemt vuurwerkoverlast als onderwerp voor WhatsApp-buurtpreventiegroepen van bewoners. Dat kanaal is beschikbaar voor deelnemers in de aangesloten buurten. De gemeente adviseert om waar nodig rechtstreeks de politie te bellen.",
+      "kanalen": [
+        "buurtpreventie_whatsapp"
+      ],
+      "gemeentecode": "GM0847",
+      "bron_ids": [
+        "broncontrole_gm0847_aa0d1c7a8a42"
+      ]
+    },
+    {
+      "gemeentecode": "GM0847",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0847",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0847",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "onbekend",
+      "toelichting": "Het beleid voor F2-ontheffingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0847_aa0d1c7a8a42": {
+      "titel": "Someren · WhatsApp-buurtpreventie",
+      "url": "https://www.someren.nl/veiligheid-en-preventie/whatsapp-buurtpreventie",
+      "passages": [
+        "baldadigheid en vuurwerkoverlast melden.",
+        "Whatsapp is een burgerinitiatief"
+      ]
+    }
+  }
+}

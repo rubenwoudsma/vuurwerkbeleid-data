@@ -1,0 +1,63 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0542",
+    "naam": "Krimpen aan den IJssel",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De burgemeester verleent voor de jaarwisseling 2026/2027 geen F2-ontheffingen.",
+      "uitkomst": "geen_ontheffingen",
+      "gemeentecode": "GM0542",
+      "bron_ids": [
+        "broncontrole_gm0542_e62971a49f7f"
+      ]
+    },
+    {
+      "categorie": "maatregel",
+      "onderwerp": "veiligheidsinzet",
+      "status": "uitgevoerd",
+      "toelichting": "Gemeente, politie en handhaving controleerden in oktober op opslag van onder meer vuurwerk. De gemeente rapporteert geen overtredingen.",
+      "gemeentecode": "GM0542",
+      "bron_ids": [
+        "broncontrole_gm0542_3b01a786e915"
+      ]
+    },
+    {
+      "gemeentecode": "GM0542",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0542",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0542_e62971a49f7f": {
+      "titel": "Krimpen aan den IJssel · Beleidsregel geen vuurwerkontheffingen",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-508297.html",
+      "passages": [
+        "er worden tijdens de jaarwisseling 2026-2027 geen ontheffingen verleend"
+      ]
+    },
+    "broncontrole_gm0542_3b01a786e915": {
+      "titel": "Krimpen aan den IJssel · Gezamenlijke controle levert geen overtredingen op",
+      "url": "https://krimpenaandenijssel.nl/gezamenlijke-controle-levert-geen-overtredingen-op/",
+      "passages": [
+        "De controle ging deze keer vooral over de opslag van vuurwerk en andere gevaarlijke stoffen."
+      ]
+    }
+  }
+}

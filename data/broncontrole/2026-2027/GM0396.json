@@ -1,0 +1,86 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0396",
+    "naam": "Heemskerk",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "categorie": "maatregel",
+      "onderwerp": "veiligheidsinzet",
+      "status": "aangekondigd",
+      "toelichting": "De begroting noemt vuurwerkoverlast richting de jaarwisseling als punt voor gerichte handhaving en samenwerking met de politie. Het stuk specificeert daarvoor geen afzonderlijke personeelsinzet.",
+      "gemeentecode": "GM0396",
+      "bron_ids": [
+        "broncontrole_gm0396_c2ccc7e60289"
+      ]
+    },
+    {
+      "categorie": "maatregel",
+      "onderwerp": "veiligheidsinzet",
+      "status": "uitgevoerd",
+      "toelichting": "De gemeente meldde op 2 november dat bij controles met politie en Omgevingsdienst IJmond 196 kilo vuurwerk is gevonden.",
+      "gemeentecode": "GM0396",
+      "bron_ids": [
+        "broncontrole_gm0396_ac2797cf1024"
+      ]
+    },
+    {
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkopslag",
+      "status": "bevestigd",
+      "toelichting": "Heemskerk verwijst voor signalen over verdachte vuurwerkopslag naar de politie of Meld Misdaad Anoniem.",
+      "kanalen": [
+        "politie_telefoon",
+        "meld_misdaad_anoniem"
+      ],
+      "gemeentecode": "GM0396",
+      "bron_ids": [
+        "broncontrole_gm0396_ac2797cf1024"
+      ]
+    },
+    {
+      "gemeentecode": "GM0396",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0396",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0396",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "onbekend",
+      "toelichting": "Het beleid voor F2-ontheffingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0396_c2ccc7e60289": {
+      "titel": "Heemskerk · Programmabegroting 2026–2029, p. 26",
+      "url": "https://www.heemskerk.nl/fileadmin/Heemskerk/Begroting_2026-2029.pdf#page=26",
+      "passages": [
+        "Voorbereiding en aanpak van vuurwerkoverlast richting de jaarwisseling.",
+        "Ook bij deze onderwerpen wordt de samenwerking met de politie actief gezocht."
+      ]
+    },
+    "broncontrole_gm0396_ac2797cf1024": {
+      "titel": "Heemskerk · Integrale controles bedrijventerrein De Houtwegen",
+      "url": "https://www.heemskerk.nl/laatste-nieuws/integrale-controles-bedrijventerrein-de-houtwegen",
+      "passages": [
+        "Er is 196 kilo vuurwerk gevonden.",
+        "Meld verdachte situaties via de politie"
+      ]
+    }
+  }
+}

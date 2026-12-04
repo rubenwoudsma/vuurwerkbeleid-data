@@ -1,0 +1,79 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM1659",
+    "naam": "Laarbeek",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "bevestigd",
+      "toelichting": "Laarbeek verwijst voor overlast bij het afsteken van verboden vuurwerk naar het gemeentelijke e-mailadres en de politie.",
+      "kanalen": [
+        "gemeente_email",
+        "politie_telefoon"
+      ],
+      "gemeentecode": "GM1659",
+      "bron_ids": [
+        "broncontrole_gm1659_99d07588b343"
+      ]
+    },
+    {
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "bevestigd",
+      "toelichting": "Het beleidsplan benoemt dat de gemeente reageert op vuurwerkoverlastmeldingen en het toezicht met partners coördineert.",
+      "gemeentecode": "GM1659",
+      "bron_ids": [
+        "broncontrole_gm1659_34d0210173c7"
+      ]
+    },
+    {
+      "categorie": "maatregel",
+      "onderwerp": "veiligheidsinzet",
+      "status": "besloten",
+      "toelichting": "Het meerjarige beleidsplan beschrijft gebiedstoezicht en een jaarlijks plan van politie en boa’s voor de inzet rond de jaarwisseling. De concrete inzet voor 2026/2027 blijft open.",
+      "gemeentecode": "GM1659",
+      "bron_ids": [
+        "broncontrole_gm1659_34d0210173c7"
+      ]
+    },
+    {
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Omroep Brabant meldt op basis van een reactie van de gemeente dat initiatieven onder voorwaarden mogelijk waren en dat de aanvraagtermijn ongebruikt verstreek.",
+      "uitkomst": "onder_voorwaarden",
+      "gemeentecode": "GM1659",
+      "bron_ids": [
+        "broncontrole_gm1659_53d117181eb7"
+      ]
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm1659_99d07588b343": {
+      "titel": "Laarbeek · Veilige jaarwisseling",
+      "url": "https://www.laarbeek.nl/veilige-jaarwisseling",
+      "passages": [
+        "Meld dit dan via vuurwerkoverlast@laarbeek.nl of neem contact op met de politie via 0900 8844."
+      ]
+    },
+    "broncontrole_gm1659_34d0210173c7": {
+      "titel": "Laarbeek · Beleidsplan VTH 2024–2027, p. 16",
+      "url": "https://laarbeek.bestuurlijkeinformatie.nl/Document/View/aa135fbd-3d4e-4dbd-b0fd-f1df097bb7f3#page=16",
+      "passages": [
+        "In het jaarlijks plan van aanpak vuurwerkoverlast leggen politie en gemeentelijke BOA’s de inzet voorafgaand en tijdens de jaarwisseling vast.",
+        "reageert op overlastmeldingen"
+      ]
+    },
+    "broncontrole_gm1659_53d117181eb7": {
+      "titel": "Omroep Brabant · Rondgang over F2-ontheffingen",
+      "url": "https://www.omroepbrabant.nl/nieuws/6034738/knallen-verboden-tijdens-oud-en-nieuw-nergens-ontheffing-vuurwerkverbod",
+      "passages": [
+        "de deadline voor de aanvraag is verstreken en dat er geen aanvragen zijn gedaan"
+      ]
+    }
+  }
+}
