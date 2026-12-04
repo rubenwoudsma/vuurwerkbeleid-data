@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM1507",
+    "naam": "Horst aan de Maas",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM1507",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM1507",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM1507",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De beleidsregel vermeldt dat de burgemeester geen vuurwerkontheffingen verleent.",
+      "uitkomst": "geen_ontheffingen",
+      "bron_ids": [
+        "broncontrole_gm1507_74405bdc9b98"
+      ]
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm1507_74405bdc9b98": {
+      "titel": "Beleidsregel vuurwerkontheffingen veilige jaarwisseling gemeente Horst aan de Maas",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-425635.html",
+      "publicatiedatum": "2026-09-14",
+      "passages": [
+        "1. De burgemeester verleent geen ontheffing indien de veiligheidszone geheel of gedeeltelijk is gelegen binnen of nabij een locatie waar dit, gelet op"
+      ]
+    }
+  }
+}
