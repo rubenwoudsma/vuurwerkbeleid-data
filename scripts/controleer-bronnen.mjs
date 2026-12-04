@@ -68,13 +68,15 @@ export function extract(candidate, page, season, checkedOn) {
     }
   }
   // Een vergunning voor een evenement of een uitzondering in een algemene wettekst is geen lokaal besluit.
-  if (url.hostname === official && date && /vuurwerk|veilige jaarwisseling/i.test(candidate.titel)) {
-    const decision = lines.find(line => /\b(?:de burgemeester|burgemeester van)\b.{0,110}\b(?:verleent|zal)\b.{0,100}\bgeen\b.{0,35}\bontheffing(?:en)?\b/i.test(line)
-      && !/\b(?:als|indien|tenzij) (?:er|de aanvraag|niet)\b/i.test(line));
+  if (url.hostname === official && date && /beleidsregel.*(?:vuurwerk|veilige jaarwisseling)/i.test(candidate.titel)) {
+    const decision = lines.find(line =>
+      /\bde burgemeester\b.{0,110}\b(?:verleent|zal)\b.{0,100}\bgeen\b.{0,35}\bontheffing(?:en)?\b/i.test(line) ||
+      /\bde burgemeester\b.{0,100}\bmaakt\b.{0,100}\bgeen gebruik\b.{0,65}\b(?:ontheffing|bevoegdheid)\b/i.test(line) ||
+      /\bde burgemeester\b.{0,100}\bmaakt\b.{0,100}\bgeen gebruik van (?:zijn|de) (?:ontheffings)?bevoegdheid\b/i.test(line));
     if (decision) add(2, decision, 'De beleidsregel vermeldt dat de burgemeester geen vuurwerkontheffingen verleent.',
       { uitkomst: 'geen_ontheffingen' });
     const allowance = lines.find(line =>
-      /\b(?:burgemeester|ontheffing(?:en)?)\b.{0,80}\b(?:maximaal|maximum|ten hoogste)\b.{0,60}\b(?:vuurwerkactiviteiten|ontheffing(?:en)?)\b/i.test(line));
+      /\b(?:maximaal|ten hoogste)\b.{0,35}\b(?:één|een|twee|drie|vier|[1-9])\b.{0,30}\b(?:vuurwerkactiviteit(?:en)?|ontheffing(?:en)?)\b/i.test(line));
     if (!decision && allowance && /beleidsregel.*ontheffing/i.test(candidate.titel)) {
       add(2, allowance, 'De beleidsregel stelt een maximum voor het verlenen van georganiseerde vuurwerkontheffingen.',
         { uitkomst: 'onder_voorwaarden' });

@@ -29,3 +29,11 @@ test('leidt beleid af uit een inhoudelijke passage in het Gemeenteblad', () => {
   assert.equal(result[0].uitkomst, 'geen_ontheffingen');
   assert.deepEqual(extract(candidate, page(url, '<p>De burgemeester kan overwegen om geen ontheffingen te verlenen.</p>'), season, checkedOn), []);
 });
+
+test('leest de publicatietekst achter het artikel met metadata', () => {
+  const url = new URL('https://zoek.officielebekendmakingen.nl/gmb-2026-1000.html');
+  const candidate = { titel: 'Beleidsregel nulbeleid vuurwerkontheffingen 2026/2027', publicatiedatum: '2026-10-29' };
+  const body = '<article><p>Gemeenteblad van Voorbeeld</p></article><article><div class="officiele-publicatie">' +
+    '<p>De burgemeester maakt voor de jaarwisseling 2026/2027 geen gebruik van de bevoegdheid om ontheffingen te verlenen.</p></div></article>';
+  assert.equal(extract(candidate, { url, body }, season, checkedOn)[0].uitkomst, 'geen_ontheffingen');
+});

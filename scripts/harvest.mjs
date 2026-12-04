@@ -112,7 +112,8 @@ export async function download(url) {
 }
 
 export function sourceText(html) {
-  const content = html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/i)?.[1]
+  const content = html.match(/<div\b[^>]*\bclass=["'][^"']*\bofficiele-publicatie\b[^"']*["'][^>]*>([\s\S]*?)<\/article>/i)?.[1]
+    ?? html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/i)?.[1]
     ?? html.match(/<article\b[^>]*>([\s\S]*?)<\/article>/i)?.[1] ?? html;
   return content.replace(/<(nav|header|footer|aside|script|style|template|noscript)\b[^>]*>[\s\S]*?<\/\1>/gi, ' ')
     .split(/<\/(?:p|li|h[1-6]|tr|div|section|dt|dd)>|<br\s*\/?>/gi)

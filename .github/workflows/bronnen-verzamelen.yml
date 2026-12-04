@@ -2,6 +2,11 @@ name: Landelijke broncontrole
 
 on:
   workflow_dispatch:
+    inputs:
+      zoekronde:
+        description: 'Optioneel runnummer waarvan we de kandidaatbronnen opnieuw controleren'
+        type: string
+        required: false
   schedule:
     - cron: '23 5 * * *'
 
@@ -16,6 +21,9 @@ jobs:
   bronnen-controleren:
     runs-on: ubuntu-latest
     timeout-minutes: 90
+    permissions:
+      contents: read
+      actions: read
     steps:
       - name: Onderzoeksrepo ophalen
         uses: actions/checkout@v6
@@ -27,11 +35,24 @@ jobs:
           node-version: '24'
       - name: Harvesting testen
         run: node --test --test-isolation=none scripts/*.test.mjs
+      - name: Eerdere kandidaatbronnen ophalen
+        if: inputs.zoekronde != ''
+        uses: actions/download-artifact@v4
+        with:
+          name: broncontrole
+          path: vorige-zoekronde
+          github-token: ${{ github.token }}
+          run-id: ${{ inputs.zoekronde }}
       - name: Bronnen verzamelen en controleren
         shell: bash
         run: |
-          start=$(node --input-type=module -e "import {readSnapshot} from './scripts/lees-peiling.mjs'; console.log((await readSnapshot()).jaarwisseling.slice(0,4)+'-08-01')")
-          node --use-system-ca scripts/harvest.mjs --vanaf "$start"
+          if [[ -d vorige-zoekronde ]]; then
+            mkdir -p harvest
+            cp vorige-zoekronde/*Z.json harvest/
+          else
+            start=$(node --input-type=module -e "import {readSnapshot} from './scripts/lees-peiling.mjs'; console.log((await readSnapshot()).jaarwisseling.slice(0,4)+'-08-01')")
+            node --use-system-ca scripts/harvest.mjs --vanaf "$start"
+          fi
           runs=(harvest/*Z.json)
           node scripts/maak-controlelijst.mjs "${runs[0]}"
           node --use-system-ca scripts/controleer-bronnen.mjs "${runs[0]}"
