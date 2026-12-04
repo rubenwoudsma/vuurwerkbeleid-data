@@ -1,0 +1,46 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM1509",
+    "naam": "Oude IJsselstreek",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM1509",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Oude IJsselstreek verleent voor de jaarwisseling geen ontheffingen voor het afsteken van consumentenvuurwerk.",
+      "bron_ids": [
+        "broncontrole_gm1509_f4ac8ab6eec8"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM1509",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM1509",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm1509_f4ac8ab6eec8": {
+      "titel": "Vuurwerk en carbid",
+      "url": "https://www.oude-ijsselstreek.nl/vuurwerk-en-carbid",
+      "passages": [
+        "De gemeente verleent tijdens de jaarwisseling geen ontheffingen"
+      ]
+    }
+  }
+}

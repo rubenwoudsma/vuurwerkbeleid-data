@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0946",
+    "naam": "Nederweert",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0946",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "In Nederweert kunnen verenigingen en stichtingen geen ontheffing krijgen voor een vuurwerkshow tijdens de jaarwisseling.",
+      "bron_ids": [
+        "broncontrole_gm0946_99f7833d297c"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM0946",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0946",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0946_99f7833d297c": {
+      "titel": "Vuurwerkverbod",
+      "url": "https://www.nederweert.nl/vuurwerkverbod",
+      "publicatiedatum": "2026-09-10",
+      "passages": [
+        "In deze gemeente behoort dat niet tot de mogelijkheden"
+      ]
+    }
+  }
+}

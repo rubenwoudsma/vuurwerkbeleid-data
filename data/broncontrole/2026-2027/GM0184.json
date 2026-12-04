@@ -1,0 +1,46 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0184",
+    "naam": "Urk",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0184",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "bevestigd",
+      "toelichting": "Urk verwijst bij vuurwerkoverlast naar de politie of de gemeente. De gemeentelijke publicatie maakt onderscheid met signalen over illegale handel en opslag.",
+      "bron_ids": [
+        "broncontrole_gm0184_5a78128d5cd9"
+      ]
+    },
+    {
+      "gemeentecode": "GM0184",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0184",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "onbekend",
+      "toelichting": "Het beleid voor F2-ontheffingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0184_5a78128d5cd9": {
+      "titel": "Anonieme tips helpen bij aanpak illegale vuurwerkhandel",
+      "url": "https://www.urk.nl/anonieme-tips-helpen-bij-aanpak-illegale-vuurwerkhandel",
+      "publicatiedatum": "2026-10-29",
+      "passages": [
+        "Neem dan contact op met de politie of de gemeente"
+      ]
+    }
+  }
+}

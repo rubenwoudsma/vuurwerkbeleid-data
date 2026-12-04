@@ -1,0 +1,50 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0716",
+    "naam": "Tholen",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0716",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "bevestigd",
+      "toelichting": "Tholen verwijst voor overlast door vuurwerk naar de gemeentelijke overlastpagina of 14 0166.",
+      "bron_ids": [
+        "broncontrole_gm0716_f73cd651f139"
+      ],
+      "kanalen": [
+        "mor_online",
+        "gemeente_telefoon"
+      ]
+    },
+    {
+      "gemeentecode": "GM0716",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0716",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "onbekend",
+      "toelichting": "Het beleid voor F2-ontheffingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0716_f73cd651f139": {
+      "titel": "Landelijk vuurwerkverbod: wat betekent dit voor de jaarwisseling in Tholen?",
+      "url": "https://www.tholen.nl/actueel/nieuws-en-actualiteiten/landelijk-vuurwerkverbod-wat-betekent-dit-voor-de-jaarwisseling-in-tholen",
+      "publicatiedatum": "2026-09-02",
+      "passages": [
+        "Overlast meldt u via tholen.nl/overlast of telefonisch"
+      ]
+    }
+  }
+}

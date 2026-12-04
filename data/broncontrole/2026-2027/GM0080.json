@@ -1,0 +1,53 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0080",
+    "naam": "Leeuwarden",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0080",
+      "categorie": "maatregel",
+      "onderwerp": "carbidschieten",
+      "status": "bevestigd",
+      "toelichting": "Leeuwarden staat carbidschieten op oudejaarsdag toe onder de gemeentelijke voorwaarden, met een ontheffing.",
+      "bron_ids": [
+        "broncontrole_gm0080_48cd7ed01be9"
+      ]
+    },
+    {
+      "gemeentecode": "GM0080",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0080",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0080",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "onbekend",
+      "toelichting": "Het beleid voor F2-ontheffingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0080_48cd7ed01be9": {
+      "titel": "Carbidschieten en vreugdevuren stoken",
+      "url": "https://www.leeuwarden.nl/andere-vergunningen-en-ontheffingen/carbid-schieten-en-vreugdevuren-stoken/",
+      "passages": [
+        "Carbidschieten mag alleen met een ontheffing"
+      ]
+    }
+  }
+}

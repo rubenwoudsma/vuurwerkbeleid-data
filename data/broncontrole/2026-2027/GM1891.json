@@ -1,0 +1,46 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM1891",
+    "naam": "Dantumadiel",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM1891",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Dantumadiel behandelt aanvragen onder de wettelijke voorwaarden. De gemeente stelt geen maximumaantal vast.",
+      "bron_ids": [
+        "broncontrole_gm1891_d27e6db448b0"
+      ],
+      "uitkomst": "onder_voorwaarden"
+    },
+    {
+      "gemeentecode": "GM1891",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM1891",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm1891_d27e6db448b0": {
+      "titel": "Jaarwisseling",
+      "url": "https://www.dantumadiel.frl/jaarwisseling",
+      "passages": [
+        "Er geldt geen maximum voor het aantal ontheffingen"
+      ]
+    }
+  }
+}

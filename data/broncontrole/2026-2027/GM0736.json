@@ -1,0 +1,46 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0736",
+    "naam": "De Ronde Venen",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0736",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De Ronde Venen verleent geen ontheffingen aan verenigingen of stichtingen voor vuurwerkshows rond de jaarwisseling.",
+      "bron_ids": [
+        "broncontrole_gm0736_bba23dc3e336"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM0736",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0736",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0736_bba23dc3e336": {
+      "titel": "Vuurwerk afsteken",
+      "url": "https://www.derondevenen.nl/Wonen_en_leven/Wonen_groen_en_duurzaamheid/Veiligheidsplein/Vuurwerk_afsteken",
+      "passages": [
+        "De gemeente verleent geen ontheffingen, zodat voor iedereen dezelfde"
+      ]
+    }
+  }
+}

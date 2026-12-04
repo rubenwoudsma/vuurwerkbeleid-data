@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0221",
+    "naam": "Doesburg",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0221",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Doesburg stelt voor de jaarwisseling 2026/2027 een nulbeleid voor vuurwerkontheffingen vast.",
+      "bron_ids": [
+        "broncontrole_gm0221_d61035a81007"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM0221",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0221",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0221_d61035a81007": {
+      "titel": "Beleidsregel voor ontheffingsbevoegdheid vuurwerkverbod",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-496939.html",
+      "publicatiedatum": "2026-10-28",
+      "passages": [
+        "Vast te stellen een nulbeleid voor de ontheffingverlening"
+      ]
+    }
+  }
+}

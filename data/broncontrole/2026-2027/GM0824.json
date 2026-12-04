@@ -1,0 +1,46 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0824",
+    "naam": "Oisterwijk",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0824",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Oisterwijk biedt verenigingen en stichtingen deze jaarwisseling geen ontheffing om een vuurwerkshow te organiseren.",
+      "bron_ids": [
+        "broncontrole_gm0824_6f5a11d3e3a6"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM0824",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0824",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0824_6f5a11d3e3a6": {
+      "titel": "Geen consumentenvuurwerk meer tijdens de jaarwisseling",
+      "url": "https://www.oisterwijk.nl/nieuws-en-mededelingen/nieuwsbericht/artikel/geen-consumentenvuurwerk-meer-tijdens-de-jaarwisseling",
+      "passages": [
+        "In gemeente Oisterwijk behoort dat niet tot de mogelijkheden"
+      ]
+    }
+  }
+}

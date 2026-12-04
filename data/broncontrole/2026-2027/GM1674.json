@@ -1,0 +1,46 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM1674",
+    "naam": "Roosendaal",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM1674",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Roosendaal geeft aan dat er voor de jaarwisseling 2026/2027 geen vuurwerkontheffingen worden verleend.",
+      "bron_ids": [
+        "broncontrole_gm1674_ccac53473358"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM1674",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM1674",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm1674_ccac53473358": {
+      "titel": "Vuurwerk",
+      "url": "https://www.roosendaal.nl/direct-regelen/melding-klacht-en-bezwaar/vuurwerkoverlast-melden/",
+      "passages": [
+        "Voor de jaarwisseling 2026-2027 worden in Brabant geen ontheffingen verleend"
+      ]
+    }
+  }
+}

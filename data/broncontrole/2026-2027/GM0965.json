@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0965",
+    "naam": "Simpelveld",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0965",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De burgemeester van Simpelveld geeft geen ontheffingen voor het afsteken van vuurwerk.",
+      "bron_ids": [
+        "broncontrole_gm0965_6c611aac47fb"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM0965",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0965",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0965_6c611aac47fb": {
+      "titel": "Nieuwe regels voor vuurwerk",
+      "url": "https://www.simpelveld.nl/nieuwe-regels-voor-vuurwerk",
+      "publicatiedatum": "2026-11-23",
+      "passages": [
+        "geeft in gemeente Simpelveld geen ontheffingen"
+      ]
+    }
+  }
+}

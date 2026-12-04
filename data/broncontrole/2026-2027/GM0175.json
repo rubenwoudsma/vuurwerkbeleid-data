@@ -1,0 +1,54 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0175",
+    "naam": "Ommen",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0175",
+      "categorie": "maatregel",
+      "onderwerp": "inleveractie",
+      "status": "aangekondigd",
+      "toelichting": "Ommen verwees inwoners naar de regionale inleveractie van 26 september 2026 in Zwolle.",
+      "bron_ids": [
+        "broncontrole_gm0175_f76b523af419"
+      ]
+    },
+    {
+      "gemeentecode": "GM0175",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0175",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0175",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "onbekend",
+      "toelichting": "Het beleid voor F2-ontheffingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0175_f76b523af419": {
+      "titel": "Lever vuurwerk gratis en anoniem in op 26 september in Zwolle",
+      "url": "https://www.ommen.nl/actueel/lever-vuurwerk-gratis-en-anoniem-in/",
+      "publicatiedatum": "2026-09-24",
+      "passages": [
+        "Nog vuurwerk in huis? Lever het 26 september in Zwolle in"
+      ]
+    }
+  }
+}

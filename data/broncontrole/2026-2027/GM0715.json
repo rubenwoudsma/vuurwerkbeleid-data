@@ -1,0 +1,46 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0715",
+    "naam": "Terneuzen",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0715",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Terneuzen verleent voor de jaarwisseling 2026/2027 geen vuurwerkontheffingen aan verenigingen en stichtingen.",
+      "bron_ids": [
+        "broncontrole_gm0715_586b74714025"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM0715",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0715",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0715_586b74714025": {
+      "titel": "Vuurwerk afsteken",
+      "url": "https://www.terneuzen.nl/direct-regelen/in-uw-buurt/vuurwerk-afsteken/",
+      "passages": [
+        "Verenigingen en stichtingen komen daarom voor de jaarwisseling 2026-2027 niet in aanmerking"
+      ]
+    }
+  }
+}

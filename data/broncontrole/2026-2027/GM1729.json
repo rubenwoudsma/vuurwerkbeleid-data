@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM1729",
+    "naam": "Gulpen-Wittem",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM1729",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Gulpen-Wittem stelt voor vuurwerkontheffingen een nulbeleid vast.",
+      "bron_ids": [
+        "broncontrole_gm1729_fa64ba39c5da"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM1729",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM1729",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm1729_fa64ba39c5da": {
+      "titel": "Beleidsregel ten aanzien van ontheffingverlening vuurwerkverbod",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-532132.html",
+      "publicatiedatum": "2026-11-17",
+      "passages": [
+        "Vast te stellen een nulbeleid voor de ontheffingverlening"
+      ]
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM1708",
+    "naam": "Steenwijkerland",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM1708",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Steenwijkerland verleent voor 2026/2027 geen F2-ontheffingen.",
+      "bron_ids": [
+        "broncontrole_gm1708_6e0801d161ae"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM1708",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM1708",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm1708_6e0801d161ae": {
+      "titel": "Vuurwerk",
+      "url": "https://www.steenwijkerland.nl/Inwoners/Leefomgeving/Oud_en_nieuw/Vuurwerk",
+      "passages": [
+        "De burgemeester van Steenwijkerland heeft besloten voor de jaarwisseling 2026-2027 geen"
+      ]
+    }
+  }
+}

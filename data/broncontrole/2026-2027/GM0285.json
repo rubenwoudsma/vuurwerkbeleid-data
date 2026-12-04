@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0285",
+    "naam": "Voorst",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0285",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Voorst maakt voor de jaarwisseling geen uitzonderingen op het vuurwerkverbod.",
+      "bron_ids": [
+        "broncontrole_gm0285_51fddede339e"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM0285",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0285",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0285_51fddede339e": {
+      "titel": "Geen ontheffingen voor vuurwerk tijdens de jaarwisseling",
+      "url": "https://www.voorst.nl/nieuws/artikel/geen-ontheffingen-voor-vuurwerk-tijdens-de-jaarwisseling",
+      "publicatiedatum": "2026-11-30",
+      "passages": [
+        "Tijdens de jaarwisseling zijn er geen locaties of activiteiten waarvoor een uitzondering"
+      ]
+    }
+  }
+}

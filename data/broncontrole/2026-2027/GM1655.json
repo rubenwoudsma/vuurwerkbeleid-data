@@ -1,0 +1,52 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM1655",
+    "naam": "Halderberge",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM1655",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "preventieve_inzet",
+      "status": "bevestigd",
+      "toelichting": "Halderberge gebruikt meldingen om te zien waar en wanneer overlast plaatsvindt en om de aanpak te richten.",
+      "bron_ids": [
+        "broncontrole_gm1655_8f438cd8e758"
+      ]
+    },
+    {
+      "gemeentecode": "GM1655",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "bevestigd",
+      "toelichting": "Halderberge verwijst bij een gevaarlijke situatie of een acuut incident naar de politie.",
+      "bron_ids": [
+        "broncontrole_gm1655_8f438cd8e758"
+      ],
+      "kanalen": [
+        "politie_telefoon"
+      ]
+    },
+    {
+      "gemeentecode": "GM1655",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "onbekend",
+      "toelichting": "Het beleid voor F2-ontheffingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm1655_8f438cd8e758": {
+      "titel": "Overlast door vuurwerk? Meld het eenvoudig en veilig!",
+      "url": "https://www.halderberge.nl/overlast-door-vuurwerk-meld-het-eenvoudig-en-veilig",
+      "publicatiedatum": "2026-11-25",
+      "passages": [
+        "draagt bij aan een gerichte aanpak",
+        "Gevaar of acuut incident? Meld bij de politie"
+      ]
+    }
+  }
+}

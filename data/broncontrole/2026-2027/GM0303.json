@@ -1,0 +1,54 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0303",
+    "naam": "Dronten",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0303",
+      "categorie": "maatregel",
+      "onderwerp": "inleveractie",
+      "status": "aangekondigd",
+      "toelichting": "Dronten publiceerde in september 2026 informatie voor inwoners over het inleveren van vuurwerk.",
+      "bron_ids": [
+        "broncontrole_gm0303_9e65dd582022"
+      ]
+    },
+    {
+      "gemeentecode": "GM0303",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0303",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0303",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "onbekend",
+      "toelichting": "Het beleid voor F2-ontheffingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0303_9e65dd582022": {
+      "titel": "Inleveren vuurwerk",
+      "url": "https://www.dronten.nl/actueel/inleveren-vuurwerk",
+      "publicatiedatum": "2026-09-18",
+      "passages": [
+        "U kunt het ongebruikte vuurwerk op diverse locaties gratis en anoniem inleveren"
+      ]
+    }
+  }
+}

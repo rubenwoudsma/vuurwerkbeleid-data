@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0277",
+    "naam": "Rozendaal",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0277",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Rozendaal heeft besloten deze jaarwisseling geen gebruik te maken van de mogelijkheid om vuurwerkontheffingen te verlenen.",
+      "bron_ids": [
+        "broncontrole_gm0277_c0f82938fab5"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM0277",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0277",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0277_c0f82938fab5": {
+      "titel": "Een veilige en feestelijke jaarwisseling",
+      "url": "https://www.rozendaal.nl/actueel/een-veilige-en-feestelijke-jaarwisseling/",
+      "publicatiedatum": "2026-12-04",
+      "passages": [
+        "dit jaar geen gebruik te maken van die mogelijkheid"
+      ]
+    }
+  }
+}

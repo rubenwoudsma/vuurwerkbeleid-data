@@ -1,0 +1,46 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0340",
+    "naam": "Rhenen",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0340",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Rhenen verleent voor de jaarwisseling geen ontheffingen voor het afsteken van vuurwerk.",
+      "bron_ids": [
+        "broncontrole_gm0340_17ef1f4006ba"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM0340",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0340",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0340_17ef1f4006ba": {
+      "titel": "Jaarwisseling 2026-2027",
+      "url": "https://www.rhenen.nl/praat-en-doe-mee/jaarwisseling",
+      "passages": [
+        "Voor dit verbod worden geen ontheffingen verleend"
+      ]
+    }
+  }
+}

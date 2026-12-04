@@ -1,0 +1,54 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0074",
+    "naam": "Heerenveen",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0074",
+      "categorie": "maatregel",
+      "onderwerp": "inleveractie",
+      "status": "aangekondigd",
+      "toelichting": "Heerenveen kondigde voor 7 oktober 2026 een inleveractie voor vuurwerk aan.",
+      "bron_ids": [
+        "broncontrole_gm0074_99cdc447d5ca"
+      ]
+    },
+    {
+      "gemeentecode": "GM0074",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0074",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0074",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "onbekend",
+      "toelichting": "Het beleid voor F2-ontheffingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0074_99cdc447d5ca": {
+      "titel": "Vuurwerk inleveren op 7 oktober",
+      "url": "https://www.heerenveen.nl/nieuws/vuurwerk-inleveren-op-7-oktober/",
+      "publicatiedatum": "2026-09-14",
+      "passages": [
+        "U kunt uw vuurwerk op 7 oktober 2026"
+      ]
+    }
+  }
+}

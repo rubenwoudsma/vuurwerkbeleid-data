@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0093",
+    "naam": "Terschelling",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0093",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Terschelling biedt lokale verenigingen en stichtingen de mogelijkheid om onder voorwaarden een ontheffing voor georganiseerd vuurwerk aan te vragen.",
+      "bron_ids": [
+        "broncontrole_gm0093_23ef02e1e940"
+      ],
+      "uitkomst": "onder_voorwaarden"
+    },
+    {
+      "gemeentecode": "GM0093",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0093",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0093_23ef02e1e940": {
+      "titel": "Vuurwerk afsteken",
+      "url": "https://www.terschelling.nl/vuurwerk",
+      "publicatiedatum": "2026-09-18",
+      "passages": [
+        "Alleen lokale verenigingen en stichtingen kunnen een ontheffing aanvragen"
+      ]
+    }
+  }
+}

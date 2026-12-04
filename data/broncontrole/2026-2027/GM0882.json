@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0882",
+    "naam": "Landgraaf",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0882",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Landgraaf stelt volgens de beleidsregel een nulbeleid voor vuurwerkontheffingen vast.",
+      "bron_ids": [
+        "broncontrole_gm0882_b391990b26d1"
+      ],
+      "uitkomst": "geen_ontheffingen"
+    },
+    {
+      "gemeentecode": "GM0882",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0882",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0882_b391990b26d1": {
+      "titel": "Beleidsregel voor ontheffingverlening vuurwerkverbod",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-434231.html",
+      "publicatiedatum": "2026-09-16",
+      "passages": [
+        "Vast te stellen een nulbeleid voor de ontheffingverlening"
+      ]
+    }
+  }
+}
