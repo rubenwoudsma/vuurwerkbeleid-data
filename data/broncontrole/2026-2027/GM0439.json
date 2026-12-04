@@ -1,0 +1,48 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0439",
+    "naam": "Purmerend",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0439",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "bevestigd",
+      "toelichting": "De bron noemt Zo Gemeld als meldroute voor vuurwerkoverlast.",
+      "kanalen": [
+        "zo_gemeld"
+      ],
+      "bron_ids": [
+        "broncontrole_gm0439_e5635b4fd2b2"
+      ]
+    },
+    {
+      "gemeentecode": "GM0439",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0439",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "onbekend",
+      "toelichting": "Het beleid voor F2-ontheffingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0439_e5635b4fd2b2": {
+      "titel": "Veiligheid voorop bij integrale controle op vuurwerk en explosieven",
+      "url": "https://purmerend.nl/nieuws/veiligheid-voorop-bij-integrale-controle-op-vuurwerk-en-explosieven",
+      "passages": [
+        "Last van vuurwerk of andere overlast? Geef dit direct door via de app Zo Gemeld. Deze melding komt rechtstreeks bij de handhavers terecht."
+      ]
+    }
+  }
+}
