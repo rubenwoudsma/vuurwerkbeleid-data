@@ -90,3 +90,10 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           node scripts/maak-voorstellen.mjs
+  beoordelen:
+    needs: voorstellen
+    uses: ./.github/workflows/bronvoorstellen-beoordelen.yml
+    permissions:
+      contents: write
+      pull-requests: write
+      actions: write

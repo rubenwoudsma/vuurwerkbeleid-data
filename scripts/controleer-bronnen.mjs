@@ -69,7 +69,9 @@ export function extract(candidate, page, season, checkedOn) {
   }
   // Een vergunning voor een evenement of een uitzondering in een algemene wettekst is geen lokaal besluit.
   if (url.hostname === official && date && /beleidsregel.*(?:vuurwerk|veilige jaarwisseling)/i.test(candidate.titel)) {
-    const decision = lines.find(line =>
+    const explicitException = lines.some(line => /\b(?:tenzij|in beginsel)\b/i.test(line) &&
+      /\bgeen ontheffing(?:en)?\b/i.test(line) && !/Algemene wet bestuursrecht/i.test(line));
+    const decision = !explicitException && lines.find(line =>
       /\bde burgemeester\b.{0,110}\b(?:verleent|zal)\b.{0,100}\bgeen\b.{0,35}\bontheffing(?:en)?\b/i.test(line) ||
       /\bde burgemeester\b.{0,100}\bmaakt\b.{0,100}\bgeen gebruik\b.{0,65}\b(?:ontheffing|bevoegdheid)\b/i.test(line) ||
       /\bde burgemeester\b.{0,100}\bmaakt\b.{0,100}\bgeen gebruik van (?:zijn|de) (?:ontheffings)?bevoegdheid\b/i.test(line));

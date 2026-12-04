@@ -1,0 +1,104 @@
+name: Bronvoorstellen beoordelen
+
+on:
+  workflow_call:
+  workflow_dispatch:
+    inputs:
+      proef:
+        description: 'Open en sluit een proefvoorstel zonder gegevenswijziging'
+        type: boolean
+        default: false
+      voorstel:
+        description: 'Optioneel nummer van één te beoordelen pull request'
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: bronvoorstellen-beoordelen
+  cancel-in-progress: false
+
+jobs:
+  proef:
+    if: github.ref == 'refs/heads/main' && inputs.proef == true
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@v6
+      - name: Test openen en sluiten als GitHub Actions
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          branch="broncontrole/proef-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git switch -c "$branch"
+          printf 'Proef van het automatisch openen van pull requests.\n' > ACTIE-PROEF.md
+          git add ACTIE-PROEF.md
+          git commit -m 'Test of Actions een pull request kan openen'
+          git push origin "$branch"
+          printf 'Proef van GitHub Actions. Deze PR wordt gesloten na de controle.\n' > /tmp/broncontrole-proef.md
+          url=$(gh pr create --draft --base main --head "$branch" --title 'Proef · pull request door GitHub Actions' --body-file /tmp/broncontrole-proef.md)
+          test "$(gh api "repos/$GITHUB_REPOSITORY/pulls/${url##*/}" --jq .user.login)" = 'github-actions[bot]'
+          gh pr close "$url"
+          git push origin --delete "$branch"
+          printf 'GitHub Actions heeft het [proefvoorstel](%s) geopend en gesloten.\n' "$url" >> "$GITHUB_STEP_SUMMARY"
+  controle:
+    if: github.ref == 'refs/heads/main' && inputs.proef != true
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      pull-requests: read
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - name: Controleregels testen en primaire bronnen opnieuw lezen
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VOORSTEL: ${{ inputs.voorstel }}
+        run: |
+          node --test --test-isolation=none scripts/*.test.mjs
+          node --use-system-ca scripts/beoordeel-bronvoorstellen.mjs beoordeling.json "$VOORSTEL"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: beoordeelde-bronvoorstellen
+          path: beoordeling.json
+          if-no-files-found: error
+  samenvoegen:
+    needs: controle
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      pull-requests: write
+      actions: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - uses: actions/download-artifact@v4
+        with:
+          name: beoordeelde-bronvoorstellen
+      - name: Gecontroleerde voorstellen samenvoegen
+        id: merge
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/voeg-bronvoorstellen-samen.mjs beoordeling.json
+      - name: Kaartpublicatie activeren
+        if: always() && steps.merge.outputs.gewijzigd == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run kaart-publiceren.yml --ref main --repo "$GITHUB_REPOSITORY"
