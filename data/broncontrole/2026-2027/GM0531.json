@@ -1,0 +1,59 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0531",
+    "naam": "Hendrik-Ido-Ambacht",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0531",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "bevestigd",
+      "toelichting": "De bron noemt Fixi als meldroute voor vuurwerkoverlast.",
+      "kanalen": [
+        "fixi"
+      ],
+      "bron_ids": [
+        "broncontrole_gm0531_1ab1f2620cf5"
+      ]
+    },
+    {
+      "gemeentecode": "GM0531",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0531",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De beleidsregel vermeldt dat de burgemeester geen vuurwerkontheffingen verleent.",
+      "uitkomst": "geen_ontheffingen",
+      "bron_ids": [
+        "broncontrole_gm0531_ea6ceb9ec44c"
+      ]
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0531_1ab1f2620cf5": {
+      "titel": "Vuurwerkverbod ook in Ambacht van kracht",
+      "url": "https://www.h-i-ambacht.nl/Actueel/Vuurwerkverbod_ook_in_Ambacht_van_kracht",
+      "passages": [
+        "Ervaart u toch vuurwerkoverlast? Meld dit via Fixi.nl . Handhavers komen niet (altijd) direct naar de locatie van de melding. Dit is namelijk"
+      ]
+    },
+    "broncontrole_gm0531_ea6ceb9ec44c": {
+      "titel": "Beleidsregel Veilige jaarwisseling Hendrik-Ido-Ambacht",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-508045.html",
+      "publicatiedatum": "2026-11-03",
+      "passages": [
+        "De burgemeester van Hendrik-Ido-Ambacht zal voorafgaand aan de jaarwisseling 2026-2027 geen ontheffing als bedoeld in artikel 9.2.2. 1a, vierde lid, van de Wet"
+      ]
+    }
+  }
+}
