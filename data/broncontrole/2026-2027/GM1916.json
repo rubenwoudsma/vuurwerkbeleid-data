@@ -1,0 +1,63 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM1916",
+    "naam": "Leidschendam-Voorburg",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De beleidsregels van Leidschendam-Voorburg laten F2-ontheffingen onder voorwaarden toe. De raadsantwoorden vermelden nul aanvragen tot de datum waarop de vragen werden beantwoord.",
+      "uitkomst": "onder_voorwaarden",
+      "gemeentecode": "GM1916",
+      "bron_ids": [
+        "broncontrole_gm1916_e351f35b9b73"
+      ]
+    },
+    {
+      "categorie": "maatregel",
+      "onderwerp": "regionale_veiligheidsafstemming",
+      "status": "besloten",
+      "toelichting": "Het algemeen bestuur van Veiligheidsregio Haaglanden sprak af een projectleider aan te stellen voor de voorbereiding van bestuurlijke en strafrechtelijke handhaving en beleid over vergunningen en ontheffingen.",
+      "gemeentecode": "GM1916",
+      "bron_ids": [
+        "broncontrole_gm1916_e477e2719324"
+      ]
+    },
+    {
+      "gemeentecode": "GM1916",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM1916",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm1916_e351f35b9b73": {
+      "titel": "Leidschendam-Voorburg · Beantwoording vragen over vuurwerkontheffingen",
+      "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Leidschendam&id=56fdc9d3-6b12-436d-8367-7fe614591aab",
+      "passages": [
+        "In de beleidsregels vuurwerkontheffingen jaarwisseling gemeente Leidschendam-Voorburg 2026 is opgenomen dat de burgemeester conform de wet de bevoegdheid heeft om, onder voorwaarden, ontheffing te verlenen"
+      ]
+    },
+    "broncontrole_gm1916_e477e2719324": {
+      "titel": "Leidschendam-Voorburg · Raadsbrief over de jaarwisseling",
+      "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Leidschendam&id=6ed55b3e-a155-4f22-80fa-21fc8e1b0f67",
+      "passages": [
+        "Hierin is afgesproken dat er een projectleider wordt aangesteld voor de voorbereiding van de bestuurlijke en strafrechtelijke handhaving van het vuurwerkverbod"
+      ]
+    }
+  }
+}

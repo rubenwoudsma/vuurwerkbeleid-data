@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0606",
+    "naam": "Schiedam",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "In de op 1 december vastgestelde beleidsregel kiest de burgemeester ervoor in beginsel geen F2-ontheffingen te verlenen. Afwijking blijft mogelijk bij bijzondere omstandigheden.",
+      "uitkomst": "geen_ontheffingen",
+      "gemeentecode": "GM0606",
+      "bron_ids": [
+        "broncontrole_gm0606_7a8e83fbf96d"
+      ]
+    },
+    {
+      "gemeentecode": "GM0606",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0606",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0606_7a8e83fbf96d": {
+      "titel": "Schiedam · Beleidsregel toepassing ontheffingsbevoegdheid vuurwerkverbod",
+      "url": "https://api.notubiz.nl/document/17862001/1",
+      "passages": [
+        "De burgemeester hanteert als beleidslijn dat in beginsel geen ontheffing wordt verleend",
+        "Van deze beleidslijn kan worden afgeweken indien bijzondere omstandigheden daartoe aanleiding geven."
+      ]
+    }
+  }
+}

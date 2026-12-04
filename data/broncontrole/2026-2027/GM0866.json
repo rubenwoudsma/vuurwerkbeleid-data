@@ -1,0 +1,57 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0866",
+    "naam": "Waalre",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Waalre volgt de lijn van basisteam De Kempen en verleent voor deze jaarwisseling geen F2-ontheffingen.",
+      "uitkomst": "geen_ontheffingen",
+      "gemeentecode": "GM0866",
+      "bron_ids": [
+        "broncontrole_gm0866_d85a1994f389"
+      ]
+    },
+    {
+      "categorie": "maatregel",
+      "onderwerp": "veiligheidsinzet",
+      "status": "besloten",
+      "toelichting": "De lokale driehoek van basisteam De Kempen bekrachtigde afspraken over samenwerking, toezicht en handhaving. Voor Waalre zijn lokale aandachtspunten in beeld gebracht. Partners stemmen de inzet af op de risico’s.",
+      "gemeentecode": "GM0866",
+      "bron_ids": [
+        "broncontrole_gm0866_d85a1994f389"
+      ]
+    },
+    {
+      "gemeentecode": "GM0866",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0866",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0866_d85a1994f389": {
+      "titel": "Waalre · Raadsinformatiebrief Jaarwisseling 2026-2027",
+      "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Waalre&id=51c2d232-d830-438e-9aaf-598e833c535b",
+      "passages": [
+        "De driehoek heeft op 1 oktober 2026 de afspraken en het beleidskader bekrachtigd.",
+        "De burgemeesters van basisteam De Kempen kiezen ervoor om voor de jaarwisseling 2026-2027 geen ontheffing te verlenen"
+      ]
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0448",
+    "naam": "Texel",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Texel geeft voor de jaarwisseling 2026/2027 geen F2-ontheffingen.",
+      "uitkomst": "geen_ontheffingen",
+      "gemeentecode": "GM0448",
+      "bron_ids": [
+        "broncontrole_gm0448_b25150ade951"
+      ]
+    },
+    {
+      "categorie": "maatregel",
+      "onderwerp": "extra_handhavingscapaciteit",
+      "status": "bevestigd",
+      "toelichting": "De raadsbrief zegt expliciet dat voor het vuurwerkverbod geen extra handhavingscapaciteit wordt ingezet.",
+      "gemeentecode": "GM0448",
+      "bron_ids": [
+        "broncontrole_gm0448_b25150ade951"
+      ]
+    },
+    {
+      "gemeentecode": "GM0448",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0448",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0448_b25150ade951": {
+      "titel": "Texel · Raadsinformatiebrief 26-069",
+      "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Texel&id=e62bacef-5d2b-49dd-9988-94f8181584a4",
+      "passages": [
+        "Door de gang van zaken zien ook wij geen mogelijkheid om dit jaar ontheffingen te verlenen",
+        "Daarvoor zal overigens geen extra handhavingscapaciteit worden ingezet.",
+        "Beide gemeenten volgen hierin dezelfde lijn."
+      ]
+    }
+  }
+}

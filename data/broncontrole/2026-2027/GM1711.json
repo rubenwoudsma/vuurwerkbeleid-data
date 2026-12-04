@@ -1,0 +1,54 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM1711",
+    "naam": "Echt-Susteren",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "categorie": "maatregel",
+      "onderwerp": "standpunt_ontheffingen",
+      "status": "bevestigd",
+      "toelichting": "Echt-Susteren heeft de brief van 7 juli medeondertekend. De burgemeesters spreken daarin gezamenlijk uit geen ontheffingen te willen verlenen onder de beschreven randvoorwaarden. Een afzonderlijk lokaal besluit blijft open.",
+      "gemeentecode": "GM1711",
+      "bron_ids": [
+        "broncontrole_gm1711_97433c8ea228"
+      ]
+    },
+    {
+      "gemeentecode": "GM1711",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM1711",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM1711",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "onbekend",
+      "toelichting": "Het beleid voor F2-ontheffingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm1711_97433c8ea228": {
+      "titel": "Gezamenlijke brief Limburgse burgemeesters over de uitvoerbaarheid",
+      "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Roerdalen&id=a13435eb-bf7d-4dc9-9df2-6006cd2bb79b",
+      "passages": [
+        "Leudal, Roerdalen, Echt-Susteren, Roermond, Maasgouw",
+        "En daarom nemen wij het gezamenlijke standpunt in om geen ontheffingen te verlenen."
+      ]
+    }
+  }
+}

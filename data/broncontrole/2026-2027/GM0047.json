@@ -1,0 +1,46 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0047",
+    "naam": "Veendam",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De burgemeester van Veendam verleent voor 2026/2027 geen F2-ontheffingen.",
+      "uitkomst": "geen_ontheffingen",
+      "gemeentecode": "GM0047",
+      "bron_ids": [
+        "broncontrole_gm0047_02a37fe829cc"
+      ]
+    },
+    {
+      "gemeentecode": "GM0047",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0047",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0047_02a37fe829cc": {
+      "titel": "Veendam · Raadsbrief over vuurwerkontheffingen 2026/2027",
+      "url": "https://api.notubiz.nl/document/17507028/1",
+      "passages": [
+        "Na afstemming met het college heb ik besloten om voor de jaarwisseling 2026/2027 geen ontheffingen te verlenen."
+      ]
+    }
+  }
+}

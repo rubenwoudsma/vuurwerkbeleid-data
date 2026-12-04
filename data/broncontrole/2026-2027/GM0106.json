@@ -1,0 +1,63 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0106",
+    "naam": "Assen",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Assen verleent voor de jaarwisseling 2026/2027 geen F2-ontheffingen.",
+      "uitkomst": "geen_ontheffingen",
+      "gemeentecode": "GM0106",
+      "bron_ids": [
+        "broncontrole_gm0106_9d05d966da7d"
+      ]
+    },
+    {
+      "categorie": "maatregel",
+      "onderwerp": "veiligheidsinzet",
+      "status": "aangekondigd",
+      "toelichting": "Het college beschrijft een informatiegestuurde aanpak. Beschikbare capaciteit gaat naar risicogebieden, terugkerende overlastlocaties en overtredingen met de grootste impact. Het college bereidt de uitvoering voor met politie, OM, Veiligheidsregio Drenthe en andere partners.",
+      "gemeentecode": "GM0106",
+      "bron_ids": [
+        "broncontrole_gm0106_881f43f91e52"
+      ]
+    },
+    {
+      "gemeentecode": "GM0106",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0106",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0106_9d05d966da7d": {
+      "titel": "Assen · Raadsbrief De jaarwisseling",
+      "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Assen&id=96f54288-92dc-43cc-8d42-79d03b531f49",
+      "passages": [
+        "Besloten is om voor de jaarwisseling 2026-2027 geen ontheffingen te verlenen."
+      ]
+    },
+    "broncontrole_gm0106_881f43f91e52": {
+      "titel": "Assen · Beantwoording raadsvragen over vuurwerkverbod en handhaving",
+      "url": "https://api1.ibabs.eu/publicdownload.aspx?site=Assen&id=5630035a-f2f4-4b94-8236-d7952b5d6834",
+      "passages": [
+        "beschikbare capaciteit gericht wordt ingezet op risicogebieden, hotspots en overtredingen met de grootste impact"
+      ]
+    }
+  }
+}

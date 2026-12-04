@@ -1,0 +1,46 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM1719",
+    "naam": "Drimmelen",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "Volgens de raadsbrief geldt het besluit om geen F2-ontheffingen te verlenen alleen voor de jaarwisseling 2026/2027.",
+      "uitkomst": "geen_ontheffingen",
+      "gemeentecode": "GM1719",
+      "bron_ids": [
+        "broncontrole_gm1719_3684a9eca5c2"
+      ]
+    },
+    {
+      "gemeentecode": "GM1719",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM1719",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm1719_3684a9eca5c2": {
+      "titel": "Drimmelen · Raadsbrief 2026013909 over de Wet veilige jaarwisseling",
+      "url": "https://api1.ibabs.eu/publicdownload.aspx?site=drimmelen&id=3a63bfed-4ae9-4684-8f6d-aa0dfbdf7f49",
+      "passages": [
+        "De burgemeester heeft besloten vooralsnog alleen voor de jaarwisseling 2026-2027 geen gebruik te maken van de ontheffingsbevoegdheid"
+      ]
+    }
+  }
+}
