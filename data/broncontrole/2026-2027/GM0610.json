@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0610",
+    "naam": "Sliedrecht",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0610",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0610",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0610",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De beleidsregel vermeldt dat de burgemeester geen vuurwerkontheffingen verleent.",
+      "uitkomst": "geen_ontheffingen",
+      "bron_ids": [
+        "broncontrole_gm0610_7439af797440"
+      ]
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0610_7439af797440": {
+      "titel": "Beleidsregel veilige jaarwisseling Sliedrecht 2026",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-547079.html",
+      "publicatiedatum": "2026-11-24",
+      "passages": [
+        "De burgemeester van Sliedrecht zal voorafgaand aan de jaarwisseling geen ontheffing als bedoeld in artikel 9.2.2.1a, vierde lid, van de Wet milieubeheer verlenen."
+      ]
+    }
+  }
+}
