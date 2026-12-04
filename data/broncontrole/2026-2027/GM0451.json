@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0451",
+    "naam": "Uithoorn",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0451",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0451",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0451",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De beleidsregel vermeldt dat de burgemeester geen vuurwerkontheffingen verleent.",
+      "uitkomst": "geen_ontheffingen",
+      "bron_ids": [
+        "broncontrole_gm0451_abb83c259e69"
+      ]
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0451_abb83c259e69": {
+      "titel": "Beleidsregel Wet veilige jaarwisseling Uithoorn 2026-2027",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-505825.html",
+      "publicatiedatum": "2026-11-02",
+      "passages": [
+        "1. De burgemeester verleent voor de jaarwisseling 2026-2027 binnen de gemeente Uithoorn geen ontheffingen."
+      ]
+    }
+  }
+}

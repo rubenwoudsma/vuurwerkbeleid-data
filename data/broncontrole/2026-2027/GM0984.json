@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0984",
+    "naam": "Venray",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0984",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0984",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0984",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De beleidsregel vermeldt dat de burgemeester geen vuurwerkontheffingen verleent.",
+      "uitkomst": "geen_ontheffingen",
+      "bron_ids": [
+        "broncontrole_gm0984_a241401eda4f"
+      ]
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0984_a241401eda4f": {
+      "titel": "Beleidsregel Wet veilige jaarwisseling 2026-2027 Mook en Middelaar, Gennep, Bergen en Venray",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-487540.html",
+      "publicatiedatum": "2026-10-19",
+      "passages": [
+        "1. De burgemeester maakt voor de periode van 31 december 2026 om 18.00 uur tot 1 januari 2027 om 02.00 uur geen gebruik"
+      ]
+    }
+  }
+}

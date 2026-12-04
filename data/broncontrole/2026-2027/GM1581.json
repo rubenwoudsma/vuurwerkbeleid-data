@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM1581",
+    "naam": "Utrechtse Heuvelrug",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM1581",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM1581",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM1581",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De beleidsregel vermeldt dat de burgemeester geen vuurwerkontheffingen verleent.",
+      "uitkomst": "geen_ontheffingen",
+      "bron_ids": [
+        "broncontrole_gm1581_c9ac60455971"
+      ]
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm1581_c9ac60455971": {
+      "titel": "Beleidsregel geen gebruik ontheffingsbevoegdheid vuurwerkverbod Wet veilige jaarwisseling gemeente Utrechtse Heuvelrug",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-422740.html",
+      "publicatiedatum": "2026-09-09",
+      "passages": [
+        "1. De burgemeester maakt geen gebruik van de bevoegdheid om ontheffing te verlenen voor het tot ontbranding brengen van aangewezen vuurwerk tijdens de"
+      ]
+    }
+  }
+}

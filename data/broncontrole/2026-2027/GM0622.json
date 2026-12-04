@@ -1,0 +1,47 @@
+{
+  "gemeente": {
+    "gemeentecode": "GM0622",
+    "naam": "Vlaardingen",
+    "groep": "landelijk"
+  },
+  "peildatum": "2026-12-04",
+  "bevindingen": [
+    {
+      "gemeentecode": "GM0622",
+      "categorie": "meldroute",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Een concrete meldroute voor vuurwerkoverlast bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0622",
+      "categorie": "gebruik_meldingen",
+      "onderwerp": "vuurwerkoverlast",
+      "status": "onbekend",
+      "toelichting": "Het gebruik van meldingen bleef open.",
+      "bron_ids": []
+    },
+    {
+      "gemeentecode": "GM0622",
+      "categorie": "maatregel",
+      "onderwerp": "ontheffingen",
+      "status": "besloten",
+      "toelichting": "De beleidsregel vermeldt dat de burgemeester geen vuurwerkontheffingen verleent.",
+      "uitkomst": "geen_ontheffingen",
+      "bron_ids": [
+        "broncontrole_gm0622_edc2870d1dce"
+      ]
+    }
+  ],
+  "bronnen": {
+    "broncontrole_gm0622_edc2870d1dce": {
+      "titel": "Beleidsregel veilige jaarwisseling gemeente Vlaardingen",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-495680.html",
+      "publicatiedatum": "2026-10-27",
+      "passages": [
+        "De burgemeester van Vlaardingen verleent voor de jaarwisseling 2026-2027 geen ontheffing als bedoeld in artikel 9.2.2.1a, vierde lid, van de Wet milieubeheer voor"
+      ]
+    }
+  }
+}
